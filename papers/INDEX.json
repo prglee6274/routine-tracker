@@ -33238,6 +33238,194 @@
     "data_extraction",
     "membership_inference"
    ]
+  },
+  "2611.11306": {
+   "version": "v2",
+   "title": "ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "agent compliance",
+    "web scraping",
+    "terms of service",
+    "robots.txt",
+    "over-refusal"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "safety_eval"
+   ]
+  },
+  "2611.12869": {
+   "version": "v1",
+   "title": "Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "Platonic Representation Hypothesis",
+    "representational alignment",
+    "cross-modal",
+    "layer-wise analysis",
+    "similarity baselines"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "representation"
+   ]
+  },
+  "2611.13367": {
+   "version": "v1",
+   "title": "No finite rulebook can certify every safe program: an impossibility theorem for gatekeeping AI agents",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "AI gatekeeping",
+    "impossibility theorem",
+    "safety certification",
+    "confidentiality",
+    "liveness"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "defense_mechanism"
+   ]
+  },
+  "2611.14143": {
+   "version": "v1",
+   "title": "GARD: Gradient-Guided Adversarial Representation Defense against Backdoors in Multimodal Contrastive Learning Models",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "backdoor defense",
+    "CLIP",
+    "contrastive learning",
+    "adversarial probing",
+    "post-hoc repair"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor",
+    "multimodal_attack",
+    "defense_mechanism"
+   ]
+  },
+  "2611.13355": {
+   "version": "v1",
+   "title": "DEPUTYBENCH: Evaluating Contextual Safety in Enterprise Agents",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "enterprise agents",
+    "contextual safety",
+    "authorization",
+    "permission verification",
+    "benchmark"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "safety_eval"
+   ]
+  },
+  "2611.14483": {
+   "version": "v1",
+   "title": "Mechanistic Interpretability Needs a Logic of Inference",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "mechanistic interpretability",
+    "scientific inference",
+    "neuroscience",
+    "causal explanation",
+    "methodology"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "interp_method",
+    "mechanistic_position"
+   ]
+  },
+  "2611.14221": {
+   "version": "v1",
+   "title": "Stagewise and interpretable emergence of inside-outside computation in Transformer-based language models",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "learning dynamics",
+    "context-free grammar",
+    "inside-outside algorithm",
+    "probing",
+    "stagewise learning"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "probing",
+    "representation",
+    "circuits"
+   ]
+  },
+  "2611.12067": {
+   "version": "v2",
+   "title": "XposedMIA: Exploiting Explainable Artificial Intelligence (XAI) for One-Shot Membership Inference Attacks",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "membership inference",
+    "explainable AI",
+    "LIME",
+    "counterfactual explanations",
+    "one-shot attack"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "membership_inference"
+   ]
+  },
+  "2611.14317": {
+   "version": "v1",
+   "title": "MammothDP: Private Boosted Decision Trees Ready for Trusted Hardware and Leakage-free Hyperparameters",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "differential privacy",
+    "gradient boosted trees",
+    "TEE",
+    "timing side-channel",
+    "hyperparameter leakage"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "differential_privacy"
+   ]
+  },
+  "2611.13696": {
+   "version": "v1",
+   "title": "On Private Knowledge Retrieval and Private Inference for secure multi-agent systems",
+   "first_seen": "2026-11-13",
+   "last_updated": "2026-11-13",
+   "folder": "2026-11-13",
+   "keywords": [
+    "multi-agent systems",
+    "memory poisoning",
+    "private information retrieval",
+    "k-anonymity",
+    "signed knowledge base"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "agent_privacy"
+   ]
   }
  },
  "_taxonomy": {
@@ -33280,7 +33468,7 @@
    ]
   }
  },
- "last_run": "2026-11-12",
+ "last_run": "2026-11-13",
  "_meta": {
   "last_run": "2026-09-20"
  }

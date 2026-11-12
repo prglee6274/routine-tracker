@@ -3426,5 +3426,17 @@
  "2611.13885->2605.12671": {
   "type": "extends",
   "evidence": "agrees circuits are non-unique and extends with neuron-subset necessity analysis"
+ },
+ "2611.13355->2606.28061": {
+  "type": "background",
+  "evidence": "Cited as related privacy-in-agents benchmark context; DEPUTYBENCH's masked-evidence failures concentrate in privacy tasks."
+ },
+ "2611.13355->2608.10281": {
+  "type": "background",
+  "evidence": "Appears only in the reference list as related LLM application security work."
+ },
+ "2611.13355->2609.16305": {
+  "type": "compares",
+  "evidence": "Related-work contrast: BLINDSPOT tests when agents should refrain, DEPUTYBENCH additionally tests permission decisions depending on backend records."
  }
 }
