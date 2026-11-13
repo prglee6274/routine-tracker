@@ -280,13 +280,13 @@
     },
     "CopilotKit/OpenBot": {
       "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
+      "last_seen": "2026-11-14",
       "days_on_list": 1,
-      "last_stars": 8654,
+      "last_stars": 12056,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-10-30"
+      "last_pushed_at": "2026-11-13T19:04:39Z"
     },
     "CopilotKit/OpenDots": {
       "first_seen": "2026-10-03",
@@ -1033,10 +1033,10 @@
     },
     "NVIDIA/SkillSpector": {
       "first_seen": "2026-06-16",
-      "last_seen": "2026-11-13",
-      "days_on_list": 4,
-      "last_stars": 25660,
-      "last_pushed_at": "2026-11-12",
+      "last_seen": "2026-11-14",
+      "days_on_list": 5,
+      "last_stars": 25854,
+      "last_pushed_at": "2026-11-13T18:13:18Z",
       "category": "security",
       "language": "Python",
       "graduated": false
@@ -4733,10 +4733,10 @@
     },
     "morluto/rea": {
       "first_seen": "2026-10-11",
-      "last_seen": "2026-11-13",
-      "days_on_list": 3,
-      "last_stars": 454886,
-      "last_pushed_at": "2026-11-12",
+      "last_seen": "2026-11-14",
+      "days_on_list": 4,
+      "last_stars": 457256,
+      "last_pushed_at": "2026-11-13T12:00:00Z",
       "category": "security",
       "language": "TypeScript",
       "graduated": false
@@ -5133,10 +5133,10 @@
     },
     "openai/codex-security": {
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-11-14",
       "days_on_list": 1,
-      "last_stars": 11281,
-      "last_pushed_at": "2026-11-02",
+      "last_stars": 13013,
+      "last_pushed_at": "2026-11-13T14:52:10Z",
       "category": "security",
       "language": "TypeScript",
       "graduated": false
@@ -6134,13 +6134,13 @@
     },
     "tailscale/tailcat": {
       "first_seen": "2026-08-29",
-      "last_seen": "2026-09-07",
-      "days_on_list": 5,
-      "last_stars": 6507,
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 9356,
       "category": "tools",
       "language": "Go",
       "graduated": true,
-      "last_pushed_at": "2026-09-05"
+      "last_pushed_at": "2026-11-05T15:10:23Z"
     },
     "tailwindlabs/tailwindcss": {
       "first_seen": "2026-08-27",
@@ -6532,13 +6532,13 @@
     },
     "vercel-labs/agent-desktop": {
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-11-14",
       "days_on_list": 1,
-      "last_stars": 9043,
-      "category": "llm",
+      "last_stars": 23216,
+      "category": "tools",
       "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-11-02"
+      "last_pushed_at": "2026-11-13T07:18:38Z"
     },
     "vercel-labs/deepsec": {
       "first_seen": "2026-06-30",
@@ -6894,10 +6894,50 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
+    },
+    "GoogleChrome/modern-web-guidance-src": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 4595,
+      "category": "tools",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T18:59:12Z"
+    },
+    "milind-soni/OpenMausBot": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 22118,
+      "category": "llm",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T19:13:07Z"
+    },
+    "NVIDIA/auto-ontology": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 12512,
+      "category": "llm",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T18:39:00Z"
+    },
+    "google/elephant-goldfish-model": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 18527,
+      "category": "llm",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T17:16:33Z"
     }
   },
-  "last_updated": "2026-11-13",
-  "updated": "2026-11-13",
-  "last_run": "2026-11-13",
-  "count": 694
+  "last_updated": "2026-11-14",
+  "updated": "2026-11-14",
+  "last_run": "2026-11-14",
+  "count": 698
 }
