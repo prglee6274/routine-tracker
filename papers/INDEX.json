@@ -33426,6 +33426,193 @@
    "subtopics": [
     "agent_privacy"
    ]
+  },
+  "2611.11531": {
+   "version": "v1",
+   "title": "Probing Transformer Representations Layer by Layer, Module by Module",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "linear probing",
+    "layer-module selection",
+    "residual stream",
+    "vision foundation models",
+    "LLM representations"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "probing"
+   ]
+  },
+  "2611.14046": {
+   "version": "v1",
+   "title": "Structured Confidence Perturbation via Fisher Geometry for Adversarial Training",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "adversarial training",
+    "Fisher information",
+    "confidence manifold",
+    "KL divergence",
+    "robust transferability"
+   ],
+   "category": "security",
+   "subtopics": [
+    "adversarial",
+    "defense_mechanism"
+   ]
+  },
+  "2611.15118": {
+   "version": "v1",
+   "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "backdoor",
+    "sleeper agent",
+    "neuron editing",
+    "AI agents",
+    "weight integrity"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor",
+    "agent_safety"
+   ]
+  },
+  "2611.15653": {
+   "version": "v1",
+   "title": "A Mechanistic Interpretability Study of an Astronomy Foundation Model",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "mechanistic interpretability",
+    "astronomy foundation model",
+    "attention head ablation",
+    "causal localization",
+    "AION-1"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "circuits",
+    "probing"
+   ]
+  },
+  "2611.16369": {
+   "version": "v1",
+   "title": "Bait: Mitigating Harmful Agentic Reinforcement Learning via Probing Reward Function",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "harmful fine-tuning",
+    "agentic RL",
+    "RL-as-a-service",
+    "reward function probing",
+    "safety alignment"
+   ],
+   "category": "security",
+   "subtopics": [
+    "alignment_robustness",
+    "defense_mechanism"
+   ]
+  },
+  "2611.14996": {
+   "version": "v1",
+   "title": "Breaking Bad: \"Going Badly\" Activations Drive Reward Hacking",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "reward hacking",
+    "activation steering",
+    "task badness direction",
+    "agent monitoring",
+    "representation reading"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "activation_steering",
+    "representation"
+   ]
+  },
+  "2611.14950": {
+   "version": "v1",
+   "title": "Stress-Testing Sandbagging Detection Under Adaptive Attack",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "sandbagging",
+    "adaptive attack",
+    "capability evaluation",
+    "activation probes",
+    "audit evasion"
+   ],
+   "category": "security",
+   "subtopics": [
+    "safety_eval",
+    "red_teaming"
+   ]
+  },
+  "2611.16048": {
+   "version": "v1",
+   "title": "Privacy Leakage from Recurrent State in LLM Inference",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "recurrent state",
+    "hybrid LLM",
+    "side channel",
+    "power analysis",
+    "context confidentiality"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "pii_leakage",
+    "data_extraction"
+   ]
+  },
+  "2611.15013": {
+   "version": "v1",
+   "title": "Protecting Sensitive Knowledge Under LLM Unlearning: The Proxy Threat and a Superposition-Aware Defense",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "machine unlearning",
+    "knowledge superposition",
+    "proxy unlearning attack",
+    "sensitive knowledge protection",
+    "SAUP"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning"
+   ]
+  },
+  "2611.15097": {
+   "version": "v1",
+   "title": "GuardianAgentFlow: Multi-Agent Coordination for Web Privacy Protection",
+   "first_seen": "2026-11-14",
+   "last_updated": "2026-11-14",
+   "folder": "2026-11-14",
+   "keywords": [
+    "web agents",
+    "contextual privacy",
+    "request mediation",
+    "multi-agent",
+    "PrivacyLens"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "agent_privacy"
+   ]
   }
  },
  "_taxonomy": {
@@ -33468,7 +33655,7 @@
    ]
   }
  },
- "last_run": "2026-11-13",
+ "last_run": "2026-11-14",
  "_meta": {
   "last_run": "2026-09-20"
  }

@@ -3438,5 +3438,25 @@
  "2611.13355->2609.16305": {
   "type": "compares",
   "evidence": "Related-work contrast: BLINDSPOT tests when agents should refrain, DEPUTYBENCH additionally tests permission decisions depending on backend records."
+ },
+ "2611.14996->2609.19101": {
+  "type": "background",
+  "evidence": "Cited among prior work on detecting/monitoring reward hacking (related-work context)."
+ },
+ "2611.14996->2609.34056": {
+  "type": "background",
+  "evidence": "Cited as prior steering/representation work motivating the task-badness steering vector."
+ },
+ "2611.15097->2606.13949": {
+  "type": "background",
+  "evidence": "Reference-list match only; no informative in-text context (header-only)."
+ },
+ "2611.15118->2610.37741": {
+  "type": "compares",
+  "evidence": "Concurrent agent-backdoor work (pretraining poisoning) contrasted with training-free neuron-editing Lazarus."
+ },
+ "2611.15118->2611.00138": {
+  "type": "compares",
+  "evidence": "Kerkoporta cited as SFT+RL agent backdoor implantation, contrasted with Lazarus's training-free edits."
  }
 }
