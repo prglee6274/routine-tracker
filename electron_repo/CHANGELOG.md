@@ -1,3 +1,6 @@
+## 2026-11-14
+- No new papers. Ledger unchanged (45 in_scope, 206 excluded, 31 context_non_venue). Standing queries across the 9 venues (Electron general 2026, IPC/contextIsolation NDSS'27, ACSAC'26 accepted/program, S&P'27/USENIX'27/NDSS'27 'to appear', preload/contextBridge arXiv, Node native addon/N-API USENIX/CCS, Tauri/WebView2/CEF, XSS->RCE desktop) surfaced only tracked items (Buzz to Boom, Inspectron, NDSS'23 Electron study, CoInDef, Bilingual Problems, Foreign Bridge) plus CVE/blog/vendor pages and mobile-only WebView work. ACSAC'26 list still unreadable.
+
 ## 2026-11-13
 - No new papers. Ledger unchanged (45 in_scope, 206 excluded, 31 context_non_venue). Standing queries across the 9 venues (Electron general 2026, IPC/contextIsolation arXiv/NDSS'27, ACSAC'26 accepted, S&P'27/USENIX'27 'to appear', Tauri/WebView2/CEF, Node native addon/N-API CCS/ESORICS/RAID'26, XSS->RCE desktop) surfaced only tracked items (Buzz to Boom, Inspectron, NDSS'23 Electron study, CoInDef, Bilingual Problems, PoPETs'25) plus CVE/blog/vendor pages. ACSAC'26 list still unreadable.
 
