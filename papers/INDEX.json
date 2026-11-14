@@ -33613,6 +33613,190 @@
    "subtopics": [
     "agent_privacy"
    ]
+  },
+  "2611.14864": {
+   "version": "v1",
+   "title": "When Safety Becomes an Attack Surface: Manipulating Abstention in Tool-Using AI Agents",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "over-abstention",
+    "availability attack",
+    "tool-using agents",
+    "warning injection",
+    "provenance verification"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "prompt_injection"
+   ]
+  },
+  "2611.14808": {
+   "version": "v1",
+   "title": "OverServe: Resource Amplification Attacks on SaaS Agents via Tool--Prompt Co-Design",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "resource amplification",
+    "MCP tools",
+    "SaaS agents",
+    "denial-of-wallet",
+    "completion manipulation"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "prompt_injection"
+   ]
+  },
+  "2611.16744": {
+   "version": "v1",
+   "title": "Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "visual prompt injection",
+    "downsampling",
+    "VLM",
+    "web agents",
+    "ScaleGuard"
+   ],
+   "category": "security",
+   "subtopics": [
+    "prompt_injection",
+    "multimodal_attack"
+   ]
+  },
+  "2611.14970": {
+   "version": "v1",
+   "title": "Poison-then-Hide: Finetuning-Activated Backdoor Attack on Pretrained Vision Encoders",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "finetuning-activated backdoor",
+    "vision encoders",
+    "targeted unlearning",
+    "dormant trigger",
+    "full finetuning"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor"
+   ]
+  },
+  "2611.16183": {
+   "version": "v1",
+   "title": "Data-Efficient LLM Safety Alignment Guided by Interpretable Features",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "sparse autoencoder",
+    "safety alignment",
+    "data selection",
+    "over-refusal",
+    "adversarial synthesis"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "sae"
+   ]
+  },
+  "2611.15735": {
+   "version": "v1",
+   "title": "Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "uncertainty quantification",
+    "residual stream",
+    "observation lens",
+    "survey",
+    "hidden states"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "mechanistic_position",
+    "representation"
+   ]
+  },
+  "2611.15267": {
+   "version": "v1",
+   "title": "A Closer Look at Language Model Introspection: Probing Information and Reporting",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "introspection",
+    "linear probe",
+    "activation injection",
+    "OLMo 3",
+    "self-report"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "probing"
+   ]
+  },
+  "2611.13331": {
+   "version": "v1",
+   "title": "Stochastic Projections and Rank-Aware Learning Rates for Federated LoRA",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "federated LoRA",
+    "frozen A matrix",
+    "rank-aware learning rate",
+    "communication efficiency",
+    "SPRA-LoRA"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "federated_privacy"
+   ]
+  },
+  "2611.12241": {
+   "version": "v1",
+   "title": "SNAPRAG: Cost-Efficient Knowledge Extraction Attack on RAG Systems via Adversarial Perturbations",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "RAG",
+    "knowledge base extraction",
+    "token mutation",
+    "black-box attack",
+    "query budget"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "data_extraction"
+   ]
+  },
+  "2611.11902": {
+   "version": "v1",
+   "title": "Spectral Unlearning: Transformer Structure-Preserving Updates for Language Models",
+   "first_seen": "2026-11-15",
+   "last_updated": "2026-11-15",
+   "folder": "2026-11-15",
+   "keywords": [
+    "machine unlearning",
+    "spectral update",
+    "matrix-structured optimization",
+    "memorization",
+    "LLM"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning"
+   ]
   }
  },
  "_taxonomy": {
@@ -33655,7 +33839,7 @@
    ]
   }
  },
- "last_run": "2026-11-14",
+ "last_run": "2026-11-15",
  "_meta": {
   "last_run": "2026-09-20"
  }

@@ -3458,5 +3458,33 @@
  "2611.15118->2611.00138": {
   "type": "compares",
   "evidence": "Kerkoporta cited as SFT+RL agent backdoor implantation, contrasted with Lazarus's training-free edits."
+ },
+ "2611.14808->2604.01905": {
+  "type": "background",
+  "evidence": "Related-work 에서 MCP 도구 감사/탐지 연구로 언급"
+ },
+ "2611.14808->2609.26761": {
+  "type": "compares",
+  "evidence": "A2M을 MCP 콘텐츠 스크리닝 계열 선행 공격으로 대비"
+ },
+ "2611.15267->2607.14111": {
+  "type": "background",
+  "evidence": "내성 연구 선행 결과(주입이 yes/no 응답을 편향)로 인용"
+ },
+ "2611.15267->2608.20569": {
+  "type": "extends",
+  "evidence": "선형 프로브 vs 언어 보고 비교라는 선행 관찰을 확장 검증"
+ },
+ "2611.15735->2606.32032": {
+  "type": "background",
+  "evidence": "UQ로 LLM 신뢰성 향상 일반 동기 인용"
+ },
+ "2611.15735->2607.15495": {
+  "type": "background",
+  "evidence": "hidden state readout map ρ 선택 예시로 인용"
+ },
+ "2611.15735->2611.08438": {
+  "type": "extends",
+  "evidence": "기계론적 해석가능성 프레임워크를 UQ에 적용"
  }
 }
