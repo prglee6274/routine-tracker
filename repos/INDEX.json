@@ -222,13 +222,13 @@
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "2026-05-10",
-      "last_seen": "2026-10-28",
+      "last_seen": "2026-11-15",
       "days_on_list": 1,
-      "last_stars": 54277,
-      "category": "tools",
+      "last_stars": 56190,
+      "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-10-27",
+      "last_pushed_at": "2026-11-13T17:28:37Z",
       "revived_on": "2026-09-26"
     },
     "CloakHQ/CloakBrowser": {
@@ -503,6 +503,16 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": null
+    },
+    "GoogleChrome/modern-web-guidance-src": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-15",
+      "days_on_list": 2,
+      "last_stars": 5752,
+      "category": "llm",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-11-14T14:28:09Z"
     },
     "Graphify-Labs/graphify": {
       "first_seen": "2026-07-16",
@@ -1031,6 +1041,16 @@
       "graduated": false,
       "last_pushed_at": "2026-09-29"
     },
+    "NVIDIA/SkillEvaluator": {
+      "first_seen": "2026-11-15",
+      "days_on_list": 1,
+      "last_seen": "2026-11-15",
+      "last_stars": 1218,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-11-14T18:25:10Z",
+      "graduated": false
+    },
     "NVIDIA/SkillSpector": {
       "first_seen": "2026-06-16",
       "last_seen": "2026-11-14",
@@ -1040,6 +1060,16 @@
       "category": "security",
       "language": "Python",
       "graduated": false
+    },
+    "NVIDIA/auto-ontology": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 12512,
+      "category": "llm",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T18:39:00Z"
     },
     "NVIDIA/garak": {
       "first_seen": "2026-05-26",
@@ -1396,6 +1426,16 @@
       "graduated": true,
       "last_pushed_at": "2026-09-20"
     },
+    "Tencent/LoopForge": {
+      "first_seen": "2026-11-15",
+      "days_on_list": 1,
+      "last_seen": "2026-11-15",
+      "last_stars": 817,
+      "category": "tools",
+      "language": "Go",
+      "last_pushed_at": "2026-11-14T18:46:03Z",
+      "graduated": false
+    },
     "Tencent/WeKnora": {
       "first_seen": "2026-07-15",
       "last_seen": "2026-09-28",
@@ -1711,13 +1751,13 @@
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-07-27",
-      "last_seen": "2026-10-31",
-      "days_on_list": 2,
-      "last_stars": 49114,
+      "last_seen": "2026-11-15",
+      "days_on_list": 1,
+      "last_stars": 51298,
       "category": "tools",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-10-30"
+      "last_pushed_at": "2026-11-14T16:50:04Z"
     },
     "alibaba/page-agent": {
       "first_seen": "2026-07-05",
@@ -2058,13 +2098,13 @@
     },
     "backnotprop/plannotator": {
       "first_seen": "2026-08-27",
-      "last_seen": "2026-08-27",
+      "last_seen": "2026-11-15",
       "days_on_list": 1,
-      "last_stars": 8053,
+      "last_stars": 10938,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-08-27"
+      "last_pushed_at": "2026-11-14T19:11:34Z"
     },
     "badlogic/pi-mono": {
       "first_seen": "2026-06-04",
@@ -2978,6 +3018,16 @@
       "graduated": false,
       "last_pushed_at": "2026-07-15"
     },
+    "elementalsouls/Claude-BugHunter": {
+      "first_seen": "2026-11-15",
+      "days_on_list": 1,
+      "last_seen": "2026-11-15",
+      "last_stars": 5824,
+      "category": "security",
+      "language": "Python",
+      "last_pushed_at": "2026-11-14T11:33:54Z",
+      "graduated": false
+    },
     "elstongun/leviathan": {
       "first_seen": "2026-10-07",
       "last_seen": "2026-10-07",
@@ -3515,6 +3565,16 @@
       "graduated": false,
       "last_pushed_at": "2026-09-27",
       "revived_on": "2026-10-03"
+    },
+    "google/elephant-goldfish-model": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 18527,
+      "category": "llm",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T17:16:33Z"
     },
     "google/googletest": {
       "first_seen": "2026-08-30",
@@ -4491,6 +4551,16 @@
       "graduated": false,
       "last_pushed_at": ""
     },
+    "meta/astryx": {
+      "first_seen": "2026-11-15",
+      "days_on_list": 1,
+      "last_seen": "2026-11-15",
+      "last_stars": 27980,
+      "category": "tools",
+      "language": "TypeScript",
+      "last_pushed_at": "2026-11-14T19:10:18Z",
+      "graduated": false
+    },
     "mhtsec/ARTEX": {
       "first_seen": "2026-10-10",
       "last_seen": "2026-10-13",
@@ -4500,6 +4570,16 @@
       "language": "Go",
       "graduated": true,
       "last_pushed_at": "2026-10-10"
+    },
+    "microsoft/PyRIT": {
+      "first_seen": "2026-11-15",
+      "days_on_list": 1,
+      "last_seen": "2026-11-15",
+      "last_stars": 4831,
+      "category": "security",
+      "language": "Python",
+      "last_pushed_at": "2026-11-14T18:57:38Z",
+      "graduated": false
     },
     "microsoft/RAMPART": {
       "first_seen": "2026-06-05",
@@ -4600,6 +4680,16 @@
       "language": "TypeScript",
       "graduated": false,
       "last_pushed_at": null
+    },
+    "milind-soni/OpenMausBot": {
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-14",
+      "days_on_list": 1,
+      "last_stars": 22118,
+      "category": "llm",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-11-13T19:13:07Z"
     },
     "millionco/react-doctor": {
       "first_seen": "2026-05-20",
@@ -5133,10 +5223,10 @@
     },
     "openai/codex-security": {
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-14",
-      "days_on_list": 1,
-      "last_stars": 13013,
-      "last_pushed_at": "2026-11-13T14:52:10Z",
+      "last_seen": "2026-11-15",
+      "days_on_list": 2,
+      "last_stars": 13511,
+      "last_pushed_at": "2026-11-14T17:14:45Z",
       "category": "security",
       "language": "TypeScript",
       "graduated": false
@@ -6894,50 +6984,10 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
-    },
-    "GoogleChrome/modern-web-guidance-src": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "days_on_list": 1,
-      "last_stars": 4595,
-      "category": "tools",
-      "language": "TypeScript",
-      "graduated": false,
-      "last_pushed_at": "2026-11-13T18:59:12Z"
-    },
-    "milind-soni/OpenMausBot": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "days_on_list": 1,
-      "last_stars": 22118,
-      "category": "llm",
-      "language": "TypeScript",
-      "graduated": false,
-      "last_pushed_at": "2026-11-13T19:13:07Z"
-    },
-    "NVIDIA/auto-ontology": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "days_on_list": 1,
-      "last_stars": 12512,
-      "category": "llm",
-      "language": "Python",
-      "graduated": false,
-      "last_pushed_at": "2026-11-13T18:39:00Z"
-    },
-    "google/elephant-goldfish-model": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "days_on_list": 1,
-      "last_stars": 18527,
-      "category": "llm",
-      "language": "Python",
-      "graduated": false,
-      "last_pushed_at": "2026-11-13T17:16:33Z"
     }
   },
-  "last_updated": "2026-11-14",
-  "updated": "2026-11-14",
-  "last_run": "2026-11-14",
-  "count": 698
+  "last_updated": "2026-11-15",
+  "updated": "2026-11-15",
+  "last_run": "2026-11-15",
+  "count": 703
 }
