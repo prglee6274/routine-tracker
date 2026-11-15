@@ -1,3 +1,6 @@
+## 2026-11-15
+- No new papers. Ledger unchanged (45 in_scope, 206 excluded, 31 context_non_venue). Standing queries across the 9 venues (Electron general/NDSS'27, ACSAC'26 accepted/program, IPC/contextIsolation/preload arXiv, Node native addon/N-API 'to appear' 2027, CEF/WebView2/Tauri, XSS->RCE desktop USENIX'27/S&P'27, npm prototype pollution CCS'26/NDSS'27, domain-restricted sweep 'Electron apps vulnerability detection static analysis IPC' + 'packaged desktop client menu bar item invokes native shell command from renderer content') surfaced only tracked items (NDSS'23 Electron study, Inspectron, Buzz to Boom, CoInDef, XRCE, Bullseye, State-Aware JS engine fuzzing, PoPETs'25) plus CVE/blog/vendor pages. ACSAC'26 list still unreadable.
+
 ## 2026-11-14
 - No new papers. Ledger unchanged (45 in_scope, 206 excluded, 31 context_non_venue). Standing queries across the 9 venues (Electron general 2026, IPC/contextIsolation NDSS'27, ACSAC'26 accepted/program, S&P'27/USENIX'27/NDSS'27 'to appear', preload/contextBridge arXiv, Node native addon/N-API USENIX/CCS, Tauri/WebView2/CEF, XSS->RCE desktop) surfaced only tracked items (Buzz to Boom, Inspectron, NDSS'23 Electron study, CoInDef, Bilingual Problems, Foreign Bridge) plus CVE/blog/vendor pages and mobile-only WebView work. ACSAC'26 list still unreadable.
 
