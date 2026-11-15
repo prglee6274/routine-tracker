@@ -3486,5 +3486,29 @@
  "2611.15735->2611.08438": {
   "type": "extends",
   "evidence": "기계론적 해석가능성 프레임워크를 UQ에 적용"
+ },
+ "2611.10697->2608.30141": {
+  "type": "background",
+  "evidence": "Cited among recent work on balancing forgetting against capability preservation in unlearning."
+ },
+ "2611.11067->2606.07335": {
+  "type": "baseline",
+  "evidence": "Model-internal jailbreak detector evaluated as one of the four detectors studied."
+ },
+ "2611.15989->2605.10664": {
+  "type": "background",
+  "evidence": "Cited in related work on activation steering effects and limits."
+ },
+ "2611.16123->2606.22864": {
+  "type": "background",
+  "evidence": "Cited among existing tool-use safety / prompt injection evaluation studies."
+ },
+ "2611.16123->2608.10669": {
+  "type": "background",
+  "evidence": "REDAgentBench cited as prior executable agent evaluation verifying outcomes via final-state changes."
+ },
+ "2611.16190->2606.12138": {
+  "type": "background",
+  "evidence": "Cited as prior report of seed dependence of recovered SAE features; no novelty claimed for the phenomenon."
  }
 }

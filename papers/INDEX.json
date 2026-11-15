@@ -33797,6 +33797,198 @@
    "subtopics": [
     "unlearning"
    ]
+  },
+  "2611.16693": {
+   "version": "v1",
+   "title": "MobileProbe: Adaptive Security Evaluation of Mobile Agents via Trajectory-Aware Injection",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "environmental injection",
+    "mobile GUI agents",
+    "trajectory-aware red-teaming",
+    "evolutionary payloads",
+    "CIA goals"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "prompt_injection",
+    "red_teaming"
+   ]
+  },
+  "2611.12155": {
+   "version": "v1",
+   "title": "StealthyPoison: Manipulating LLM Agent Behavior through Procedural Poisoning of Third-Party Skills",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "skill poisoning",
+    "procedural poisoning",
+    "skill registry",
+    "LLM agents",
+    "supply chain"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "backdoor"
+   ]
+  },
+  "2611.16123": {
+   "version": "v1",
+   "title": "SwarmSafe-Delta: Isolating Message Effects on LLM Agent Safety",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "multi-agent safety",
+    "message delivery",
+    "placebo control",
+    "tool-using agents",
+    "causal measurement"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "safety_eval"
+   ]
+  },
+  "2611.11067": {
+   "version": "v1",
+   "title": "Beyond AUROC: Deployment-Aware Evaluation of Model-Internal Jailbreak Detectors",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "jailbreak detection",
+    "model-internal detectors",
+    "low-FPR evaluation",
+    "calibration data",
+    "reference data"
+   ],
+   "category": "security",
+   "subtopics": [
+    "jailbreak",
+    "defense_mechanism",
+    "probing"
+   ]
+  },
+  "2611.16190": {
+   "version": "v1",
+   "title": "When can an interpretability claim be trusted? Stability and certification of feature dimensionality, ridge leverage and the feature recovery rate",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "feature recovery rate",
+    "feature dimensionality",
+    "ridge leverage",
+    "stability certificates",
+    "sparse dictionaries"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "sae",
+    "interp_method",
+    "mechanistic_position"
+   ]
+  },
+  "2611.15989": {
+   "version": "v1",
+   "title": "What Roles Do System Prompts Really Assign? Validating and Steering Occupational Role Vectors in LLMs",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "role vectors",
+    "system prompts",
+    "activation steering",
+    "persona",
+    "Qwen2.5",
+    "Llama-3.1"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "activation_steering",
+    "representation"
+   ]
+  },
+  "2611.17313": {
+   "version": "v1",
+   "title": "Sketching Language Models for Context Attribution",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "context attribution",
+    "leave-one-out",
+    "sketching",
+    "forward differentiation",
+    "query complexity"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "feature_attribution",
+    "interp_method"
+   ]
+  },
+  "2611.10697": {
+   "version": "v1",
+   "title": "Hallucination-Guided Unlearning: Using Hallucination Traces to Reveal Overfitted Memories",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "machine unlearning",
+    "hallucination traces",
+    "neuron editing",
+    "TOFU",
+    "WMDP"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning"
+   ]
+  },
+  "2611.10898": {
+   "version": "v1",
+   "title": "Optimal Byzantine-resilient Federated Learning with User-level Differential Privacy",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "user-level DP",
+    "Byzantine resilience",
+    "federated learning",
+    "minimax lower bound",
+    "momentum"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "differential_privacy",
+    "federated_privacy"
+   ]
+  },
+  "2611.16065": {
+   "version": "v1",
+   "title": "Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff",
+   "first_seen": "2026-11-16",
+   "last_updated": "2026-11-16",
+   "folder": "2026-11-16",
+   "keywords": [
+    "federated learning incentives",
+    "zero-knowledge proofs",
+    "smart contracts",
+    "Sybil attacks",
+    "privacy-fairness tradeoff"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "federated_privacy"
+   ]
   }
  },
  "_taxonomy": {
@@ -33839,7 +34031,7 @@
    ]
   }
  },
- "last_run": "2026-11-15",
+ "last_run": "2026-11-16",
  "_meta": {
   "last_run": "2026-09-20"
  }
