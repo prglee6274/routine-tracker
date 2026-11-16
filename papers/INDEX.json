@@ -33989,6 +33989,196 @@
    "subtopics": [
     "federated_privacy"
    ]
+  },
+  "2611.17395": {
+   "version": "v1",
+   "title": "Can LLMs Write Backdoors? An Empirical Security Study of Weight-Space Programming",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "weight-space programming",
+    "backdoor injection",
+    "LLM weight editing",
+    "Qwen2.5",
+    "model supply chain"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor",
+    "adversarial"
+   ]
+  },
+  "2611.17910": {
+   "version": "v1",
+   "title": "Adversarially Attacking Symbolic Vocabulary Vulnerabilities In LLM Planners",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "LLM planners",
+    "symbolic obfuscation",
+    "adversarial attack",
+    "PDDL",
+    "reasoning models"
+   ],
+   "category": "security",
+   "subtopics": [
+    "adversarial",
+    "agent_safety"
+   ]
+  },
+  "2611.17620": {
+   "version": "v1",
+   "title": "Safety Side Effects of Preventative Persona Steering: An Empirical Audit",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "persona vectors",
+    "preventative steering",
+    "refusal",
+    "sycophancy",
+    "safety benchmarks"
+   ],
+   "category": "security",
+   "subtopics": [
+    "safety_eval",
+    "alignment_robustness"
+   ]
+  },
+  "2611.17684": {
+   "version": "v1",
+   "title": "Representational Geometry as a Diagnostic for Adversarial Robustness",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "adversarial training",
+    "representational geometry",
+    "M-PHATE",
+    "MMD",
+    "robustness auditing"
+   ],
+   "category": "security",
+   "subtopics": [
+    "adversarial",
+    "defense_mechanism"
+   ]
+  },
+  "2611.18514": {
+   "version": "v1",
+   "title": "Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "mechanistic interpretability",
+    "web agents",
+    "action hallucination",
+    "linear probe",
+    "circuit discovery"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "probing",
+    "activation_steering",
+    "circuits",
+    "mechanistic_position"
+   ]
+  },
+  "2611.17440": {
+   "version": "v1",
+   "title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "coding agents",
+    "behavioral trajectories",
+    "agent interpretability",
+    "scaffold",
+    "SWE benchmarks"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "interp_method",
+    "representation"
+   ]
+  },
+  "2611.17856": {
+   "version": "v1",
+   "title": "DECODE: Diagnosing Interpretability Failures in Automated Interpretation Process",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "automated interpretability",
+    "sparse autoencoder",
+    "visual analytics",
+    "explanation reliability",
+    "human oversight"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "sae",
+    "interp_method"
+   ]
+  },
+  "2611.17864": {
+   "version": "v1",
+   "title": "Disentangling Forgetting from Utility: Lightweight LLM Unlearning via Orthogonal Null-Space Projection",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "LLM unlearning",
+    "null-space projection",
+    "model editing",
+    "TOFU",
+    "WMDP"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning"
+   ]
+  },
+  "2611.17596": {
+   "version": "v1",
+   "title": "Tractable Importance Sampling for Monte Carlo Privacy Accounting",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "differential privacy",
+    "Monte Carlo accounting",
+    "importance sampling",
+    "DP matrix factorization",
+    "privacy amplification"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "differential_privacy"
+   ]
+  },
+  "2611.18024": {
+   "version": "v1",
+   "title": "JaRS: Contrast-Free Localization of Memorized Regions in Diffusion Models via Jacobian Row Sums",
+   "first_seen": "2026-11-17",
+   "last_updated": "2026-11-17",
+   "folder": "2026-11-17",
+   "keywords": [
+    "diffusion memorization",
+    "memorized region localization",
+    "denoiser Jacobian",
+    "training data leakage",
+    "Stable Diffusion"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "data_extraction",
+    "pii_leakage"
+   ]
   }
  },
  "_taxonomy": {
@@ -34031,7 +34221,7 @@
    ]
   }
  },
- "last_run": "2026-11-16",
+ "last_run": "2026-11-17",
  "_meta": {
   "last_run": "2026-09-20"
  }

@@ -3510,5 +3510,25 @@
  "2611.16190->2606.12138": {
   "type": "background",
   "evidence": "Cited as prior report of seed dependence of recovered SAE features; no novelty claimed for the phenomenon."
+ },
+ "2611.17395->2611.15118": {
+  "type": "compares",
+  "evidence": "Cited as contemporaneous work (Lazarus) on reprogramming dormant neurons to backdoor agents, positioned alongside LLM-driven weight editing."
+ },
+ "2611.17620->2605.03907": {
+  "type": "background",
+  "evidence": "Cited among inference-time steering studies without persona vectors in related work."
+ },
+ "2611.17856->2605.29358": {
+  "type": "background",
+  "evidence": "Cited as prior manual inspection of SAE feature splitting across widths."
+ },
+ "2611.17864->2611.02620": {
+  "type": "background",
+  "evidence": "Listed in references as prior continual LLM unlearning work."
+ },
+ "2611.18514->2605.29358": {
+  "type": "background",
+  "evidence": "Cited as an example of SAEs trained on text corpora when motivating agentic feature discovery."
  }
 }
