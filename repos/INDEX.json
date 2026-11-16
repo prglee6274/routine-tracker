@@ -222,13 +222,13 @@
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "2026-05-10",
-      "last_seen": "2026-11-16",
-      "days_on_list": 2,
-      "last_stars": 56805,
-      "category": "llm",
+      "last_seen": "2026-11-17",
+      "days_on_list": 3,
+      "last_stars": 57592,
+      "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-15",
+      "last_pushed_at": "2026-11-17",
       "revived_on": "2026-09-26"
     },
     "CloakHQ/CloakBrowser": {
@@ -506,13 +506,13 @@
     },
     "GoogleChrome/modern-web-guidance-src": {
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-16",
-      "days_on_list": 3,
-      "last_stars": 6968,
+      "last_seen": "2026-11-17",
+      "days_on_list": 4,
+      "last_stars": 7901,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-15"
+      "last_pushed_at": "2026-11-17"
     },
     "Graphify-Labs/graphify": {
       "first_seen": "2026-07-16",
@@ -1044,11 +1044,11 @@
     "NVIDIA/SkillEvaluator": {
       "first_seen": "2026-11-15",
       "days_on_list": 1,
-      "last_seen": "2026-11-15",
-      "last_stars": 1218,
+      "last_seen": "2026-11-17",
+      "last_stars": 2500,
       "category": "llm",
       "language": "Python",
-      "last_pushed_at": "2026-11-14T18:25:10Z",
+      "last_pushed_at": "2026-11-17",
       "graduated": false
     },
     "NVIDIA/SkillSpector": {
@@ -1429,11 +1429,11 @@
     "Tencent/LoopForge": {
       "first_seen": "2026-11-15",
       "days_on_list": 1,
-      "last_seen": "2026-11-15",
-      "last_stars": 817,
-      "category": "tools",
+      "last_seen": "2026-11-17",
+      "last_stars": 2293,
+      "category": "llm",
       "language": "Go",
-      "last_pushed_at": "2026-11-14T18:46:03Z",
+      "last_pushed_at": "2026-11-17",
       "graduated": false
     },
     "Tencent/WeKnora": {
@@ -1751,13 +1751,13 @@
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-07-27",
-      "last_seen": "2026-11-16",
-      "days_on_list": 2,
-      "last_stars": 51907,
+      "last_seen": "2026-11-17",
+      "days_on_list": 3,
+      "last_stars": 52837,
       "category": "tools",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-11-15"
+      "last_pushed_at": "2026-11-16"
     },
     "alibaba/page-agent": {
       "first_seen": "2026-07-05",
@@ -3020,12 +3020,12 @@
     },
     "elementalsouls/Claude-BugHunter": {
       "first_seen": "2026-11-15",
-      "days_on_list": 2,
-      "last_seen": "2026-11-16",
-      "last_stars": 6193,
+      "days_on_list": 3,
+      "last_seen": "2026-11-17",
+      "last_stars": 7235,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-11-15",
+      "last_pushed_at": "2026-11-16",
       "graduated": false
     },
     "elstongun/leviathan": {
@@ -3888,13 +3888,13 @@
     },
     "ifixai-ai/iFixAi": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-11-17",
       "days_on_list": 1,
-      "last_stars": 44777,
+      "last_stars": 46037,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-11T17:14:00Z"
+      "last_pushed_at": "2026-11-13"
     },
     "infiniflow/ragflow": {
       "first_seen": "2026-06-11",
@@ -6997,13 +6997,13 @@
     },
     "ag-ui-protocol/ag-ui": {
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "days_on_list": 1,
-      "last_stars": 17723,
+      "last_seen": "2026-11-17",
+      "days_on_list": 2,
+      "last_stars": 18743,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-15"
+      "last_pushed_at": "2026-11-17"
     },
     "antithesishq/bombadil": {
       "first_seen": "2026-11-16",
@@ -7024,10 +7024,30 @@
       "language": "Go",
       "graduated": false,
       "last_pushed_at": "2026-11-15"
+    },
+    "kajisho5/ffmpeg-skill": {
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-17",
+      "days_on_list": 1,
+      "last_stars": 6493,
+      "category": "tools",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-16"
+    },
+    "s0ld13rr/pentestcode": {
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-17",
+      "days_on_list": 1,
+      "last_stars": 1085,
+      "category": "security",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-11-05"
     }
   },
-  "last_updated": "2026-11-16",
-  "updated": "2026-11-16",
-  "last_run": "2026-11-16",
-  "count": 707
+  "last_updated": "2026-11-17",
+  "updated": "2026-11-17",
+  "last_run": "2026-11-17",
+  "count": 709
 }
