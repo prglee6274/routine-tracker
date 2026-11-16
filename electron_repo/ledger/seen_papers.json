@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-15",
-  "last_run": "2026-11-15",
+  "last_updated": "2026-11-16",
+  "last_run": "2026-11-16",
   "_comment": "Every paper already triaged. The daily watch normalizes candidate titles (lowercase, alphanumerics + single spaces) and skips any whose title_norm already appears in in_scope or excluded. New, in-scope titles get a note in papers/ and a new in_scope entry.",
   "in_scope": [
     {
@@ -2790,6 +2790,14 @@
       "venue": "arXiv (to appear IEEE S&P 2027)",
       "year": 2026,
       "reason": "Browser-extension NativeMessaging attacks (1Password, EU eID, Google Drive); abstract does not mention Electron/CEF/WebView — browser<->native-app boundary, not an Electron app study. Abstract-only triage."
+    },
+    {
+      "title": "SPARE: Securing Progressive Web Applications Against Unauthorized Replications",
+      "title_norm": "spare securing progressive web applications against unauthorized replications",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2508.07053",
+      "reason": "PWA replication/cloning defense on the open web; no Electron/desktop-runtime angle; not at a tracked venue (abstract-level triage, 2026-11-16)."
     }
   ],
   "context_non_venue": [
