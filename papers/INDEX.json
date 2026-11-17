@@ -34179,6 +34179,199 @@
     "data_extraction",
     "pii_leakage"
    ]
+  },
+  "2611.20148": {
+   "version": "v1",
+   "title": "Centered Ablation: Why Last-Layer Directional Ablation Under-Fires or Collapses, and a Closed-Form Fix",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "directional ablation",
+    "refusal direction",
+    "logit bias",
+    "common mode",
+    "Centered Ablation"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "activation_steering",
+    "mechanistic_position"
+   ]
+  },
+  "2611.19764": {
+   "version": "v1",
+   "title": "Compositional Exploits in Autonomous Coding Agents: Attack Mechanics and Ephemeral Defense",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "coding agents",
+    "compositional exploits",
+    "tool chaining",
+    "CompGuard",
+    "Landlock"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "prompt_injection",
+    "defense_mechanism"
+   ]
+  },
+  "2611.18601": {
+   "version": "v1",
+   "title": "Jailbreak LLMs with Linguistic Style as a Hidden Attack Surface",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "jailbreak",
+    "linguistic style",
+    "refusal representation",
+    "style-aware DPO",
+    "LLaMA-3.1"
+   ],
+   "category": "security",
+   "subtopics": [
+    "jailbreak",
+    "mechanistic_position",
+    "defense_mechanism"
+   ]
+  },
+  "2611.19207": {
+   "version": "v1",
+   "title": "On-policy distillation as a Backdoor Propagation Channel",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "on-policy distillation",
+    "backdoor transfer",
+    "teacher-student",
+    "post-training",
+    "LLM supply chain"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor",
+    "alignment_robustness"
+   ]
+  },
+  "2611.19304": {
+   "version": "v1",
+   "title": "A Backdoor Trigger Is Legible in Fine-Tune Weights",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "backdoor trigger recovery",
+    "weight-space analysis",
+    "static detection",
+    "fine-tuned checkpoint",
+    "data-free"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor",
+    "defense_mechanism"
+   ]
+  },
+  "2611.19499": {
+   "version": "v1",
+   "title": "Do Probing and Steering Favor the Same Directions Within and Across Language Models?",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "probing",
+    "steering vectors",
+    "mean difference",
+    "cross-model transfer",
+    "abstention"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "probing",
+    "activation_steering",
+    "representation"
+   ]
+  },
+  "2611.20441": {
+   "version": "v1",
+   "title": "Abstention Direction in Large Language Models: Mechanistic Interpretability of Abstention Across Query Ambiguity, Knowledge Limits, and Safety Alignment",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "abstention direction",
+    "refusal direction",
+    "activation steering",
+    "knowledge limits",
+    "query ambiguity"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "activation_steering",
+    "representation",
+    "mechanistic_position"
+   ]
+  },
+  "2611.20389": {
+   "version": "v1",
+   "title": "Where the Evidence Lives: Measuring Privacy and Diagnosability of Exported AI-Agent Traces",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "agent traces",
+    "trace export",
+    "pseudonymization",
+    "re-identification",
+    "multi-tenant"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "agent_privacy",
+    "pii_leakage"
+   ]
+  },
+  "2611.18658": {
+   "version": "v1",
+   "title": "Rethinking the Verification of Machine Unlearning",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "machine unlearning verification",
+    "deceptive response",
+    "representation verification",
+    "RUV",
+    "audit"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning"
+   ]
+  },
+  "2611.19427": {
+   "version": "v1",
+   "title": "Memorization Lives in a Few Attention Heads: Mitigating Memorization in Diffusion Models via Projection-Based Suppression",
+   "first_seen": "2026-11-18",
+   "last_updated": "2026-11-18",
+   "folder": "2026-11-18",
+   "keywords": [
+    "diffusion memorization",
+    "cross-attention heads",
+    "inference-time mitigation",
+    "head suppression",
+    "copyright"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "data_extraction",
+    "interp_method"
+   ]
   }
  },
  "_taxonomy": {
@@ -34221,7 +34414,7 @@
    ]
   }
  },
- "last_run": "2026-11-17",
+ "last_run": "2026-11-18",
  "_meta": {
   "last_run": "2026-09-20"
  }

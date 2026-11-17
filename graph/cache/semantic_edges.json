@@ -3530,5 +3530,41 @@
  "2611.18514->2605.29358": {
   "type": "background",
   "evidence": "Cited as an example of SAEs trained on text corpora when motivating agentic feature discovery."
+ },
+ "2611.19207->2605.25525": {
+  "type": "background",
+  "evidence": "cited in references for feature distillation in continual LLM learning"
+ },
+ "2611.19304->2605.04209": {
+  "type": "background",
+  "evidence": "related work on undetectable backdoors hidden in model parameters"
+ },
+ "2611.19304->2605.30189": {
+  "type": "compares",
+  "evidence": "prior weight-level detection of backdoored adapters, contrasted with static trigger reading"
+ },
+ "2611.19304->2610.28045": {
+  "type": "background",
+  "evidence": "cites argument that poisoning-based backdoors are not cryptographic"
+ },
+ "2611.19764->2606.10525": {
+  "type": "background",
+  "evidence": "prior automated prompt injection attacks in agentic environments"
+ },
+ "2611.19764->2606.15242": {
+  "type": "extends",
+  "evidence": "builds on benign-in-isolation/harmful-in-composition risks in agent skill ecosystems"
+ },
+ "2611.20389->2606.22864": {
+  "type": "background",
+  "evidence": "cited related work on agent security evaluation"
+ },
+ "2611.20389->2609.03464": {
+  "type": "background",
+  "evidence": "related work on PII detection robustness"
+ },
+ "2611.20441->2609.00760": {
+  "type": "extends",
+  "evidence": "extends unified knowledge/safety refusal analysis to three abstention perspectives"
  }
 }
