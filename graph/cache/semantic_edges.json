@@ -3566,5 +3566,25 @@
  "2611.20441->2609.00760": {
   "type": "extends",
   "evidence": "extends unified knowledge/safety refusal analysis to three abstention perspectives"
+ },
+ "2611.08922->2605.29358": {
+  "type": "background",
+  "evidence": "Glyph builds on SAE feature extraction popularized by Scaling Monosemanticity; cited as prior SAE work"
+ },
+ "2611.20371->2605.18537": {
+  "type": "compares",
+  "evidence": "Discusses Modell (2026) manifold probing/steering as related work that does not causally compare probing methods"
+ },
+ "2611.22583->2606.15057": {
+  "type": "background",
+  "evidence": "Adaptive-attack evaluation of agent defenses cited as motivation; context header-only"
+ },
+ "2611.22583->2608.27496": {
+  "type": "baseline",
+  "evidence": "Prior indirect-prompt-injection defense (ROPE) cited among hand-designed defenses; context header-only"
+ },
+ "2611.22583->2609.14987": {
+  "type": "baseline",
+  "evidence": "Prior pre-execution auditing IPI defense (ActGuard) cited among static defenses; context header-only"
  }
 }

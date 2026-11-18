@@ -34372,6 +34372,196 @@
     "data_extraction",
     "interp_method"
    ]
+  },
+  "2611.08922": {
+   "version": "v1",
+   "title": "Glyph: An Interpretability Engine for AI-Driven Scientific Discovery in Clinical Data",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "sparse autoencoder",
+    "clinical foundation model",
+    "concept interpretation",
+    "scientific discovery",
+    "feature attribution"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "sae",
+    "interp_method"
+   ]
+  },
+  "2611.21832": {
+   "version": "v1",
+   "title": "Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "research sabotage",
+    "AI R&D automation",
+    "auditing",
+    "red-team/blue-team",
+    "AI control"
+   ],
+   "category": "security",
+   "subtopics": [
+    "red_teaming",
+    "agent_safety"
+   ]
+  },
+  "2611.23112": {
+   "version": "v1",
+   "title": "Large-scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors in Language Models",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "neuron community discovery",
+    "MLP neurons",
+    "causal sufficiency",
+    "community detection",
+    "Llama-3.1-8B"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "circuits",
+    "feature_attribution"
+   ]
+  },
+  "2611.20459": {
+   "version": "v1",
+   "title": "Designing Deceptive Model Organisms that Successfully Evade Auditing",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "sandbagging",
+    "model organisms",
+    "deceptive alignment",
+    "auditing evasion",
+    "security game"
+   ],
+   "category": "security",
+   "subtopics": [
+    "alignment_robustness",
+    "safety_eval"
+   ]
+  },
+  "2611.22583": {
+   "version": "v1",
+   "title": "Evolution Under Fire: Evolving Agent Safety Harnesses with Adaptive Injection Stressors",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "indirect prompt injection",
+    "safety harness evolution",
+    "adaptive attacks",
+    "tree search",
+    "AgentDyn"
+   ],
+   "category": "security",
+   "subtopics": [
+    "prompt_injection",
+    "defense_mechanism",
+    "agent_safety"
+   ]
+  },
+  "2611.22223": {
+   "version": "v1",
+   "title": "GapLeak: When Privacy-Preserving LLM-based Web Agents Become a Privacy Risk",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "LLM web agents",
+    "data minimization",
+    "information gap",
+    "unauthorized disclosure",
+    "least privilege"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "agent_privacy",
+    "pii_leakage"
+   ]
+  },
+  "2611.22292": {
+   "version": "v1",
+   "title": "Dressed in Authority: Practical Black-Box Jailbreaking of MLLMs via Visual Trust Bias",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "MLLM jailbreak",
+    "visual trust bias",
+    "authoritative templates",
+    "black-box attack",
+    "natural image-text pairs"
+   ],
+   "category": "security",
+   "subtopics": [
+    "jailbreak",
+    "multimodal_attack"
+   ]
+  },
+  "2611.20371": {
+   "version": "v1",
+   "title": "Pretty Linear Liars: Unregularized Probes Favor Intervention-Unfaithful Features",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "linear probes",
+    "intervention faithfulness",
+    "ridge regularization",
+    "spurious directions",
+    "OLS"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "probing",
+    "representation"
+   ]
+  },
+  "2611.21923": {
+   "version": "v1",
+   "title": "Wrong Input, Wrong Threshold: Re-evaluating Adversarial Facial Privacy",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "adversarial facial privacy",
+    "face recognition",
+    "evaluation protocol",
+    "face alignment",
+    "paired cosine shift"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "pii_leakage"
+   ]
+  },
+  "2611.18909": {
+   "version": "v1",
+   "title": "Quantifying Membership Inference Risks in Genomic Data Sharing: The Role of Attacker's Auxiliary Information",
+   "first_seen": "2026-11-19",
+   "last_updated": "2026-11-19",
+   "folder": "2026-11-19",
+   "keywords": [
+    "membership inference",
+    "genomic data sharing",
+    "local differential privacy",
+    "PCA",
+    "pre-release auditing"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "membership_inference",
+    "differential_privacy"
+   ]
   }
  },
  "_taxonomy": {
@@ -34414,7 +34604,7 @@
    ]
   }
  },
- "last_run": "2026-11-18",
+ "last_run": "2026-11-19",
  "_meta": {
   "last_run": "2026-09-20"
  }
