@@ -3586,5 +3586,73 @@
  "2611.22583->2609.14987": {
   "type": "baseline",
   "evidence": "Prior pre-execution auditing IPI defense (ActGuard) cited among static defenses; context header-only"
+ },
+ "2611.21705->2605.29358": {
+  "type": "background",
+  "evidence": "cites SAE feature work as background for locating moral features"
+ },
+ "2611.21705->2607.15495": {
+  "type": "baseline",
+  "evidence": "uses Jacobian lens method from this work as analysis tool"
+ },
+ "2611.24102->2608.17659": {
+  "type": "background",
+  "evidence": "related runtime environmental-injection benchmark for GUI agents"
+ },
+ "2611.24102->2608.23471": {
+  "type": "background",
+  "evidence": "related runtime injection attack cited in related work"
+ },
+ "2611.24313->2605.17634": {
+  "type": "background",
+  "evidence": "motivates prompt injection as unsolved agent risk"
+ },
+ "2611.24313->2606.10525": {
+  "type": "background",
+  "evidence": "prior assessment of automated PI attacks; ASR-centric red teaming"
+ },
+ "2611.24313->2606.15441": {
+  "type": "compares",
+  "evidence": "defense evaluated against AutoPI adaptive attacks"
+ },
+ "2611.24313->2607.26115": {
+  "type": "compares",
+  "evidence": "RL-based automated red teamer contrasted with coverage-focused AutoPI"
+ },
+ "2611.24313->2608.05108": {
+  "type": "compares",
+  "evidence": "prior agentic PI red-teaming system compared against"
+ },
+ "2611.24313->2608.27496": {
+  "type": "compares",
+  "evidence": "PI defense evaluated as target"
+ },
+ "2611.24313->2609.33628": {
+  "type": "compares",
+  "evidence": "curriculum-RL PI red teaming as ASR-focused alternative"
+ },
+ "2611.24313->2610.24999": {
+  "type": "extends",
+  "evidence": "builds directly on PIAtlas taxonomy for guidance and coverage"
+ },
+ "2611.24362->2608.21500": {
+  "type": "baseline",
+  "evidence": "on-policy distillation PI defense used as baseline"
+ },
+ "2611.24475->2605.08513": {
+  "type": "extends",
+  "evidence": "extends single-neuron intervention findings to multi-agent concealment"
+ },
+ "2611.24475->2609.24967": {
+  "type": "background",
+  "evidence": "prior evidence of collective misalignment/collusion in agents"
+ },
+ "2611.24491->2605.30322": {
+  "type": "compares",
+  "evidence": "alternative automated alignment auditing approach for realism"
+ },
+ "2611.24654->2606.10989": {
+  "type": "baseline",
+  "evidence": "null-space constrained LoRA unlearning used as baseline"
  }
 }

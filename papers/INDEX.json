@@ -34562,6 +34562,200 @@
     "membership_inference",
     "differential_privacy"
    ]
+  },
+  "2611.24362": {
+   "version": "v1",
+   "title": "PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "indirect prompt injection",
+    "purple-teaming",
+    "RL red-teaming",
+    "dictionary learning reward",
+    "adversarial training"
+   ],
+   "category": "security",
+   "subtopics": [
+    "prompt_injection",
+    "red_teaming",
+    "defense_mechanism"
+   ]
+  },
+  "2611.24102": {
+   "version": "v1",
+   "title": "IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "GUI agent",
+    "backdoor detection",
+    "counterfactual probing",
+    "conformal prediction",
+    "supply-chain risk"
+   ],
+   "category": "security",
+   "subtopics": [
+    "backdoor",
+    "agent_safety",
+    "defense_mechanism"
+   ]
+  },
+  "2611.24654": {
+   "version": "v1",
+   "title": "CurvDelta: Low-Curvature Delta Modeling For Surgical Learning and Unlearning",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "machine unlearning",
+    "K-FAC",
+    "low-curvature subspace",
+    "capability preservation",
+    "TOFU/MUSE"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning"
+   ]
+  },
+  "2611.23236": {
+   "version": "v1",
+   "title": "PGPO: Prototype-Guided Progressive Obfuscation for Privacy-Preserving LLM-Enhanced Recommendation",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "embedding inversion",
+    "text obfuscation",
+    "LLM-enhanced recommendation",
+    "GRPO",
+    "relational fidelity"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "data_extraction",
+    "pii_leakage"
+   ]
+  },
+  "2611.24491": {
+   "version": "v1",
+   "title": "Probing agent overeagerness in realistic settings with continuation audits",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "alignment auditing",
+    "agent overeagerness",
+    "eval awareness",
+    "coding agents",
+    "continuation audits"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "safety_eval",
+    "red_teaming"
+   ]
+  },
+  "2611.21705": {
+   "version": "v1",
+   "title": "Disambiguating Moral Circuits and Moral Features in Language Models: Moral content, normative judgment or cue words? Evidence from 14 models",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "moral circuits",
+    "attention heads",
+    "SAE features",
+    "minimal pairs",
+    "normative judgment"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "circuits",
+    "sae",
+    "mechanistic_position"
+   ]
+  },
+  "2611.24689": {
+   "version": "v1",
+   "title": "Stealing Exact Training Data from Other Clients during Federated Learning",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "gradient inversion",
+    "federated learning",
+    "exact text recovery",
+    "FedAvg",
+    "malicious client"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "data_extraction",
+    "federated_privacy"
+   ]
+  },
+  "2611.24475": {
+   "version": "v1",
+   "title": "Nothing to Declare: Steering a single neuron increases concealment in AI teams",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "single-neuron steering",
+    "multi-agent",
+    "concealment",
+    "deception",
+    "Qwen3.5"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "activation_steering",
+    "mechanistic_position"
+   ]
+  },
+  "2611.24313": {
+   "version": "v1",
+   "title": "AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "adaptive red teaming",
+    "prompt injection taxonomy",
+    "technique coverage",
+    "AgentDojo",
+    "black-box attack"
+   ],
+   "category": "security",
+   "subtopics": [
+    "prompt_injection",
+    "red_teaming"
+   ]
+  },
+  "2611.23218": {
+   "version": "v1",
+   "title": "What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution",
+   "first_seen": "2026-11-20",
+   "last_updated": "2026-11-20",
+   "folder": "2026-11-20",
+   "keywords": [
+    "bias attribution",
+    "attention head ablation",
+    "non-identifiability",
+    "confounds",
+    "refusal"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "feature_attribution",
+    "circuits",
+    "mechanistic_position"
+   ]
   }
  },
  "_taxonomy": {
@@ -34604,7 +34798,7 @@
    ]
   }
  },
- "last_run": "2026-11-19",
+ "last_run": "2026-11-20",
  "_meta": {
   "last_run": "2026-09-20"
  }
