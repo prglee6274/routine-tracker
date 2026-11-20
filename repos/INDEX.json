@@ -556,13 +556,13 @@
     },
     "HKUDS/CLI-Anything": {
       "first_seen": "2026-05-18",
-      "last_seen": "2026-08-27",
+      "last_seen": "2026-11-21",
       "days_on_list": 1,
-      "last_stars": 48292,
+      "last_stars": 61240,
       "category": "tools",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-08-27"
+      "last_pushed_at": "2026-11-20"
     },
     "HKUDS/DeepTutor": {
       "first_seen": "2026-07-17",
@@ -1053,10 +1053,10 @@
     },
     "NVIDIA/SkillSpector": {
       "first_seen": "2026-06-16",
-      "last_seen": "2026-11-14",
-      "days_on_list": 5,
-      "last_stars": 25854,
-      "last_pushed_at": "2026-11-13T18:13:18Z",
+      "last_seen": "2026-11-21",
+      "days_on_list": 1,
+      "last_stars": 27048,
+      "last_pushed_at": "2026-11-19",
       "category": "security",
       "language": "Python",
       "graduated": false
@@ -1408,13 +1408,13 @@
     },
     "Tencent/AI-Infra-Guard": {
       "first_seen": "2026-05-26",
-      "last_seen": "2026-11-10",
-      "days_on_list": 2,
-      "last_stars": 7447,
+      "last_seen": "2026-11-21",
+      "days_on_list": 1,
+      "last_stars": 7599,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-05"
+      "last_pushed_at": "2026-11-20"
     },
     "Tencent/BrowserSkill": {
       "first_seen": "2026-09-18",
@@ -3200,13 +3200,13 @@
     },
     "firecrawl/firecrawl": {
       "first_seen": "2026-07-07",
-      "last_seen": "2026-11-13",
-      "days_on_list": 2,
-      "last_stars": 201234,
+      "last_seen": "2026-11-21",
+      "days_on_list": 1,
+      "last_stars": 205067,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-12"
+      "last_pushed_at": "2026-11-20"
     },
     "firecrawl/pdf-inspector": {
       "first_seen": "2026-08-04",
@@ -4010,13 +4010,13 @@
     },
     "jingyaogong/minimind": {
       "first_seen": "2026-09-02",
-      "last_seen": "2026-09-02",
+      "last_seen": "2026-11-21",
       "days_on_list": 1,
-      "last_stars": 56938,
+      "last_stars": 67615,
       "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-08-31"
+      "last_pushed_at": "2026-11-18"
     },
     "jlcodes99/cockpit-tools": {
       "first_seen": "2026-09-25",
@@ -4935,13 +4935,13 @@
     },
     "mvanhorn/last30days-skill": {
       "first_seen": "2026-07-28",
-      "last_seen": "2026-11-20",
-      "days_on_list": 1,
-      "last_stars": 70684,
+      "last_seen": "2026-11-21",
+      "days_on_list": 2,
+      "last_stars": 71343,
       "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-19"
+      "last_pushed_at": "2026-11-20"
     },
     "mvschwarz/openrig": {
       "first_seen": "2026-09-29",
@@ -7049,13 +7049,13 @@
     },
     "google-research/paper-orchestra": {
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-20",
-      "days_on_list": 3,
-      "last_stars": 4943,
+      "last_seen": "2026-11-21",
+      "days_on_list": 4,
+      "last_stars": 5388,
       "category": "llm",
       "language": "Python",
-      "graduated": false,
-      "last_pushed_at": "2026-11-16"
+      "graduated": true,
+      "last_pushed_at": "2026-11-15"
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "2026-11-19",
@@ -7069,13 +7069,13 @@
     },
     "opensandbox-group/OpenSandbox": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-20",
-      "days_on_list": 2,
-      "last_stars": 17648,
+      "last_seen": "2026-11-21",
+      "days_on_list": 3,
+      "last_stars": 17724,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-11-19"
+      "last_pushed_at": "2026-11-20"
     },
     "agent-substrate/substrate": {
       "first_seen": "2026-11-20",
@@ -7126,10 +7126,30 @@
       "language": "Python",
       "graduated": false,
       "last_pushed_at": "2026-11-19"
+    },
+    "mjmirza/app-store-compliance": {
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-21",
+      "days_on_list": 1,
+      "last_stars": 2599,
+      "category": "tools",
+      "language": "Shell",
+      "graduated": false,
+      "last_pushed_at": "2026-11-19"
+    },
+    "Tracer-Cloud/opensre": {
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-21",
+      "days_on_list": 1,
+      "last_stars": 13522,
+      "category": "tools",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-20"
     }
   },
-  "last_updated": "2026-11-20",
-  "updated": "2026-11-20",
-  "last_run": "2026-11-20",
-  "count": 717
+  "last_updated": "2026-11-21",
+  "updated": "2026-11-21",
+  "last_run": "2026-11-21",
+  "count": 719
 }
