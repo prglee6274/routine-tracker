@@ -3654,5 +3654,29 @@
  "2611.24654->2606.10989": {
   "type": "baseline",
   "evidence": "null-space constrained LoRA unlearning used as baseline"
+ },
+ "2611.25165->2605.29358": {
+  "type": "background",
+  "evidence": "cites Scaling Monosemanticity as SAE background for monosemanticity"
+ },
+ "2611.25640->2610.32516": {
+  "type": "compares",
+  "evidence": "contrasts linear-guardedness erasure with nonlinear SPLINCE-style erasure"
+ },
+ "2611.25669->2610.13132": {
+  "type": "compares",
+  "evidence": "related DP LLM inference method, alternative to noise-based protection"
+ },
+ "2611.26117->2607.01518": {
+  "type": "compares",
+  "evidence": "prior energy-latency slowdown attack on LVLMs; ChronoPatch removes white-box needs"
+ },
+ "2611.26590->2607.15495": {
+  "type": "extends",
+  "evidence": "extends global-workspace/Jacobian-lens analysis from LMs to VLMs"
+ },
+ "2611.26627->2610.04283": {
+  "type": "extends",
+  "evidence": "builds on translating weight adaptation into activation steering"
  }
 }
