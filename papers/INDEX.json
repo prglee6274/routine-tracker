@@ -34949,6 +34949,190 @@
     "pii_leakage",
     "unlearning"
    ]
+  },
+  "2611.26298": {
+   "version": "v1",
+   "title": "DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "dynamic safety awareness",
+    "multi-turn multimodal",
+    "MLLM safety benchmark",
+    "contextual risk"
+   ],
+   "category": "security",
+   "subtopics": [
+    "safety_eval",
+    "multimodal_attack"
+   ]
+  },
+  "2611.24619": {
+   "version": "v1",
+   "title": "GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "sparse autoencoder probe",
+    "Boolean circuit classifier",
+    "LLM monitoring",
+    "vLLM serving",
+    "Gemma-2-9B"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "sae",
+    "probing"
+   ]
+  },
+  "2611.24231": {
+   "version": "v1",
+   "title": "What Survives the Shift from Text to Pixels? Conditional Protection against Prompt Injection in Image-Rendered Documents",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "indirect prompt injection",
+    "image-rendered documents",
+    "multimodal LLM",
+    "activation patching"
+   ],
+   "category": "security",
+   "subtopics": [
+    "prompt_injection",
+    "multimodal_attack"
+   ]
+  },
+  "2611.25056": {
+   "version": "v1",
+   "title": "Attacks and Defenses in Decentralized Multi-Agent Systems with Hop-by-Hop Task Decomposition and Delegation",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "decentralized multi-agent",
+    "task delegation",
+    "malicious agent",
+    "verified execution trace",
+    "auditor"
+   ],
+   "category": "security",
+   "subtopics": [
+    "agent_safety",
+    "red_teaming"
+   ]
+  },
+  "2611.23704": {
+   "version": "v1",
+   "title": "Localizing Text Anonymization for Trustworthy AI: Extending RAT-Bench to Malaysian Microdata and PII",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "text anonymization",
+    "RAT-Bench",
+    "re-identification",
+    "PII",
+    "LLM attacker",
+    "Bahasa Malaysia"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "pii_leakage"
+   ]
+  },
+  "2611.25719": {
+   "version": "v1",
+   "title": "SteerTrace: Tracing How Target Attacks Steer World Action Models",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "world action model",
+    "targeted universal attack",
+    "causal tracing",
+    "FFN neurons",
+    "robot policy"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "circuits",
+    "feature_attribution"
+   ]
+  },
+  "2611.24000": {
+   "version": "v1",
+   "title": "A Mechanistic Analysis of In-Context Learning and Out-of-Context Hallucination",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "in-context learning",
+    "out-of-context hallucination",
+    "functional roles",
+    "first-order decomposition",
+    "causal analysis"
+   ],
+   "category": "interp",
+   "subtopics": [
+    "mechanistic_position",
+    "feature_attribution"
+   ]
+  },
+  "2611.25073": {
+   "version": "v1",
+   "title": "PriTabICL: Differentially Private Tabular In-Context Learning with Task-Aligned Cluster-Wise Synthesis",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "differential privacy",
+    "tabular in-context learning",
+    "DP data synthesis",
+    "cluster-wise synthesis"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "differential_privacy"
+   ]
+  },
+  "2611.24936": {
+   "version": "v1",
+   "title": "Jailbreak Detection on Large Language Models via Contrastive Prototype Structures",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "jailbreak detection",
+    "contrastive learning",
+    "prototype inference",
+    "Llama Guard"
+   ],
+   "category": "security",
+   "subtopics": [
+    "jailbreak",
+    "defense_mechanism"
+   ]
+  },
+  "2611.25301": {
+   "version": "v1",
+   "title": "SplitReAlign: Partition-Aware Representation Realignment for Split Federated Unlearning",
+   "first_seen": "2026-11-22",
+   "last_updated": "2026-11-22",
+   "folder": "2026-11-22",
+   "keywords": [
+    "split federated unlearning",
+    "class-wise forgetting",
+    "representation realignment",
+    "split learning"
+   ],
+   "category": "privacy",
+   "subtopics": [
+    "unlearning",
+    "federated_privacy"
+   ]
   }
  },
  "_taxonomy": {
@@ -34991,7 +35175,7 @@
    ]
   }
  },
- "last_run": "2026-11-21",
+ "last_run": "2026-11-22",
  "_meta": {
   "last_run": "2026-09-20"
  }
