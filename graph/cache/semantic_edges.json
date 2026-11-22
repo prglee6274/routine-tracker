@@ -3694,5 +3694,21 @@
  "2611.25056->2607.07989": {
   "type": "background",
   "evidence": "cited as related multi-agent failure attribution work"
+ },
+ "2611.21348->2605.29358": {
+  "type": "background",
+  "evidence": "cites SAE as standard tool for decomposing activations"
+ },
+ "2611.21348->2608.25941": {
+  "type": "extends",
+  "evidence": "same authors' prior SAE robustness work (pruning) extended to self-consuming training"
+ },
+ "2611.25929->2608.05409": {
+  "type": "background",
+  "evidence": "related work on syntactic mood sensitivity undermining safety alignment"
+ },
+ "2611.26450->2608.03913": {
+  "type": "compares",
+  "evidence": "listed in comparison table of circuit compilation/extraction approaches"
  }
 }
