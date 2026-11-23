@@ -3710,5 +3710,57 @@
  "2611.26450->2608.03913": {
   "type": "compares",
   "evidence": "listed in comparison table of circuit compilation/extraction approaches"
+ },
+ "2611.26711->2605.05115": {
+  "type": "background",
+  "evidence": "Cited among works on representations beyond the linear representation hypothesis."
+ },
+ "2611.26747->2606.28061": {
+  "type": "background",
+  "evidence": "Related tool-agent privacy benchmark; reference-list level citation."
+ },
+ "2611.27032->2607.07184": {
+  "type": "background",
+  "evidence": "Cited as motivation: evaluation vs deployment gap and evaluation awareness."
+ },
+ "2611.27046->2608.16026": {
+  "type": "background",
+  "evidence": "Related agent privacy-inference work; reference-list level citation."
+ },
+ "2611.27425->2607.25479": {
+  "type": "background",
+  "evidence": "Prior VLM supply-chain backdoor work cited in related work."
+ },
+ "2611.27425->2611.15118": {
+  "type": "compares",
+  "evidence": "Dormant-neuron backdoor work cited as leveraging the same edit-location pattern observed in TrojanMaxxing agents."
+ },
+ "2611.27425->2611.17395": {
+  "type": "extends",
+  "evidence": "Prior WSP-backdoor studies shown feasible; TrojanMaxxing extends to visually-triggered backdoors in general VLMs."
+ },
+ "2611.27426->2608.05578": {
+  "type": "background",
+  "evidence": "Safety-training-modification detection cited as related audit work."
+ },
+ "2611.27426->2609.09793": {
+  "type": "extends",
+  "evidence": "Single-direction refusal attack on 320B MoE; Cleave builds on refusal-direction extraction and adds selective, audit-evading weight edits."
+ },
+ "2611.27504->2607.15495": {
+  "type": "background",
+  "evidence": "Jacobian lens method from this work used as an analysis tool."
+ },
+ "2611.27504->2608.16577": {
+  "type": "extends",
+  "evidence": "English-derived steering transfers across languages; this paper asks whether the assistant axis geometry is consistent across languages."
+ },
+ "2611.27652->2602.05859": {
+  "type": "background",
+  "evidence": "SAE interpretability/steering in DLMs cited as enabling prior work."
+ },
+ "2611.27652->2605.18253": {
+  "type": "background",
+  "evidence": "Prior DLM unlearning work; reference-list level citation."
  }
 }

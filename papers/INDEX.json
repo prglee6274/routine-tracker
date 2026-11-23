@@ -34951,10 +34951,10 @@
       ]
     },
     "2611.26298": {
-      "version": "v1",
+      "version": "v2",
       "title": "DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions",
       "first_seen": "2026-11-22",
-      "last_updated": "2026-11-22",
+      "last_updated": "2026-11-24",
       "folder": "2026-11-22",
       "keywords": [
         "dynamic safety awareness",
@@ -34966,7 +34966,8 @@
       "subtopics": [
         "safety_eval",
         "multimodal_attack"
-      ]
+      ],
+      "update": true
     },
     "2611.24619": {
       "version": "v1",
@@ -35300,6 +35301,176 @@
       "subtopics": [
         "differential_privacy"
       ]
+    },
+    "2611.24025": {
+      "version": "v1",
+      "title": "Intent Contracts: Taking Tools Away from Agents",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "intent contracts",
+        "tool-using agents",
+        "trusted executor",
+        "authorization interface",
+        "AmPermBench"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism"
+      ]
+    },
+    "2611.27425": {
+      "version": "v1",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "weight-space programming",
+        "VLM backdoor",
+        "training-free trojan",
+        "agentic weight editing",
+        "visual trigger"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "multimodal_attack"
+      ]
+    },
+    "2611.26711": {
+      "version": "v1",
+      "title": "Parasite Features: Causal Abstraction Through Spurious Pathways",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "causal abstraction",
+        "distributed alignment search",
+        "parasite features",
+        "spurious pathways",
+        "interchange intervention"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "circuits"
+      ]
+    },
+    "2611.27426": {
+      "version": "v1",
+      "title": "Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "guardrail removal",
+        "weight editing",
+        "open-weight LLM",
+        "spectral coupling audit",
+        "selective unalignment"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "defense_mechanism"
+      ]
+    },
+    "2611.27032": {
+      "version": "v1",
+      "title": "Disentangling Verbalized Evaluation Awareness and Refusal through Neuron-Level Intervention",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "evaluation awareness",
+        "refusal",
+        "neuron-level intervention",
+        "large reasoning models",
+        "RLVR"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "probing"
+      ]
+    },
+    "2611.27046": {
+      "version": "v1",
+      "title": "Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "behavioral covert channel",
+        "web agent privacy",
+        "SNOOP",
+        "query reconstruction",
+        "selection-obfuscated retrieval"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "data_extraction"
+      ]
+    },
+    "2611.26747": {
+      "version": "v1",
+      "title": "SkillPrivus: Uncovering PRIVacy of USe Harms in Agentic Skills",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "agent skills",
+        "contextual integrity",
+        "static audit",
+        "privacy-of-use",
+        "skill marketplace"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "pii_leakage"
+      ]
+    },
+    "2611.27504": {
+      "version": "v1",
+      "title": "The Assistant Persona Differs Across Languages in Activation Space",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "assistant persona direction",
+        "multilingual safety",
+        "activation space",
+        "persona jailbreak",
+        "Qwen3-32B"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "activation_steering"
+      ]
+    },
+    "2611.27652": {
+      "version": "v1",
+      "title": "Auditing Post-Training Unlearning in Diffusion Language Models using Sparse Autoencoders",
+      "first_seen": "2026-11-24",
+      "last_updated": "2026-11-24",
+      "folder": "2026-11-24",
+      "keywords": [
+        "machine unlearning",
+        "diffusion language models",
+        "sparse autoencoder",
+        "denoising-stage",
+        "WMDP"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -35342,7 +35513,7 @@
       ]
     }
   },
-  "last_run": "2026-11-23",
+  "last_run": "2026-11-24",
   "_meta": {
     "last_run": "2026-09-20"
   }
