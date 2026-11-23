@@ -556,9 +556,9 @@
     },
     "HKUDS/CLI-Anything": {
       "first_seen": "2026-05-18",
-      "last_seen": "2026-11-22",
-      "days_on_list": 2,
-      "last_stars": 61951,
+      "last_seen": "2026-11-23",
+      "days_on_list": 3,
+      "last_stars": 62645,
       "category": "tools",
       "language": "Python",
       "graduated": false,
@@ -1053,10 +1053,10 @@
     },
     "NVIDIA/SkillSpector": {
       "first_seen": "2026-06-16",
-      "last_seen": "2026-11-22",
-      "days_on_list": 2,
-      "last_stars": 27157,
-      "last_pushed_at": "2026-11-20",
+      "last_seen": "2026-11-23",
+      "days_on_list": 3,
+      "last_stars": 27281,
+      "last_pushed_at": "2026-11-22",
       "category": "security",
       "language": "Python",
       "graduated": false
@@ -1459,13 +1459,13 @@
     },
     "TencentCloud/CubeSandbox": {
       "first_seen": "2026-07-09",
-      "last_seen": "2026-09-16",
+      "last_seen": "2026-11-24",
       "days_on_list": 1,
-      "last_stars": 12506,
+      "last_stars": 13414,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-09-15"
+      "last_pushed_at": "2026-11-23"
     },
     "TencentCloud/Octop": {
       "first_seen": "2026-09-17",
@@ -2653,13 +2653,13 @@
     },
     "cursor/plugins": {
       "first_seen": "2026-08-17",
-      "last_seen": "2026-08-30",
+      "last_seen": "2026-11-23",
       "days_on_list": 1,
-      "last_stars": 6133,
+      "last_stars": 18380,
       "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-08-28"
+      "last_pushed_at": "2026-11-22"
     },
     "czlonkowski/n8n-mcp": {
       "first_seen": "2026-05-16",
@@ -3022,11 +3022,11 @@
     "elementalsouls/Claude-BugHunter": {
       "first_seen": "2026-11-15",
       "days_on_list": 1,
-      "last_seen": "2026-11-20",
-      "last_stars": 12235,
+      "last_seen": "2026-11-24",
+      "last_stars": 19424,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-11-19",
+      "last_pushed_at": "2026-11-23",
       "graduated": true,
       "graduated_on": "2026-11-18"
     },
@@ -3200,13 +3200,13 @@
     },
     "firecrawl/firecrawl": {
       "first_seen": "2026-07-07",
-      "last_seen": "2026-11-22",
-      "days_on_list": 2,
-      "last_stars": 206004,
+      "last_seen": "2026-11-24",
+      "days_on_list": 4,
+      "last_stars": 207717,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-21"
+      "last_pushed_at": "2026-11-23"
     },
     "firecrawl/pdf-inspector": {
       "first_seen": "2026-08-04",
@@ -3360,13 +3360,13 @@
     },
     "getarcaneapp/arcane": {
       "first_seen": "2026-08-27",
-      "last_seen": "2026-11-20",
-      "days_on_list": 2,
-      "last_stars": 10109,
-      "category": "security",
+      "last_seen": "2026-11-24",
+      "days_on_list": 1,
+      "last_stars": 10337,
+      "category": "tools",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "last_pushed_at": "2026-11-23"
     },
     "getopenscreen/openscreen": {
       "first_seen": "2026-09-10",
@@ -4010,13 +4010,13 @@
     },
     "jingyaogong/minimind": {
       "first_seen": "2026-09-02",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-24",
       "days_on_list": 1,
-      "last_stars": 67615,
+      "last_stars": 69363,
       "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-18"
+      "last_pushed_at": "2026-11-23"
     },
     "jlcodes99/cockpit-tools": {
       "first_seen": "2026-09-25",
@@ -4885,13 +4885,13 @@
     },
     "multica-ai/multica": {
       "first_seen": "2026-08-01",
-      "last_seen": "2026-08-19",
+      "last_seen": "2026-11-24",
       "days_on_list": 1,
-      "last_stars": 46684,
-      "category": "tools",
+      "last_stars": 57544,
+      "category": "llm",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-08-18"
+      "last_pushed_at": "2026-11-23"
     },
     "multimodal-art-projection/YuE": {
       "first_seen": "2026-09-14",
@@ -4935,13 +4935,13 @@
     },
     "mvanhorn/last30days-skill": {
       "first_seen": "2026-07-28",
-      "last_seen": "2026-11-21",
-      "days_on_list": 2,
-      "last_stars": 71343,
+      "last_seen": "2026-11-23",
+      "days_on_list": 1,
+      "last_stars": 72589,
       "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "last_pushed_at": "2026-11-22"
     },
     "mvschwarz/openrig": {
       "first_seen": "2026-09-29",
@@ -5741,10 +5741,10 @@
     },
     "rtk-ai/rtk": {
       "first_seen": "2026-05-08",
-      "last_seen": "2026-11-02",
+      "last_seen": "2026-11-24",
       "days_on_list": 1,
-      "last_stars": 85242,
-      "last_pushed_at": "2026-11-02",
+      "last_stars": 87590,
+      "last_pushed_at": "2026-11-23",
       "category": "tools",
       "language": "Rust",
       "graduated": false
@@ -6216,13 +6216,13 @@
     },
     "t8y2/dbx": {
       "first_seen": "2026-08-01",
-      "last_seen": "2026-09-24",
+      "last_seen": "2026-11-24",
       "days_on_list": 1,
-      "last_stars": 20547,
+      "last_stars": 31224,
       "category": "tools",
       "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-09-23T18:13:46Z"
+      "last_pushed_at": "2026-11-23"
     },
     "tailscale/tailcat": {
       "first_seen": "2026-08-29",
@@ -6791,13 +6791,13 @@
     },
     "vxcontrol/pentagi": {
       "first_seen": "2026-07-09",
-      "last_seen": "2026-11-22",
-      "days_on_list": 1,
-      "last_stars": 34739,
+      "last_seen": "2026-11-24",
+      "days_on_list": 3,
+      "last_stars": 34863,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-11-13"
+      "last_pushed_at": "2026-10-22"
     },
     "wangzan101/Mika": {
       "first_seen": "2026-11-04",
@@ -7059,13 +7059,13 @@
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-23",
       "days_on_list": 1,
-      "last_stars": 10355,
+      "last_stars": 11840,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-18"
+      "last_pushed_at": "2026-11-20"
     },
     "opensandbox-group/OpenSandbox": {
       "first_seen": "2026-11-19",
@@ -7130,13 +7130,13 @@
     },
     "mjmirza/app-store-compliance": {
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-22",
-      "days_on_list": 2,
-      "last_stars": 3265,
+      "last_seen": "2026-11-23",
+      "days_on_list": 3,
+      "last_stars": 3855,
       "category": "tools",
       "language": "Shell",
       "graduated": false,
-      "last_pushed_at": "2026-11-19"
+      "last_pushed_at": "2026-11-22"
     },
     "Tracer-Cloud/opensre": {
       "first_seen": "2026-11-21",
@@ -7177,10 +7177,40 @@
       "language": "TypeScript",
       "graduated": false,
       "last_pushed_at": "2026-11-18"
+    },
+    "EL4CTEO/fast-anything": {
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "days_on_list": 1,
+      "last_stars": 1619,
+      "category": "tools",
+      "language": "Rust",
+      "graduated": false,
+      "last_pushed_at": "2026-11-22"
+    },
+    "ThreatDefence/agentic-attack-detections": {
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-11-23",
+      "days_on_list": 1,
+      "last_stars": 352,
+      "category": "security",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-22"
+    },
+    "zhouxiaoka/autoclip": {
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "days_on_list": 1,
+      "last_stars": 14290,
+      "category": "llm",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-11-23"
     }
   },
-  "last_updated": "2026-11-22",
-  "updated": "2026-11-22",
-  "last_run": "2026-11-22",
-  "count": 722
+  "last_updated": "2026-11-24",
+  "updated": "2026-11-24",
+  "last_run": "2026-11-24",
+  "count": 725
 }
