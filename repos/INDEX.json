@@ -556,10 +556,10 @@
     },
     "HKUDS/CLI-Anything": {
       "first_seen": "2026-05-18",
-      "last_seen": "2026-11-23",
-      "days_on_list": 3,
-      "last_stars": 62645,
-      "category": "tools",
+      "last_seen": "2026-11-25",
+      "days_on_list": 1,
+      "last_stars": 64580,
+      "category": "llm",
       "language": "Python",
       "graduated": false,
       "last_pushed_at": "2026-11-20"
@@ -2377,12 +2377,12 @@
     },
     "cathrynlavery/diagram-design": {
       "first_seen": "2026-08-12",
-      "last_seen": "2026-09-12",
+      "last_seen": "2026-11-25",
       "days_on_list": 1,
-      "last_stars": 38397,
+      "last_stars": 71825,
       "category": "tools",
       "language": "HTML",
-      "last_pushed_at": "2026-09-10"
+      "last_pushed_at": "2026-11-24"
     },
     "certimate-go/certimate": {
       "first_seen": "2026-07-31",
@@ -4010,9 +4010,9 @@
     },
     "jingyaogong/minimind": {
       "first_seen": "2026-09-02",
-      "last_seen": "2026-11-24",
-      "days_on_list": 1,
-      "last_stars": 69363,
+      "last_seen": "2026-11-25",
+      "days_on_list": 2,
+      "last_stars": 70081,
       "category": "llm",
       "language": "Python",
       "graduated": false,
@@ -4825,10 +4825,10 @@
     },
     "morluto/rea": {
       "first_seen": "2026-10-11",
-      "last_seen": "2026-11-14",
-      "days_on_list": 4,
-      "last_stars": 457256,
-      "last_pushed_at": "2026-11-13T12:00:00Z",
+      "last_seen": "2026-11-25",
+      "days_on_list": 1,
+      "last_stars": 476874,
+      "last_pushed_at": "2026-11-24",
       "category": "security",
       "language": "TypeScript",
       "graduated": false
@@ -4935,13 +4935,13 @@
     },
     "mvanhorn/last30days-skill": {
       "first_seen": "2026-07-28",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-25",
       "days_on_list": 1,
-      "last_stars": 72589,
+      "last_stars": 74051,
       "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-22"
+      "last_pushed_at": "2026-11-24"
     },
     "mvschwarz/openrig": {
       "first_seen": "2026-09-29",
@@ -6791,13 +6791,13 @@
     },
     "vxcontrol/pentagi": {
       "first_seen": "2026-07-09",
-      "last_seen": "2026-11-24",
-      "days_on_list": 3,
-      "last_stars": 34863,
+      "last_seen": "2026-11-25",
+      "days_on_list": 4,
+      "last_stars": 34948,
       "category": "security",
       "language": "Go",
-      "graduated": false,
-      "last_pushed_at": "2026-10-22"
+      "graduated": true,
+      "last_pushed_at": "2026-11-13"
     },
     "wangzan101/Mika": {
       "first_seen": "2026-11-04",
@@ -7130,23 +7130,23 @@
     },
     "mjmirza/app-store-compliance": {
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-23",
-      "days_on_list": 3,
-      "last_stars": 3855,
+      "last_seen": "2026-11-25",
+      "days_on_list": 1,
+      "last_stars": 5691,
       "category": "tools",
       "language": "Shell",
       "graduated": false,
-      "last_pushed_at": "2026-11-22"
+      "last_pushed_at": "2026-11-24"
     },
     "Tracer-Cloud/opensre": {
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-25",
       "days_on_list": 1,
-      "last_stars": 13522,
+      "last_stars": 15118,
       "category": "tools",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "last_pushed_at": "2026-11-24"
     },
     "FlashML-org/FreeVideo": {
       "first_seen": "2026-11-22",
@@ -7200,17 +7200,27 @@
     },
     "zhouxiaoka/autoclip": {
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "days_on_list": 1,
-      "last_stars": 14290,
+      "last_seen": "2026-11-25",
+      "days_on_list": 2,
+      "last_stars": 15234,
       "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-23"
+      "last_pushed_at": "2026-11-24"
+    },
+    "erkamyaman/safe-anything": {
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "days_on_list": 1,
+      "last_stars": 608,
+      "category": "security",
+      "language": "Rust",
+      "graduated": false,
+      "last_pushed_at": "2026-11-24"
     }
   },
-  "last_updated": "2026-11-24",
-  "updated": "2026-11-24",
+  "last_updated": "2026-11-25",
+  "updated": "2026-11-25",
   "last_run": "2026-11-24",
   "count": 725
 }
