@@ -3818,5 +3818,49 @@
   "2611.31015->2608.02820": {
     "type": "compares",
     "evidence": "contrasts trained latent computation with poisoned-cue CoT evasion"
+  },
+  "2611.31424->2605.24659": {
+    "type": "background",
+    "evidence": "Cited in related work as a prior indirect prompt injection optimization attack."
+  },
+  "2611.31424->2608.08795": {
+    "type": "background",
+    "evidence": "Cited in related work as prior one-shot indirect prompt injection method."
+  },
+  "2611.31752->2605.23158": {
+    "type": "background",
+    "evidence": "Prior split-inference privacy leakage study cited as context."
+  },
+  "2611.31752->2606.14210": {
+    "type": "background",
+    "evidence": "Prior split-LLM data leakage/defense work cited as context."
+  },
+  "2611.31752->2606.16801": {
+    "type": "background",
+    "evidence": "Cited among split-LLM obfuscation defenses (mixup-based activation obfuscation)."
+  },
+  "2611.31752->2609.04382": {
+    "type": "extends",
+    "evidence": "One of the prior split-LLM privacy campaigns re-analysed retrospectively in this work."
+  },
+  "2611.31752->2610.04128": {
+    "type": "extends",
+    "evidence": "One of the prior split-LLM leakage campaigns re-analysed retrospectively in this work."
+  },
+  "2611.31752->2610.07677": {
+    "type": "background",
+    "evidence": "Cited for how adaptive optimisation and evaluator choices reshape inversion tradeoffs."
+  },
+  "2611.31752->2610.22722": {
+    "type": "background",
+    "evidence": "LLM-Attack Suite cited as standardising observation contracts for split-LLM privacy evaluation."
+  },
+  "2611.31791->2605.27766": {
+    "type": "background",
+    "evidence": "Cited as prior work on privacy leakage in multi-agent communities."
+  },
+  "2611.31791->2606.00152": {
+    "type": "background",
+    "evidence": "PrivacyPeek cited as prior agent-privacy auditing of tool-acquired information."
   }
 }
