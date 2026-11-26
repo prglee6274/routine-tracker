@@ -3862,5 +3862,53 @@
   "2611.31791->2606.00152": {
     "type": "background",
     "evidence": "PrivacyPeek cited as prior agent-privacy auditing of tool-acquired information."
+  },
+  "2611.33182->2606.12138": {
+    "type": "extends",
+    "evidence": "Builds on Gerasimov et al.'s per-feature cross-seed reappearance analysis of SAE seed dependence, predicting stability from a single run."
+  },
+  "2611.33605->2606.14517": {
+    "type": "background",
+    "evidence": "Cited as prior work on attacks against LLM agent guardrails."
+  },
+  "2611.33605->2606.20023": {
+    "type": "background",
+    "evidence": "Cited as related work on over-privileged tool selection in LLM agents."
+  },
+  "2611.33640->2605.29358": {
+    "type": "background",
+    "evidence": "Cited (Templeton et al., 2024) as prior SAE feature-extraction/steering work."
+  },
+  "2611.34278->2607.19957": {
+    "type": "background",
+    "evidence": "HijackKV cited as prior threat on KV cache reuse, motivating treating received caches as untrusted."
+  },
+  "2611.34278->2610.22873": {
+    "type": "background",
+    "evidence": "Cited as prior KV-cache-reuse poisoning attack related to stealthy latent handoff attacks."
+  },
+  "2611.34758->2606.31309": {
+    "type": "background",
+    "evidence": "Cited as related post-training backdoor defense."
+  },
+  "2611.34758->2607.15495": {
+    "type": "extends",
+    "evidence": "Incorporates the J-lens (Gurnee et al.) into weight/activation diffing methods for backdoor detection."
+  },
+  "2611.34758->2607.26849": {
+    "type": "baseline",
+    "evidence": "Reproduces ToxScreen's entity-steering backdoor as one of the test model organisms."
+  },
+  "2611.34758->2608.26462": {
+    "type": "compares",
+    "evidence": "Diff Mining evaluated as an output-based diffing method compared against weight-based methods."
+  },
+  "2611.34934->2607.02514": {
+    "type": "background",
+    "evidence": "Cited as related AI control work on distributed attacks."
+  },
+  "2611.34934->2610.20941": {
+    "type": "compares",
+    "evidence": "Transcript editing (Screwtape) is one of the attack-policy methods compared for monitor evasion FNR."
   }
 }
