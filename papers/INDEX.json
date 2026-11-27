@@ -35988,6 +35988,199 @@
       "subtopics": [
         "sae"
       ]
+    },
+    "2611.28849": {
+      "version": "v1",
+      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "multimodal guard",
+        "JudiBench",
+        "allow/warn/review/refuse",
+        "VLM safety",
+        "over-refusal"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism",
+        "multimodal_attack"
+      ]
+    },
+    "2611.31833": {
+      "version": "v1",
+      "title": "Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "interpretability evaluation",
+        "TRUST framework",
+        "PCS",
+        "veridical data science",
+        "trustworthiness tiers"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "mechanistic_position"
+      ]
+    },
+    "2611.28135": {
+      "version": "v1",
+      "title": "Beyond Output Suppression: Mitigating Privacy Risks in LVLMs via Visual Intrinsic Privacy Erasure",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "LVLM privacy",
+        "PII extraction",
+        "representation erasure",
+        "prefix-triggered leakage",
+        "VIPE"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "unlearning"
+      ]
+    },
+    "2611.29268": {
+      "version": "v1",
+      "title": "Benchmarking Web Agent Defenses Against Adaptive Visual Prompt Injection",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "visual prompt injection",
+        "web agents",
+        "adaptive attack",
+        "computer-use agents",
+        "benchmark"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety",
+        "multimodal_attack"
+      ]
+    },
+    "2611.29815": {
+      "version": "v1",
+      "title": "Model Immunization Cannot Reliably Protect Models from Harmful Adaptation",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "model immunization",
+        "harmful fine-tuning",
+        "open-weight models",
+        "false sense of security",
+        "robustness evaluation"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "safety_eval"
+      ]
+    },
+    "2611.26545": {
+      "version": "v1",
+      "title": "The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "deception detection",
+        "linear probes",
+        "persona direction",
+        "knowledge direction",
+        "Liars' Bench"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "representation"
+      ]
+    },
+    "2611.27041": {
+      "version": "v1",
+      "title": "Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "MCP",
+        "tool description poisoning",
+        "indirect prompt injection",
+        "tool argument manipulation",
+        "GRAFT"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety"
+      ]
+    },
+    "2611.31581": {
+      "version": "v1",
+      "title": "Frequency-Conditioned Privacy Auditing of Fine-Tuned Language Models",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "PII extraction",
+        "fine-tuning memorization",
+        "repetition frequency",
+        "DP-SGD",
+        "gradient clipping"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction",
+        "differential_privacy",
+        "pii_leakage"
+      ]
+    },
+    "2611.34637": {
+      "version": "v1",
+      "title": "Carrying Feature Ablations Across Sparse Autoencoder Seeds",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "sparse autoencoder",
+        "seed stability",
+        "feature ablation",
+        "vision encoder",
+        "DINOv2/SigLIP"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "feature_attribution"
+      ]
+    },
+    "2611.32610": {
+      "version": "v1",
+      "title": "Privacy Disclosure Control Benchmark (PDC-Bench): How Faithfully Do LLMs Keep Privacy Constraints on In-Context Disclosure Granularity?",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "folder": "2026-11-28",
+      "keywords": [
+        "disclosure granularity",
+        "semantic leakage",
+        "privacy benchmark",
+        "knowledge graph hierarchy",
+        "contextual privacy"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "agent_privacy"
+      ]
     }
   },
   "_taxonomy": {
@@ -36030,7 +36223,7 @@
       ]
     }
   },
-  "last_run": "2026-11-27",
+  "last_run": "2026-11-28",
   "_meta": {
     "last_run": "2026-09-20"
   }

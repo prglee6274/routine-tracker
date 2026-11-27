@@ -3910,5 +3910,85 @@
   "2611.34934->2610.20941": {
     "type": "compares",
     "evidence": "Transcript editing (Screwtape) is one of the attack-policy methods compared for monitor evasion FNR."
+  },
+  "2611.26545->2605.27958": {
+    "type": "background",
+    "evidence": "Cited as evidence that probes trained on one distribution of lies fail to generalise"
+  },
+  "2611.26545->2609.02893": {
+    "type": "background",
+    "evidence": "Reference-list mention of probe generalization for OOD deception detection"
+  },
+  "2611.27041->2606.20922": {
+    "type": "background",
+    "evidence": "Prior tool-description-poisoning defense; only header/reference context extracted"
+  },
+  "2611.27041->2609.33628": {
+    "type": "background",
+    "evidence": "Related prompt-injection red-teaming work; thin method-section context"
+  },
+  "2611.28849->2607.25857": {
+    "type": "compares",
+    "evidence": "Shieldstral-3B appears as a compared guard model in the results table"
+  },
+  "2611.28849->2608.29098": {
+    "type": "background",
+    "evidence": "Prior beyond-binary multimodal safety guard work; header-only context"
+  },
+  "2611.29268->2605.15030": {
+    "type": "background",
+    "evidence": "Prior web-agent prompt-injection defense; header-only context"
+  },
+  "2611.29268->2606.20717": {
+    "type": "background",
+    "evidence": "Related stealthy visual prompt injection work in reference list"
+  },
+  "2611.29268->2608.17659": {
+    "type": "background",
+    "evidence": "Related GUI-agent environmental injection benchmark in reference list"
+  },
+  "2611.29268->2610.09240": {
+    "type": "background",
+    "evidence": "Same group's prior adversarial-image web-agent hijacking work, cited in related work"
+  },
+  "2611.31581->2604.18697": {
+    "type": "background",
+    "evidence": "Related extraction-risk measurement work; thin dataset-section context"
+  },
+  "2611.31581->2606.09401": {
+    "type": "background",
+    "evidence": "Cited: benchmarks of private LLM adaptation via MIA and canary extraction"
+  },
+  "2611.31581->2608.00144": {
+    "type": "background",
+    "evidence": "Cited for the distinction between memorization detection and information recovery"
+  },
+  "2611.31581->2608.27782": {
+    "type": "background",
+    "evidence": "Cited for the memorization-vs-extraction distinction"
+  },
+  "2611.34637->2605.28567": {
+    "type": "background",
+    "evidence": "Related work: OT-based SAE feature matching checked by feature replacement"
+  },
+  "2611.34637->2606.12138": {
+    "type": "background",
+    "evidence": "Related work: subspaces reproduce across seeds where single features do not"
+  },
+  "2611.34637->2606.24716": {
+    "type": "background",
+    "evidence": "Related work: evaluating SAE features against concept annotations"
+  },
+  "2611.34637->2610.04112": {
+    "type": "background",
+    "evidence": "Contemporaneous work: SAE independence prior fragments visual concepts"
+  },
+  "2611.34637->2610.23801": {
+    "type": "background",
+    "evidence": "Contemporaneous work: raising concept consistency across seeds"
+  },
+  "2611.34637->2610.26489": {
+    "type": "background",
+    "evidence": "Contemporaneous work: intervention strength changes cross-SAE comparisons"
   }
 }
