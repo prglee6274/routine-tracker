@@ -180,6 +180,16 @@
       "graduated": false,
       "last_pushed_at": "2026-07-23"
     },
+    "BaaRai/ARTEX": {
+      "first_seen": "2026-11-29",
+      "days_on_list": 1,
+      "last_seen": "2026-11-29",
+      "last_stars": 24442,
+      "category": "security",
+      "language": "Go",
+      "last_pushed_at": "2026-11-28",
+      "graduated": false
+    },
     "Balanov/uncut": {
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-06",
@@ -1821,9 +1831,9 @@
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-07-27",
-      "last_seen": "2026-11-28",
-      "days_on_list": 1,
-      "last_stars": 56864,
+      "last_seen": "2026-11-29",
+      "days_on_list": 2,
+      "last_stars": 57047,
       "category": "security",
       "language": "Go",
       "graduated": false,
@@ -3123,14 +3133,14 @@
     },
     "elementalsouls/Claude-BugHunter": {
       "first_seen": "2026-11-15",
-      "days_on_list": 3,
-      "last_seen": "2026-11-28",
-      "last_stars": 25787,
+      "days_on_list": 4,
+      "last_seen": "2026-11-29",
+      "last_stars": 27082,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-11-27",
-      "graduated": false,
-      "graduated_on": "2026-11-18",
+      "last_pushed_at": "2026-11-28",
+      "graduated": true,
+      "graduated_on": "2026-11-29",
       "revived": "2026-11-26"
     },
     "elstongun/leviathan": {
@@ -3642,13 +3652,13 @@
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-11-29",
       "days_on_list": 1,
-      "last_stars": 11840,
-      "category": "llm",
+      "last_stars": 13840,
+      "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "last_pushed_at": "2026-11-28"
     },
     "google-research/paper-orchestra": {
       "first_seen": "2026-11-18",
@@ -4143,9 +4153,9 @@
     },
     "jingyaogong/minimind": {
       "first_seen": "2026-09-02",
-      "last_seen": "2026-11-28",
-      "days_on_list": 1,
-      "last_stars": 72154,
+      "last_seen": "2026-11-29",
+      "days_on_list": 2,
+      "last_stars": 72517,
       "category": "llm",
       "language": "Python",
       "graduated": false,
@@ -4202,13 +4212,13 @@
     },
     "kajisho5/ffmpeg-skill": {
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28",
-      "days_on_list": 1,
-      "last_stars": 11835,
+      "last_seen": "2026-11-29",
+      "days_on_list": 2,
+      "last_stars": 12237,
       "category": "tools",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-27"
+      "last_pushed_at": "2026-11-28"
     },
     "ki-editor/ki-editor": {
       "first_seen": "2026-05-23",
@@ -4709,11 +4719,11 @@
     "meta/astryx": {
       "first_seen": "2026-11-15",
       "days_on_list": 1,
-      "last_seen": "2026-11-15",
-      "last_stars": 27980,
+      "last_seen": "2026-11-29",
+      "last_stars": 33668,
       "category": "tools",
       "language": "TypeScript",
-      "last_pushed_at": "2026-11-14T19:10:18Z",
+      "last_pushed_at": "2026-11-28",
       "graduated": false
     },
     "mhtsec/ARTEX": {
@@ -5140,12 +5150,12 @@
     },
     "n8n-io/nod": {
       "first_seen": "2026-11-28",
-      "days_on_list": 1,
-      "last_seen": "2026-11-28",
-      "last_stars": 4240,
+      "days_on_list": 2,
+      "last_seen": "2026-11-29",
+      "last_stars": 4768,
       "category": "llm",
       "language": "TypeScript",
-      "last_pushed_at": "2026-11-27",
+      "last_pushed_at": "2026-11-28",
       "graduated": false
     },
     "nashsu/llm_wiki": {
@@ -5290,13 +5300,23 @@
     },
     "obra/superpowers": {
       "first_seen": "2026-05-17",
-      "last_seen": "2026-11-28",
-      "days_on_list": 2,
-      "last_stars": 328177,
+      "last_seen": "2026-11-29",
+      "days_on_list": 3,
+      "last_stars": 328958,
       "category": "llm",
       "language": "Shell",
       "graduated": false,
-      "last_pushed_at": "2026-11-26"
+      "last_pushed_at": "2026-11-28"
+    },
+    "obsidianmd/obsidian-skills": {
+      "first_seen": "2026-11-29",
+      "days_on_list": 1,
+      "last_seen": "2026-11-29",
+      "last_stars": 54561,
+      "category": "llm",
+      "language": "Shell",
+      "last_pushed_at": "2026-11-26",
+      "graduated": false
     },
     "ogulcancelik/herdr": {
       "first_seen": "2026-07-05",
@@ -7235,8 +7255,8 @@
       "last_pushed_at": "2026-08-18"
     }
   },
-  "last_updated": "2026-11-28",
-  "updated": "2026-11-28",
-  "last_run": "2026-11-28",
-  "count": 727
+  "last_updated": "2026-11-29",
+  "updated": "2026-11-29",
+  "last_run": "2026-11-29",
+  "count": 729
 }
