@@ -586,9 +586,9 @@
     },
     "HKUDS/CLI-Anything": {
       "first_seen": "2026-05-18",
-      "last_seen": "2026-11-27",
-      "days_on_list": 3,
-      "last_stars": 66230,
+      "last_seen": "2026-11-30",
+      "days_on_list": 1,
+      "last_stars": 68059,
       "category": "llm",
       "language": "Python",
       "graduated": false,
@@ -1083,10 +1083,10 @@
     },
     "NVIDIA/SkillSpector": {
       "first_seen": "2026-06-16",
-      "last_seen": "2026-11-23",
-      "days_on_list": 3,
-      "last_stars": 27281,
-      "last_pushed_at": "2026-11-22",
+      "last_seen": "2026-11-30",
+      "days_on_list": 1,
+      "last_stars": 28171,
+      "last_pushed_at": "2026-11-29",
       "category": "security",
       "language": "Python",
       "graduated": false
@@ -1438,13 +1438,13 @@
     },
     "Tencent/AI-Infra-Guard": {
       "first_seen": "2026-05-26",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-11-30",
       "days_on_list": 1,
-      "last_stars": 7599,
+      "last_stars": 7799,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "last_pushed_at": "2026-11-27"
     },
     "Tencent/BrowserSkill": {
       "first_seen": "2026-09-18",
@@ -1529,13 +1529,13 @@
     },
     "Tracer-Cloud/opensre": {
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-27",
-      "days_on_list": 3,
-      "last_stars": 15750,
+      "last_seen": "2026-11-30",
+      "days_on_list": 1,
+      "last_stars": 16641,
       "category": "tools",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-26"
+      "last_pushed_at": "2026-11-29"
     },
     "VectifyAI/PageIndex": {
       "first_seen": "2026-05-08",
@@ -1819,6 +1819,16 @@
       "graduated": false,
       "last_pushed_at": "2026-10-27"
     },
+    "alesha-pro/llm.asm": {
+      "first_seen": "2026-11-30",
+      "days_on_list": 1,
+      "last_seen": "2026-11-30",
+      "last_stars": 3579,
+      "category": "llm",
+      "language": "Assembly",
+      "last_pushed_at": "2026-11-29",
+      "graduated": false
+    },
     "alibaba/OpenSandbox": {
       "first_seen": "2026-05-21",
       "last_seen": "2026-05-30",
@@ -1831,9 +1841,9 @@
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-07-27",
-      "last_seen": "2026-11-29",
-      "days_on_list": 2,
-      "last_stars": 57047,
+      "last_seen": "2026-11-30",
+      "days_on_list": 3,
+      "last_stars": 57215,
       "category": "security",
       "language": "Go",
       "graduated": false,
@@ -2478,9 +2488,9 @@
     },
     "cathrynlavery/diagram-design": {
       "first_seen": "2026-08-12",
-      "last_seen": "2026-11-27",
-      "days_on_list": 3,
-      "last_stars": 73724,
+      "last_seen": "2026-11-30",
+      "days_on_list": 1,
+      "last_stars": 75372,
       "category": "tools",
       "language": "HTML",
       "last_pushed_at": "2026-11-26",
@@ -3652,13 +3662,13 @@
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-29",
-      "days_on_list": 1,
-      "last_stars": 13840,
+      "last_seen": "2026-11-30",
+      "days_on_list": 2,
+      "last_stars": 14213,
       "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-28"
+      "last_pushed_at": "2026-11-29"
     },
     "google-research/paper-orchestra": {
       "first_seen": "2026-11-18",
@@ -4153,9 +4163,9 @@
     },
     "jingyaogong/minimind": {
       "first_seen": "2026-09-02",
-      "last_seen": "2026-11-29",
-      "days_on_list": 2,
-      "last_stars": 72517,
+      "last_seen": "2026-11-30",
+      "days_on_list": 3,
+      "last_stars": 72904,
       "category": "llm",
       "language": "Python",
       "graduated": false,
@@ -5300,13 +5310,14 @@
     },
     "obra/superpowers": {
       "first_seen": "2026-05-17",
-      "last_seen": "2026-11-29",
-      "days_on_list": 3,
-      "last_stars": 328958,
+      "last_seen": "2026-11-30",
+      "days_on_list": 4,
+      "last_stars": 329730,
       "category": "llm",
       "language": "Shell",
-      "graduated": false,
-      "last_pushed_at": "2026-11-28"
+      "graduated": true,
+      "last_pushed_at": "2026-11-28",
+      "graduated_on": "2026-11-30"
     },
     "obsidianmd/obsidian-skills": {
       "first_seen": "2026-11-29",
@@ -7255,8 +7266,8 @@
       "last_pushed_at": "2026-08-18"
     }
   },
-  "last_updated": "2026-11-29",
-  "updated": "2026-11-29",
-  "last_run": "2026-11-29",
-  "count": 729
+  "last_updated": "2026-11-30",
+  "updated": "2026-11-30",
+  "last_run": "2026-11-30",
+  "count": 730
 }
