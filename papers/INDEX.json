@@ -36368,6 +36368,194 @@
       "subtopics": [
         "activation_steering"
       ]
+    },
+    "2611.30483": {
+      "version": "v1",
+      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "database agents",
+        "destructive mistakes",
+        "recovery",
+        "guard layer",
+        "preregistered study"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2611.27112": {
+      "version": "v1",
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "coding agents",
+        "rules file",
+        "AGENTS.md",
+        "boundary gate",
+        "planted instruction"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "prompt_injection"
+      ]
+    },
+    "2611.32585": {
+      "version": "v1",
+      "title": "Understanding the Importance of Massive Activations through Adversarial Robustness",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "massive activations",
+        "adversarial robustness",
+        "spline theory",
+        "region migration",
+        "attention sink"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "mechanistic_position"
+      ]
+    },
+    "2611.27920": {
+      "version": "v1",
+      "title": "Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language Models",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "weight-space programming",
+        "LLM-as-editor",
+        "backdoor implant",
+        "rank-one edit",
+        "neuron surgery"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor"
+      ]
+    },
+    "2611.27339": {
+      "version": "v1",
+      "title": "Unimodal Shortcuts and Joint Scene-Intent Dependence in Vision-Language Safety Representations",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "linear probing",
+        "VLM safety",
+        "unimodal shortcut",
+        "situational safety",
+        "scene-intent conjunction"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "multimodal_attack"
+      ]
+    },
+    "2611.28543": {
+      "version": "v1",
+      "title": "Weight-Space Backdoors in Open-Weight LLMs: Cross-Architecture Attacks and Blind Model Forensics",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "open-weight LLM",
+        "sparse weight modification",
+        "supply chain",
+        "model forensics",
+        "Neural Sentinel"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "defense_mechanism"
+      ]
+    },
+    "2611.29936": {
+      "version": "v1",
+      "title": "SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "sparse autoencoder",
+        "RLVR",
+        "credit assignment",
+        "GRPO",
+        "GSPO"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae"
+      ]
+    },
+    "2611.27543": {
+      "version": "v1",
+      "title": "On the Limits of Observability for Evaluating Coverage in Machine Unlearning",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "machine unlearning",
+        "coverage",
+        "observability",
+        "membership inference",
+        "SAE expansion"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "membership_inference"
+      ]
+    },
+    "2611.27174": {
+      "version": "v1",
+      "title": "\"More Than You Expect!\": Leakage-Abuse Attacks on Encrypted Vector Search",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "encrypted vector search",
+        "access-pattern leakage",
+        "RAG privacy",
+        "co-retrieval graph",
+        "leakage-abuse attack"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction",
+        "pii_leakage"
+      ]
+    },
+    "2611.26983": {
+      "version": "v1",
+      "title": "Privacy Protection in Self-Evolving Personal Agents: Persistent Memory and Cross-Carrier Transfer",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "folder": "2026-11-30",
+      "keywords": [
+        "personal agents",
+        "persistent memory",
+        "memory withdrawal",
+        "self-evolving agents",
+        "survey"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -36410,7 +36598,7 @@
       ]
     }
   },
-  "last_run": "2026-11-29",
+  "last_run": "2026-11-30",
   "_meta": {
     "last_run": "2026-09-20"
   }

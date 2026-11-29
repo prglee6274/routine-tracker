@@ -4014,5 +4014,157 @@
   "2611.33879->2605.13411": {
     "type": "compares",
     "evidence": "Prior attack-defense co-evolution for LLM safety; FORK extends co-evolution to decision+disclosure skills"
+  },
+  "2611.26983->2604.16548": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2606.10062": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2606.26627": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2607.06595": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2607.07209": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2607.23444": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2607.27940": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.03130": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.03509": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.03700": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.05040": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.09164": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.14094": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.16551": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.19534": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2608.30141": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2609.04875": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2609.12808": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2609.14003": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2609.16095": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2609.21686": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.17659": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.21405": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.22792": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.24359": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.27213": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.28315": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.39532": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2610.40714": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2611.01411": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.26983->2611.16048": {
+    "type": "background",
+    "evidence": "surveyed as related agent-memory privacy work"
+  },
+  "2611.27112->2607.20759": {
+    "type": "background",
+    "evidence": "related coding-agent security benchmark"
+  },
+  "2611.27339->2606.22873": {
+    "type": "background",
+    "evidence": "multimodal guardrail related work"
+  },
+  "2611.27920->2610.22640": {
+    "type": "background",
+    "evidence": "cited as sparse internal-target editing related work"
+  },
+  "2611.28543->2611.15118": {
+    "type": "background",
+    "evidence": "related sparse-neuron agent backdoor work"
+  },
+  "2611.28543->2611.17395": {
+    "type": "compares",
+    "evidence": "empirical head-to-head with LLM-directed weight-space backdoor study"
+  },
+  "2611.29936->2605.29358": {
+    "type": "extends",
+    "evidence": "builds token-level credit assignment on pretrained SAE features"
+  },
+  "2611.32585->2606.02288": {
+    "type": "background",
+    "evidence": "prior mechanistic account of massive activations"
   }
 }
