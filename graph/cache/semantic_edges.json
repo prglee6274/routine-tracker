@@ -4166,5 +4166,33 @@
   "2611.32585->2606.02288": {
     "type": "background",
     "evidence": "prior mechanistic account of massive activations"
+  },
+  "2611.35163->2605.31593": {
+    "type": "background",
+    "evidence": "cites stateful monitoring as prior work proposing stateful classifiers mainly for decomposition attacks"
+  },
+  "2611.35163->2608.17445": {
+    "type": "background",
+    "evidence": "related work on limits of stateful defenses against decomposition attacks; this paper targets iterative jailbreaking instead"
+  },
+  "2611.35555->2605.24614": {
+    "type": "background",
+    "evidence": "cited in discussion that attribution need not imply causal necessity in localized unlearning"
+  },
+  "2611.36832->2605.03907": {
+    "type": "background",
+    "evidence": "cited for steering vs prompting producing different internal states"
+  },
+  "2611.36832->2607.25907": {
+    "type": "compares",
+    "evidence": "prior work optimizing prompt tokens toward internal targets; Token Tells uses tokens as an instrument instead"
+  },
+  "2611.36832->2607.26849": {
+    "type": "baseline",
+    "evidence": "one-token vocabulary lookup used as baseline for backdoor trigger recovery"
+  },
+  "2611.36832->2609.09793": {
+    "type": "background",
+    "evidence": "cited for refusal being mediated by a single activation direction"
   }
 }
