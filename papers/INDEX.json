@@ -36742,6 +36742,198 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2611.37857": {
+      "version": "v1",
+      "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "activation probe",
+        "cyber misuse",
+        "real-time monitoring",
+        "agentic traces",
+        "vLLM/SGLang"
+      ],
+      "category": "security",
+      "subtopics": [
+        "defense_mechanism",
+        "agent_safety",
+        "probing"
+      ]
+    },
+    "2611.41785": {
+      "version": "v1",
+      "title": "LLMs Leak Secrets Through Unrelated Outputs",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "subliminal leakage",
+        "system prompt secrets",
+        "side channel",
+        "log-likelihood ranking",
+        "hidden-state probe"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "data_extraction"
+      ]
+    },
+    "2611.39412": {
+      "version": "v1",
+      "title": "More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "collusion",
+        "Schelling point",
+        "multi-agent swarm",
+        "steganographic coordination",
+        "oversight evasion"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "red_teaming"
+      ]
+    },
+    "2611.40052": {
+      "version": "v1",
+      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "AI control",
+        "interactive monitoring",
+        "SHADE-Arena",
+        "ControlArena",
+        "side objective"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism"
+      ]
+    },
+    "2611.38620": {
+      "version": "v1",
+      "title": "Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "linear probe",
+        "refusal",
+        "benign fine-tuning",
+        "harmfulness representation",
+        "chat template token"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "representation",
+        "alignment_robustness"
+      ]
+    },
+    "2611.39166": {
+      "version": "v1",
+      "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "activation patching",
+        "circuit analysis",
+        "interaction effects",
+        "IOI circuit",
+        "mechanistic evidence"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "interp_method"
+      ]
+    },
+    "2611.38437": {
+      "version": "v1",
+      "title": "Predicting Memorization Before Fine-Tuning Language Models",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "memorization prediction",
+        "fine-tuning privacy",
+        "scaling law",
+        "Enron",
+        "pre-training features"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction",
+        "pii_leakage"
+      ]
+    },
+    "2611.38551": {
+      "version": "v1",
+      "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "reward hacking",
+        "deception probe",
+        "RL",
+        "judgment standard",
+        "KL penalty"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "representation",
+        "alignment_robustness"
+      ]
+    },
+    "2611.39112": {
+      "version": "v1",
+      "title": "Aligning Tool Descriptions and Implementations to Detect Prompt Injections in LLM Agents",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "tool poisoning",
+        "prompt injection",
+        "MCP tools",
+        "description-code consistency",
+        "agent defense"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "defense_mechanism"
+      ]
+    },
+    "2611.40372": {
+      "version": "v1",
+      "title": "Suppressed or Absent? A Statistical Test for Language Model Unlearning",
+      "first_seen": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "folder": "2026-12-02",
+      "keywords": [
+        "machine unlearning",
+        "audit",
+        "statistical test",
+        "relearning attack",
+        "knowledge suppression"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -36784,7 +36976,7 @@
       ]
     }
   },
-  "last_run": "2026-12-01",
+  "last_run": "2026-12-02",
   "_meta": {
     "last_run": "2026-09-20"
   }

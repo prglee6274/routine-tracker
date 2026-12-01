@@ -4194,5 +4194,97 @@
   "2611.36832->2609.09793": {
     "type": "background",
     "evidence": "cited for refusal being mediated by a single activation direction"
+  },
+  "2611.37857->2606.24251": {
+    "type": "compares",
+    "evidence": "compared in a table of activation-probe monitor architectures (feature map/sequence model/supervision)"
+  },
+  "2611.37857->2609.19101": {
+    "type": "background",
+    "evidence": "cited among prior activation-probe work on misalignment and reward hacking"
+  },
+  "2611.38437->2610.20656": {
+    "type": "background",
+    "evidence": "cited for finding that repetition alone does not explain which secrets get memorized in SFT"
+  },
+  "2611.38551->2606.06667": {
+    "type": "background",
+    "evidence": "cited among prefix/KV-cache patching works informing prompt-state patching"
+  },
+  "2611.38551->2609.10739": {
+    "type": "background",
+    "evidence": "cited among related work on truth/deception probes confounded by model judgment"
+  },
+  "2611.38551->2609.19101": {
+    "type": "background",
+    "evidence": "cited among representation-monitoring approaches to reward hacking"
+  },
+  "2611.38551->2610.12445": {
+    "type": "rebuts",
+    "evidence": "linear deception probes share a premise (hacker still judges its hack as untruthful) that this paper shows fails for 'honest cheaters'"
+  },
+  "2611.38551->2610.41480": {
+    "type": "extends",
+    "evidence": "adopts KV-cache patching to exchange prompt states between trained and base models"
+  },
+  "2611.38551->2611.09828": {
+    "type": "background",
+    "evidence": "cited among monitor/probe-based reward-hacking mitigations used as RL penalties"
+  },
+  "2611.38620->2610.13078": {
+    "type": "background",
+    "evidence": "results consistent with finding that MLP modules write refusal at the answer start"
+  },
+  "2611.38620->2610.35586": {
+    "type": "background",
+    "evidence": "cited for frozen probes transferring across related models"
+  },
+  "2611.39166->2605.08012": {
+    "type": "extends",
+    "evidence": "provides the identification analysis for activation patching that the position paper calls for"
+  },
+  "2611.39166->2606.06267": {
+    "type": "background",
+    "evidence": "cited in intro among circuit-tracing uses of activation patching"
+  },
+  "2611.39166->2606.27510": {
+    "type": "background",
+    "evidence": "related work on hidden interaction effects in activation patching"
+  },
+  "2611.39166->2607.08349": {
+    "type": "background",
+    "evidence": "appears only in reference list"
+  },
+  "2611.39166->2608.10172": {
+    "type": "background",
+    "evidence": "appears only in reference list"
+  },
+  "2611.40052->2604.13301": {
+    "type": "background",
+    "evidence": "cited among AI control protocols"
+  },
+  "2611.40052->2606.06529": {
+    "type": "background",
+    "evidence": "cited in context of agentic control evaluations"
+  },
+  "2611.40052->2607.08066": {
+    "type": "background",
+    "evidence": "cited regarding CoT monitoring reliability"
+  },
+  "2611.40052->2608.04735": {
+    "type": "background",
+    "evidence": "cited regarding CoT monitoring reliability"
+  },
+  "2611.40372->2607.05898": {
+    "type": "compares",
+    "evidence": "contrasted with distribution-closeness tests for auditing unlearning"
+  },
+  "2611.40372->2607.19442": {
+    "type": "background",
+    "evidence": "cited among unlearning methods/framings"
+  },
+  "2611.40372->2611.29285": {
+    "type": "compares",
+    "evidence": "concurrent work comparing output/probe/relearning diagnostics on present/absent/suppressed models"
   }
 }
