@@ -586,13 +586,14 @@
     },
     "HKUDS/CLI-Anything": {
       "first_seen": "2026-05-18",
-      "last_seen": "2026-12-02",
-      "days_on_list": 3,
-      "last_stars": 69328,
+      "last_seen": "2026-12-03",
+      "days_on_list": 4,
+      "last_stars": 69863,
       "category": "tools",
       "language": "Python",
-      "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "graduated": true,
+      "last_pushed_at": "2026-11-20",
+      "graduated_on": "2026-12-03"
     },
     "HKUDS/DeepTutor": {
       "first_seen": "2026-07-17",
@@ -1529,13 +1530,14 @@
     },
     "Tracer-Cloud/opensre": {
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-02",
-      "days_on_list": 3,
-      "last_stars": 17259,
+      "last_seen": "2026-12-03",
+      "days_on_list": 4,
+      "last_stars": 17536,
       "category": "tools",
       "language": "Python",
-      "graduated": false,
-      "last_pushed_at": "2026-12-01"
+      "graduated": true,
+      "last_pushed_at": "2026-12-02",
+      "graduated_on": "2026-12-03"
     },
     "VectifyAI/PageIndex": {
       "first_seen": "2026-05-08",
@@ -2498,13 +2500,14 @@
     },
     "cathrynlavery/diagram-design": {
       "first_seen": "2026-08-12",
-      "last_seen": "2026-12-02",
-      "days_on_list": 3,
-      "last_stars": 77035,
+      "last_seen": "2026-12-03",
+      "days_on_list": 4,
+      "last_stars": 77757,
       "category": "llm",
       "language": "HTML",
       "last_pushed_at": "2026-12-01",
-      "graduated": false
+      "graduated": true,
+      "graduated_on": "2026-12-03"
     },
     "certimate-go/certimate": {
       "first_seen": "2026-07-31",
@@ -4234,13 +4237,14 @@
     },
     "kajisho5/ffmpeg-skill": {
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-29",
-      "days_on_list": 2,
-      "last_stars": 12237,
+      "last_seen": "2026-12-03",
+      "days_on_list": 1,
+      "last_stars": 13649,
       "category": "tools",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-28"
+      "last_pushed_at": "2026-12-02",
+      "revived_on": "2026-12-03"
     },
     "ki-editor/ki-editor": {
       "first_seen": "2026-05-23",
@@ -5021,10 +5025,10 @@
     },
     "morluto/rea": {
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-02",
-      "days_on_list": 2,
-      "last_stars": 485900,
-      "last_pushed_at": "2026-12-01",
+      "last_seen": "2026-12-03",
+      "days_on_list": 3,
+      "last_stars": 487138,
+      "last_pushed_at": "2026-12-02",
       "category": "security",
       "language": "TypeScript",
       "graduated": false
@@ -5172,13 +5176,14 @@
     },
     "n8n-io/nod": {
       "first_seen": "2026-11-28",
-      "days_on_list": 2,
-      "last_seen": "2026-11-29",
-      "last_stars": 4768,
+      "days_on_list": 1,
+      "last_seen": "2026-12-03",
+      "last_stars": 6184,
       "category": "llm",
       "language": "TypeScript",
-      "last_pushed_at": "2026-11-28",
-      "graduated": false
+      "last_pushed_at": "2026-12-02",
+      "graduated": false,
+      "revived_on": "2026-12-03"
     },
     "nashsu/llm_wiki": {
       "first_seen": "2026-08-31",
@@ -5541,13 +5546,13 @@
     },
     "opensandbox-group/OpenSandbox": {
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-02",
-      "days_on_list": 1,
-      "last_stars": 18079,
+      "last_seen": "2026-12-03",
+      "days_on_list": 2,
+      "last_stars": 18110,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-12-01",
+      "last_pushed_at": "2026-12-02",
       "graduated_on": "2026-11-22",
       "revived": "2026-11-26"
     },
@@ -5603,9 +5608,9 @@
     },
     "p-e-w/heretic": {
       "first_seen": "2026-09-01",
-      "last_seen": "2026-12-02",
-      "days_on_list": 1,
-      "last_stars": 44593,
+      "last_seen": "2026-12-03",
+      "days_on_list": 2,
+      "last_stars": 45041,
       "last_pushed_at": "2026-11-28",
       "category": "llm",
       "language": "Python",
@@ -7286,10 +7291,30 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
+    },
+    "wshobson/agents": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_on_list": 1,
+      "last_stars": 43152,
+      "last_pushed_at": "2026-12-02",
+      "category": "llm",
+      "language": "Python",
+      "graduated": false
+    },
+    "Root0ne/gguf-radar": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_on_list": 1,
+      "last_stars": 618,
+      "last_pushed_at": "2026-12-02",
+      "category": "security",
+      "language": "Python",
+      "graduated": false
     }
   },
-  "last_updated": "2026-12-02",
-  "updated": "2026-12-02",
+  "last_updated": "2026-12-03",
+  "updated": "2026-12-03",
   "last_run": "2026-12-02",
   "count": 732
 }
