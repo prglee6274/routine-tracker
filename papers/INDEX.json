@@ -36934,6 +36934,200 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2611.41434": {
+      "version": "v1",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "agent guardrail",
+        "long-horizon risk",
+        "goal manipulation",
+        "ATBench-Pro",
+        "trajectory safety judge"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "red_teaming",
+        "safety_eval"
+      ]
+    },
+    "2612.01883": {
+      "version": "v1",
+      "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "identity anonymization",
+        "MLLM",
+        "TUTUS benchmark",
+        "face blurring",
+        "DPO vs unlearning"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "agent_privacy"
+      ]
+    },
+    "2612.01145": {
+      "version": "v1",
+      "title": "Refusal Steering Creates Capable and Dangerous Agents",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "refusal direction",
+        "weight-level jailbreak",
+        "AgentHarm",
+        "open-weight governance",
+        "GPT-OSS"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "agent_safety",
+        "activation_steering"
+      ]
+    },
+    "2612.00974": {
+      "version": "v1",
+      "title": "NNbench: Benchmarking White-Box Interpretability Systems",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "white-box interpretability",
+        "serving systems",
+        "benchmark",
+        "hooks",
+        "nnsight"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "mechanistic_position"
+      ]
+    },
+    "2612.00864": {
+      "version": "v1",
+      "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "DP configuration",
+        "LLM agent",
+        "malicious requester",
+        "external verifier",
+        "privacy budget"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "differential_privacy",
+        "agent_privacy",
+        "prompt_injection"
+      ]
+    },
+    "2612.00242": {
+      "version": "v1",
+      "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "natural language dictionaries",
+        "sycophancy decomposition",
+        "soft prompt",
+        "steering directions",
+        "SAE comparison"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "activation_steering",
+        "sae"
+      ]
+    },
+    "2612.00536": {
+      "version": "v1",
+      "title": "Nonmember-Law Matching for Suppressing Unlearning Signatures",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "unlearning signature",
+        "nonmember calibration",
+        "TOFU",
+        "MUSE-News",
+        "likelihood-based MIA"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "membership_inference"
+      ]
+    },
+    "2612.00254": {
+      "version": "v1",
+      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "defense evaluation audit",
+        "adaptive attacks",
+        "LLM-as-judge validation",
+        "reporting checklist",
+        "meta-research"
+      ],
+      "category": "security",
+      "subtopics": [
+        "safety_eval",
+        "jailbreak",
+        "prompt_injection"
+      ]
+    },
+    "2612.00859": {
+      "version": "v1",
+      "title": "SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "RAG poisoning",
+        "sparse embedding region",
+        "dilution effect",
+        "single-document injection",
+        "retriever transfer"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "adversarial"
+      ]
+    },
+    "2612.01106": {
+      "version": "v1",
+      "title": "It's the Writer, Not the Reader: Why Hidden-State Probes of Code Correctness Weaken on Chat-Format Instruct Models",
+      "first_seen": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "folder": "2026-12-03",
+      "keywords": [
+        "hidden-state probe",
+        "code correctness",
+        "base vs instruct",
+        "chat format",
+        "cheap verifier"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing"
+      ]
     }
   },
   "_taxonomy": {
@@ -36976,7 +37170,7 @@
       ]
     }
   },
-  "last_run": "2026-12-02",
+  "last_run": "2026-12-03",
   "_meta": {
     "last_run": "2026-09-20"
   }

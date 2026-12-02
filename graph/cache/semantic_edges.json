@@ -4286,5 +4286,125 @@
   "2611.40372->2611.29285": {
     "type": "compares",
     "evidence": "concurrent work comparing output/probe/relearning diagnostics on present/absent/suppressed models"
+  },
+  "2611.41434->2605.28201": {
+    "type": "background",
+    "evidence": "cited among sleeper/persistent attack threats for long-horizon agents"
+  },
+  "2611.41434->2605.29801": {
+    "type": "extends",
+    "evidence": "AgentDoG2 updates the AgentDoG 1.5 taxonomy and guard models (~100x speedup over AgentDoG1.5)"
+  },
+  "2611.41434->2606.20023": {
+    "type": "background",
+    "evidence": "cited in motivation on permission boundaries in long-horizon agent tasks"
+  },
+  "2611.41434->2607.26115": {
+    "type": "background",
+    "evidence": "cited among automated red-teaming/injection threat work"
+  },
+  "2611.41434->2608.00677": {
+    "type": "background",
+    "evidence": "cited among agent red-teaming threat categories"
+  },
+  "2611.41434->2608.24777": {
+    "type": "baseline",
+    "evidence": "StepGuard-4B evaluated as a step-level guard baseline"
+  },
+  "2611.41434->2609.02786": {
+    "type": "background",
+    "evidence": "cited among recursive self-improvement methods underlying safe RSI exploration"
+  },
+  "2611.41434->2609.05903": {
+    "type": "background",
+    "evidence": "related harness-based agent security work"
+  },
+  "2611.41434->2609.30383": {
+    "type": "background",
+    "evidence": "cited for cross-skill decomposition attacks"
+  },
+  "2611.41434->2609.34463": {
+    "type": "background",
+    "evidence": "related indirect prompt injection defense for agents"
+  },
+  "2611.41434->2611.22583": {
+    "type": "background",
+    "evidence": "related evolving agent safety harness work"
+  },
+  "2612.00242->2605.29358": {
+    "type": "compares",
+    "evidence": "SAE feature descriptions criticized as plausible but not predictive; NLD compared against SAEs"
+  },
+  "2612.00254->2605.05058": {
+    "type": "compares",
+    "evidence": "prior survey of jailbreak robustness; audit notes it does not count how defenses were evaluated"
+  },
+  "2612.00254->2605.14418": {
+    "type": "background",
+    "evidence": "reference on stochasticity in jailbreak evaluation (supports repeated-run criterion)"
+  },
+  "2612.00254->2607.02072": {
+    "type": "background",
+    "evidence": "example of activation-reading defense family in audited corpus"
+  },
+  "2612.00254->2608.00677": {
+    "type": "background",
+    "evidence": "listed among attack/evaluation resources"
+  },
+  "2612.00254->2608.14392": {
+    "type": "background",
+    "evidence": "defense paper within audited corpus"
+  },
+  "2612.00254->2608.14876": {
+    "type": "background",
+    "evidence": "paper within audited corpus"
+  },
+  "2612.00254->2609.12413": {
+    "type": "compares",
+    "evidence": "prior SoK coding jailbreak defenses by attributes; audit contrasts its scope"
+  },
+  "2612.00254->2609.22949": {
+    "type": "background",
+    "evidence": "prompt injection defense paper within audited corpus"
+  },
+  "2612.00254->2610.07774": {
+    "type": "background",
+    "evidence": "defense paper within audited corpus"
+  },
+  "2612.00254->2610.36258": {
+    "type": "background",
+    "evidence": "multi-turn jailbreak defense within audited corpus"
+  },
+  "2612.00254->2611.01342": {
+    "type": "background",
+    "evidence": "prefill-attack defense within audited corpus"
+  },
+  "2612.00254->2611.02332": {
+    "type": "background",
+    "evidence": "tool-agent guardrail within audited corpus"
+  },
+  "2612.00864->2607.25987": {
+    "type": "background",
+    "evidence": "instruction-hierarchy robustness benchmark related to requester injection attacks"
+  },
+  "2612.00974->2605.29358": {
+    "type": "background",
+    "evidence": "SAE/circuit work cited as representative interpretability workload"
+  },
+  "2612.00974->2607.15495": {
+    "type": "background",
+    "evidence": "cited as interpretability workload surveyed"
+  },
+  "2612.00974->2609.19101": {
+    "type": "background",
+    "evidence": "representation-based monitoring cited as safety-monitoring workload"
+  },
+  "2612.01106->2606.14530": {
+    "type": "extends",
+    "evidence": "re-examines hidden-state code-correctness probing, showing signal weakens on chat-format instruct models"
+  },
+  "2612.01145->2610.06903": {
+    "type": "background",
+    "evidence": "prior analysis of refusal mechanisms underlying refusal-direction steering"
   }
 }
