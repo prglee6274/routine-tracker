@@ -1141,6 +1141,16 @@
       "graduated": false,
       "last_pushed_at": "2026-09-17"
     },
+    "NebuSec/ArtexPot": {
+      "first_seen": "2026-12-04",
+      "days_on_list": 1,
+      "last_seen": "2026-12-04",
+      "last_stars": 504,
+      "category": "security",
+      "language": "Python",
+      "last_pushed_at": "2026-12-01",
+      "graduated": false
+    },
     "Netw0rkNoob/VulnClaw": {
       "first_seen": "2026-08-08",
       "last_seen": "2026-08-08",
@@ -1336,6 +1346,16 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-27"
+    },
+    "Root0ne/gguf-radar": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_on_list": 1,
+      "last_stars": 618,
+      "last_pushed_at": "2026-12-02",
+      "category": "security",
+      "language": "Python",
+      "graduated": false
     },
     "RyanCodrai/turbovec": {
       "first_seen": "2026-08-20",
@@ -1924,13 +1944,13 @@
     },
     "anomalyco/opencode": {
       "first_seen": "2026-05-17",
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-04",
       "days_on_list": 1,
-      "last_stars": 222695,
+      "last_stars": 230851,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-10-28"
+      "last_pushed_at": "2026-12-03"
     },
     "anomalyco/opentui": {
       "first_seen": "2026-07-04",
@@ -2778,13 +2798,13 @@
     },
     "cursor/plugins": {
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-04",
       "days_on_list": 1,
-      "last_stars": 20810,
-      "category": "llm",
+      "last_stars": 21337,
+      "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-12-01"
+      "last_pushed_at": "2026-12-03"
     },
     "czlonkowski/n8n-mcp": {
       "first_seen": "2026-05-16",
@@ -4186,6 +4206,16 @@
       "last_pushed_at": "2026-11-26",
       "graduated_on": "2026-12-01"
     },
+    "jiwoochris/artex-global": {
+      "first_seen": "2026-12-04",
+      "days_on_list": 1,
+      "last_seen": "2026-12-04",
+      "last_stars": 5759,
+      "category": "security",
+      "language": "Go",
+      "last_pushed_at": "2026-11-19",
+      "graduated": false
+    },
     "jlcodes99/cockpit-tools": {
       "first_seen": "2026-09-25",
       "last_seen": "2026-09-25",
@@ -4237,13 +4267,13 @@
     },
     "kajisho5/ffmpeg-skill": {
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-03",
-      "days_on_list": 1,
-      "last_stars": 13649,
-      "category": "tools",
+      "last_seen": "2026-12-04",
+      "days_on_list": 2,
+      "last_stars": 13968,
+      "category": "llm",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-12-02",
+      "last_pushed_at": "2026-12-03",
       "revived_on": "2026-12-03"
     },
     "ki-editor/ki-editor": {
@@ -5025,13 +5055,14 @@
     },
     "morluto/rea": {
       "first_seen": "2026-10-11",
-      "last_seen": "2026-12-03",
-      "days_on_list": 3,
-      "last_stars": 487138,
-      "last_pushed_at": "2026-12-02",
+      "last_seen": "2026-12-04",
+      "days_on_list": 4,
+      "last_stars": 488352,
+      "last_pushed_at": "2026-12-03",
       "category": "security",
       "language": "TypeScript",
-      "graduated": false
+      "graduated": true,
+      "graduated_on": "2026-12-04"
     },
     "mostlygeek/llama-swap": {
       "first_seen": "2026-05-15",
@@ -5176,12 +5207,12 @@
     },
     "n8n-io/nod": {
       "first_seen": "2026-11-28",
-      "days_on_list": 1,
-      "last_seen": "2026-12-03",
-      "last_stars": 6184,
+      "days_on_list": 2,
+      "last_seen": "2026-12-04",
+      "last_stars": 6493,
       "category": "llm",
       "language": "TypeScript",
-      "last_pushed_at": "2026-12-02",
+      "last_pushed_at": "2026-12-03",
       "graduated": false,
       "revived_on": "2026-12-03"
     },
@@ -5608,9 +5639,9 @@
     },
     "p-e-w/heretic": {
       "first_seen": "2026-09-01",
-      "last_seen": "2026-12-03",
-      "days_on_list": 2,
-      "last_stars": 45041,
+      "last_seen": "2026-12-04",
+      "days_on_list": 3,
+      "last_stars": 45253,
       "last_pushed_at": "2026-11-28",
       "category": "llm",
       "language": "Python",
@@ -6006,10 +6037,10 @@
     },
     "rtk-ai/rtk": {
       "first_seen": "2026-05-08",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-04",
       "days_on_list": 1,
-      "last_stars": 87590,
-      "last_pushed_at": "2026-11-23",
+      "last_stars": 88683,
+      "last_pushed_at": "2026-12-02",
       "category": "tools",
       "language": "Rust",
       "graduated": false
@@ -7154,6 +7185,26 @@
       "graduated": false,
       "last_pushed_at": "2026-08-28"
     },
+    "wrong-nebula/forma": {
+      "first_seen": "2026-12-04",
+      "days_on_list": 1,
+      "last_seen": "2026-12-04",
+      "last_stars": 4192,
+      "category": "tools",
+      "language": "Rust",
+      "last_pushed_at": "2026-12-03",
+      "graduated": false
+    },
+    "wshobson/agents": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "days_on_list": 1,
+      "last_stars": 43152,
+      "last_pushed_at": "2026-12-02",
+      "category": "llm",
+      "language": "Python",
+      "graduated": false
+    },
     "xerj-org/xerj": {
       "first_seen": "2026-10-19",
       "last_seen": "2026-10-21",
@@ -7291,30 +7342,10 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
-    },
-    "wshobson/agents": {
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "days_on_list": 1,
-      "last_stars": 43152,
-      "last_pushed_at": "2026-12-02",
-      "category": "llm",
-      "language": "Python",
-      "graduated": false
-    },
-    "Root0ne/gguf-radar": {
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "days_on_list": 1,
-      "last_stars": 618,
-      "last_pushed_at": "2026-12-02",
-      "category": "security",
-      "language": "Python",
-      "graduated": false
     }
   },
-  "last_updated": "2026-12-03",
-  "updated": "2026-12-03",
-  "last_run": "2026-12-02",
-  "count": 732
+  "last_updated": "2026-12-04",
+  "updated": "2026-12-04",
+  "last_run": "2026-12-04",
+  "count": 737
 }
