@@ -37128,6 +37128,196 @@
       "subtopics": [
         "probing"
       ]
+    },
+    "2612.02425": {
+      "version": "v1",
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "latent reasoning",
+        "KV-cache VAE",
+        "error basin",
+        "state-space dynamics",
+        "inference-time scaling"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "mechanistic_position"
+      ]
+    },
+    "2612.03862": {
+      "version": "v1",
+      "title": "Evidence and Trends in AI Monitorability",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "monitorability",
+        "CoT monitoring",
+        "oversight",
+        "monitor evasion",
+        "pre-deployment testing"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.02551": {
+      "version": "v1",
+      "title": "Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "membership inference",
+        "preference data",
+        "DPO",
+        "post-training audit",
+        "privacy auditing"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference",
+        "differential_privacy"
+      ]
+    },
+    "2612.03051": {
+      "version": "v1",
+      "title": "CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "world model poisoning",
+        "LLM agent",
+        "data poisoning",
+        "action steering",
+        "contrastive manipulation"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "agent_safety"
+      ]
+    },
+    "2612.02865": {
+      "version": "v1",
+      "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "refusal direction",
+        "multilingual blending",
+        "code-mixing jailbreak",
+        "steering",
+        "harmfulness separation"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "probing"
+      ]
+    },
+    "2612.02867": {
+      "version": "v1",
+      "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "Jacobian lens",
+        "activation steering",
+        "reasoning mode",
+        "thinking vs non-thinking",
+        "Qwen3"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "feature_attribution"
+      ]
+    },
+    "2612.03586": {
+      "version": "v1",
+      "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "MCP",
+        "intent-bound authorization",
+        "tool-call security",
+        "indirect prompt injection",
+        "formal verification"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "defense_mechanism"
+      ]
+    },
+    "2612.02536": {
+      "version": "v1",
+      "title": "Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "membership inference",
+        "fine-tuning leakage",
+        "upper bound",
+        "memorization",
+        "privacy compliance"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference",
+        "data_extraction"
+      ]
+    },
+    "2612.04309": {
+      "version": "v1",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "multi-surface attack",
+        "attack surface",
+        "LLM agent",
+        "prompt injection benchmark",
+        "tool output injection"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety"
+      ]
+    },
+    "2612.03659": {
+      "version": "v1",
+      "title": "SABER: Semantics-Anchored Prompt Obfuscation Optimizer Toward Practical LLM Privacy and IP Protection",
+      "first_seen": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "folder": "2026-12-04",
+      "keywords": [
+        "prompt obfuscation",
+        "system prompt protection",
+        "prompt extraction",
+        "IP protection",
+        "semantic entropy"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "data_extraction"
+      ]
     }
   },
   "_taxonomy": {
@@ -37170,7 +37360,7 @@
       ]
     }
   },
-  "last_run": "2026-12-03",
+  "last_run": "2026-12-04",
   "_meta": {
     "last_run": "2026-09-20"
   }

@@ -4406,5 +4406,41 @@
   "2612.01145->2610.06903": {
     "type": "background",
     "evidence": "prior analysis of refusal mechanisms underlying refusal-direction steering"
+  },
+  "2612.02551->2606.09401": {
+    "type": "extends",
+    "evidence": "extends empirical MIA privacy benchmarking of LLM adaptations to preference-based post-training records (same CISPA group)"
+  },
+  "2612.02865->2607.10112": {
+    "type": "background",
+    "evidence": "prior mechanistic study of multilingual safety cited in related work on harmfulness/refusal misalignment"
+  },
+  "2612.02867->2607.15495": {
+    "type": "extends",
+    "evidence": "builds Jacobian steering directly on the Jacobian lens (J-lens vectors) of Gurnee et al."
+  },
+  "2612.02867->2607.18100": {
+    "type": "background",
+    "evidence": "related activation-steering work controlling reasoning behaviors inside thinking models"
+  },
+  "2612.02867->2609.28682": {
+    "type": "background",
+    "evidence": "related work on Qwen3 non-thinking switch / thinking-mode contrast"
+  },
+  "2612.03051->2606.16519": {
+    "type": "background",
+    "evidence": "prior adversarial attacks on world models cited when contrasting attack paradigms"
+  },
+  "2612.03051->2606.18697": {
+    "type": "compares",
+    "evidence": "prior world-model data-poisoning attack; CONMAN positions its contrastive manipulation against it (reference-list match)"
+  },
+  "2612.03659->2606.18673": {
+    "type": "background",
+    "evidence": "prompt leaking attacks/mitigations cited as context for functional leakage of prompts"
+  },
+  "2612.03659->2607.10269": {
+    "type": "background",
+    "evidence": "reference-list-only citation; thin context"
   }
 }
