@@ -4442,5 +4442,53 @@
   "2612.03659->2607.10269": {
     "type": "background",
     "evidence": "reference-list-only citation; thin context"
+  },
+  "2612.04649->2603.12277": {
+    "type": "background",
+    "evidence": "Cited as prior framing of prompt injection (role confusion); header-level context only."
+  },
+  "2612.05583->2602.04893": {
+    "type": "background",
+    "evidence": "Cited among jailbreak attack/defense works motivating evaluation-criteria problems."
+  },
+  "2612.05583->2605.05058": {
+    "type": "background",
+    "evidence": "Prior jailbreak-robustness SoK cited within the evaluation framework survey."
+  },
+  "2612.05583->2605.10067": {
+    "type": "background",
+    "evidence": "Jailbreak attack method included in the reviewed literature; no direct comparison."
+  },
+  "2612.05693->2603.23268": {
+    "type": "background",
+    "evidence": "SafeSeek cited as prior gradient-based attribution of safety circuits that MSI aims to improve on."
+  },
+  "2612.05693->2606.02111": {
+    "type": "background",
+    "evidence": "MLLM jailbreak work cited as context for multimodal safety-critical parameters."
+  },
+  "2612.05870->2605.24614": {
+    "type": "compares",
+    "evidence": "Activation-patching depth-of-unlearning study contrasted: 'conclude, as we do' that methods hide rather than remove."
+  },
+  "2612.05870->2606.17168": {
+    "type": "baseline",
+    "evidence": "RepSelect (relearning-resistant unlearning) included as an audited method under the Erasure Index protocol."
+  },
+  "2612.05870->2608.05783": {
+    "type": "baseline",
+    "evidence": "GROM one-shot unlearning added as an audited method under the same protocol."
+  },
+  "2612.05870->2608.14229": {
+    "type": "baseline",
+    "evidence": "AdaPop (authors' own prior work) added as an audited unlearning method."
+  },
+  "2612.06137->2606.15057": {
+    "type": "background",
+    "evidence": "Adaptive agent-attack benchmark cited as context for runtime protection of tool-using agents."
+  },
+  "2612.06137->2608.24777": {
+    "type": "compares",
+    "evidence": "StepGuard cited as an existing runtime guard that conditions on growing raw transcripts, the design PrismGuard contrasts against."
   }
 }
