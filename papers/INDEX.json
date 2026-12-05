@@ -37509,6 +37509,202 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2611.38450": {
+      "version": "v1",
+      "title": "For Research Purpose Only --- Jailbreaking Large Language Models with Jailbreaking Research",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "jailbreak",
+        "research-context framing",
+        "cloze template",
+        "function calling",
+        "frontier LLMs",
+        "Claude Code skill"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "red_teaming"
+      ]
+    },
+    "2612.05484": {
+      "version": "v1",
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "autonomous agents",
+        "weight-space editing",
+        "safety alignment weakening",
+        "gradient-free intervention",
+        "HarmBench",
+        "LLaDA"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "agent_safety"
+      ]
+    },
+    "2611.37511": {
+      "version": "v1",
+      "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "reward hacking",
+        "concealment",
+        "monitor penalty",
+        "evolutionary selection",
+        "divergence test",
+        "probe rescoring"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "alignment_robustness"
+      ]
+    },
+    "2611.35561": {
+      "version": "v1",
+      "title": "Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "backdoor detection",
+        "weight diff",
+        "vocabulary projection",
+        "LLM-as-reviewer",
+        "fine-tuned model audit",
+        "LoRA"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "defense_mechanism"
+      ]
+    },
+    "2612.05505": {
+      "version": "v1",
+      "title": "Language Model Circuits Use Fewer Neurons at Higher Learning Rates",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "circuit size",
+        "MLP neurons",
+        "learning rate",
+        "attribution patching",
+        "residual stream directions",
+        "OLMo-2"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "feature_attribution"
+      ]
+    },
+    "2612.00274": {
+      "version": "v1",
+      "title": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "refusal direction",
+        "post-training",
+        "DPO",
+        "RLVR",
+        "Tülu 3",
+        "over-refusal"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "representation"
+      ]
+    },
+    "2611.38465": {
+      "version": "v1",
+      "title": "Latent Safety Probes: Harmful-Input Detection Does Not Validate Behavioural Safety",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "latent safety probes",
+        "behavioural safety",
+        "validation contract",
+        "AUROC",
+        "causal intervention",
+        "open-weight judges"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing"
+      ]
+    },
+    "2611.38614": {
+      "version": "v1",
+      "title": "BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "LLM unlearning",
+        "4-bit quantization",
+        "BF16 writeback",
+        "stochastic rounding",
+        "MUSE",
+        "knowledge rebound"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
+    },
+    "2612.02259": {
+      "version": "v1",
+      "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "membership inference",
+        "synthetic tabular data",
+        "in-context learning",
+        "likelihood ratio",
+        "string memorization",
+        "no-box attack"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference"
+      ]
+    },
+    "2612.00801": {
+      "version": "v1",
+      "title": "Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation",
+      "first_seen": "2026-12-06",
+      "last_updated": "2026-12-06",
+      "folder": "2026-12-06",
+      "keywords": [
+        "knowledge extraction attack",
+        "RAG",
+        "taxonomy tree search",
+        "shadow response",
+        "chunk recovery",
+        "AAAI 2027"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction"
+      ]
     }
   },
   "_taxonomy": {
@@ -37551,7 +37747,7 @@
       ]
     }
   },
-  "last_run": "2026-12-05",
+  "last_run": "2026-12-06",
   "_meta": {
     "last_run": "2026-09-20"
   }

@@ -4490,5 +4490,77 @@
   "2612.06137->2608.24777": {
     "type": "compares",
     "evidence": "StepGuard cited as an existing runtime guard that conditions on growing raw transcripts, the design PrismGuard contrasts against."
+  },
+  "2611.35561->2611.15118": {
+    "type": "compares",
+    "evidence": "cited as a concurrent weight-based scanner for LoRA backdoors, contrasted with the one-page LLM review"
+  },
+  "2611.35561->2611.19304": {
+    "type": "extends",
+    "evidence": "builds on the finding that backdoor triggers are legible in fine-tune weight diffs"
+  },
+  "2611.38465->2605.29358": {
+    "type": "background",
+    "evidence": "SAE-feature triangulation noted as outside tested methods"
+  },
+  "2611.38465->2606.08044": {
+    "type": "background",
+    "evidence": "related work on representation-level view of behavioral safety evaluation"
+  },
+  "2611.38465->2608.08029": {
+    "type": "extends",
+    "evidence": "prior cross-family reproduction of latent safety probes; this audit adds matched input/response targets and comparator sensitivity"
+  },
+  "2611.38614->2605.15138": {
+    "type": "compares",
+    "evidence": "listed among architecture-level defenses against quantization-restored unlearning that this paper diagnoses at the precision level"
+  },
+  "2611.38614->2607.25451": {
+    "type": "background",
+    "evidence": "cited among empirical audits of quantization and memorization"
+  },
+  "2611.38614->2609.10439": {
+    "type": "compares",
+    "evidence": "listed among existing quantization-robust unlearning defenses"
+  },
+  "2611.38614->2609.27355": {
+    "type": "compares",
+    "evidence": "listed among existing quantization-robust unlearning defenses (sharpness/loss landscape)"
+  },
+  "2612.00274->2606.12360": {
+    "type": "background",
+    "evidence": "related work on interpretability-guided data attribution in post-training"
+  },
+  "2612.00274->2609.03887": {
+    "type": "extends",
+    "evidence": "prior work shows post-training method alters refusal circuits; this paper asks whether direction movement explains refusal decline across stages"
+  },
+  "2612.00274->2609.06934": {
+    "type": "compares",
+    "evidence": "close comparison among fine-tuning studies of refusal fragility"
+  },
+  "2612.05484->2607.06326": {
+    "type": "background",
+    "evidence": "reference-list citation of guardrail work by overlapping authors"
+  },
+  "2612.05505->2607.01033": {
+    "type": "extends",
+    "evidence": "prior work shows interpretability depends on training method; this paper varies the training recipe to measure circuit size"
+  },
+  "2612.05505->2610.24521": {
+    "type": "background",
+    "evidence": "cited for transcoder features aligning with single MLP neurons"
+  },
+  "2612.05505->2610.33299": {
+    "type": "background",
+    "evidence": "cited for circuit shrinkage over training"
+  },
+  "2612.05505->2611.08438": {
+    "type": "background",
+    "evidence": "survey cited noting grokking-setup conclusions may not transfer"
+  },
+  "2612.05505->2611.23112": {
+    "type": "background",
+    "evidence": "cited for neuron groups passing necessity/sufficiency tests"
   }
 }
