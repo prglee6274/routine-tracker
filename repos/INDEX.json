@@ -182,12 +182,12 @@
     },
     "BaaRai/ARTEX": {
       "first_seen": "2026-11-29",
-      "days_on_list": 2,
-      "last_seen": "2026-12-02",
-      "last_stars": 28222,
+      "days_on_list": 1,
+      "last_seen": "2026-12-06",
+      "last_stars": 32731,
       "category": "security",
       "language": "Go",
-      "last_pushed_at": "2026-12-01",
+      "last_pushed_at": "2026-12-05",
       "graduated": false
     },
     "Balanov/uncut": {
@@ -232,13 +232,13 @@
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "2026-05-10",
-      "last_seen": "2026-11-17",
-      "days_on_list": 3,
-      "last_stars": 57592,
+      "last_seen": "2026-12-06",
+      "days_on_list": 1,
+      "last_stars": 60907,
       "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-11-17",
+      "last_pushed_at": "2026-12-03",
       "revived_on": "2026-09-26"
     },
     "CloakHQ/CloakBrowser": {
@@ -707,13 +707,13 @@
     },
     "Infisical/infisical": {
       "first_seen": "2026-07-13",
-      "last_seen": "2026-10-30",
-      "days_on_list": 1,
-      "last_stars": 30133,
+      "last_seen": "2026-12-06",
+      "days_on_list": 2,
+      "last_stars": 31817,
       "category": "security",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-10-29"
+      "last_pushed_at": "2026-12-05"
     },
     "InsForge/InsForge": {
       "first_seen": "2026-05-12",
@@ -2798,13 +2798,13 @@
     },
     "cursor/plugins": {
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-04",
-      "days_on_list": 1,
-      "last_stars": 21337,
+      "last_seen": "2026-12-06",
+      "days_on_list": 3,
+      "last_stars": 21856,
       "category": "tools",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-12-03"
+      "last_pushed_at": "2026-12-05"
     },
     "czlonkowski/n8n-mcp": {
       "first_seen": "2026-05-16",
@@ -4208,9 +4208,9 @@
     },
     "jiwoochris/artex-global": {
       "first_seen": "2026-12-04",
-      "days_on_list": 1,
-      "last_seen": "2026-12-04",
-      "last_stars": 5759,
+      "days_on_list": 2,
+      "last_seen": "2026-12-05",
+      "last_stars": 5945,
       "category": "security",
       "language": "Go",
       "last_pushed_at": "2026-11-19",
@@ -4704,13 +4704,14 @@
     },
     "mattpocock/skills": {
       "first_seen": "2026-05-08",
-      "last_seen": "2026-09-05",
-      "days_on_list": 1,
-      "last_stars": 249912,
+      "last_seen": "2026-12-06",
+      "days_on_list": 2,
+      "last_stars": 340307,
       "category": "llm",
       "language": "Shell",
-      "graduated": true,
-      "last_pushed_at": "2026-09-04"
+      "graduated": false,
+      "last_pushed_at": "2026-12-05",
+      "revived_on": "2026-12-05"
     },
     "max-sixty/worktrunk": {
       "first_seen": "2026-08-27",
@@ -6384,10 +6385,10 @@
     },
     "stablyai/orca": {
       "first_seen": "2026-06-29",
-      "last_seen": "2026-11-18",
-      "days_on_list": 1,
-      "last_stars": 127672,
-      "last_pushed_at": "2026-11-17",
+      "last_seen": "2026-12-06",
+      "days_on_list": 2,
+      "last_stars": 158029,
+      "last_pushed_at": "2026-12-05",
       "category": "llm",
       "language": "TypeScript",
       "graduated": false
@@ -6631,13 +6632,13 @@
     },
     "thesysdev/openui": {
       "first_seen": "2026-09-14",
-      "last_seen": "2026-09-14",
+      "last_seen": "2026-12-06",
       "days_on_list": 1,
-      "last_stars": 8932,
+      "last_stars": 18010,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-09-11"
+      "last_pushed_at": "2026-12-05"
     },
     "tickernelz/opencode-mem": {
       "first_seen": "2026-08-27",
@@ -6881,13 +6882,13 @@
     },
     "usestrix/strix": {
       "first_seen": "2026-06-29",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-05",
       "days_on_list": 1,
-      "last_stars": 76289,
+      "last_stars": 79089,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-17"
+      "last_pushed_at": "2026-12-04"
     },
     "utkusen/promptmap": {
       "first_seen": "2026-06-19",
@@ -6940,10 +6941,10 @@
     },
     "vercel-labs/agent-browser": {
       "first_seen": "2026-08-21",
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
       "days_on_list": 1,
-      "last_stars": 46668,
-      "last_pushed_at": "2026-11-07",
+      "last_stars": 55498,
+      "last_pushed_at": "2026-12-04",
       "category": "tools",
       "language": "Rust",
       "graduated": false
@@ -7342,10 +7343,60 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_on_list": 1,
+      "last_stars": 158697,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-04",
+      "graduated": false
+    },
+    "dmtrKovalenko/fframes": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "days_on_list": 2,
+      "last_stars": 5624,
+      "category": "tools",
+      "language": "Rust",
+      "last_pushed_at": "2026-12-05",
+      "graduated": false
+    },
+    "andrewyng/openworker": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "days_on_list": 1,
+      "last_stars": 20322,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-04",
+      "graduated": false
+    },
+    "Niko1221/Strata": {
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_on_list": 1,
+      "last_stars": 51819,
+      "category": "llm",
+      "language": "C++",
+      "last_pushed_at": "2026-12-05",
+      "graduated": false
+    },
+    "FiloSottile/age": {
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "days_on_list": 1,
+      "last_stars": 24748,
+      "category": "security",
+      "language": "Go",
+      "last_pushed_at": "2026-12-01",
+      "graduated": false
     }
   },
-  "last_updated": "2026-12-04",
-  "updated": "2026-12-04",
-  "last_run": "2026-12-04",
-  "count": 737
+  "last_updated": "2026-12-06",
+  "updated": "2026-12-06",
+  "last_run": "2026-12-06",
+  "count": 742
 }
