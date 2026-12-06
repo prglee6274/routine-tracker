@@ -37705,6 +37705,198 @@
       "subtopics": [
         "data_extraction"
       ]
+    },
+    "2612.06023": {
+      "version": "v1",
+      "title": "SoK: Mapping LLM Agent Guardrails Against Real-World Incidents",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "LLM agent guardrails",
+        "SoK",
+        "real-world incidents",
+        "agency law",
+        "coverage gap"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism",
+        "safety_eval"
+      ]
+    },
+    "2612.05114": {
+      "version": "v1",
+      "title": "Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "typographic response jailbreak",
+        "image editing models",
+        "Four-Panel Jailbreak",
+        "Nano Banana Pro",
+        "NSFW filter"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "multimodal_attack"
+      ]
+    },
+    "2612.05593": {
+      "version": "v1",
+      "title": "PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "tool poisoning",
+        "Plan-then-Execute",
+        "anomaly detection",
+        "user intent",
+        "MITRE ATLAS"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism",
+        "prompt_injection"
+      ]
+    },
+    "2612.01151": {
+      "version": "v1",
+      "title": "The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "runtime enforcement",
+        "refusal loop",
+        "AgentDojo",
+        "Progent",
+        "policy fault"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "prompt_injection",
+        "defense_mechanism"
+      ]
+    },
+    "2612.05012": {
+      "version": "v1",
+      "title": "Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "probing",
+        "safety fine-tuning",
+        "Romanized Hindi",
+        "activation oracle",
+        "hidden compliance"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "representation",
+        "mechanistic_position"
+      ]
+    },
+    "2612.02348": {
+      "version": "v1",
+      "title": "Investigating Soft Evasive Refusal in LLMs: Distractors Push Models Toward a Steerable Direction",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "soft evasive refusal",
+        "steering direction",
+        "distractors",
+        "multi-hop QA",
+        "Llama-3.1-8B"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "representation",
+        "probing"
+      ]
+    },
+    "2611.41870": {
+      "version": "v2",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "linear probes",
+        "probe transfer",
+        "Orthogonal Procrustes",
+        "safety monitoring",
+        "cross-model"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "representation"
+      ]
+    },
+    "2612.04837": {
+      "version": "v1",
+      "title": "A Token Rendering Perspective on Large Language Model Unlearning",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "LLM unlearning",
+        "token rendering",
+        "attention relations",
+        "TOFU",
+        "WMDP"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
+    },
+    "2612.05277": {
+      "version": "v1",
+      "title": "Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "differential privacy",
+        "input perturbation",
+        "softmax regression",
+        "in-context learning",
+        "per-query DP"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "differential_privacy"
+      ]
+    },
+    "2612.02055": {
+      "version": "v1",
+      "title": "Looking Back to Forget: Self-Anchored Unlearning Along the Generation Trajectory of Diffusion Language Models",
+      "first_seen": "2026-12-07",
+      "last_updated": "2026-12-07",
+      "folder": "2026-12-07",
+      "keywords": [
+        "machine unlearning",
+        "diffusion language models",
+        "NPO",
+        "ELBO",
+        "LLaDA"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -37747,7 +37939,7 @@
       ]
     }
   },
-  "last_run": "2026-12-06",
+  "last_run": "2026-12-07",
   "_meta": {
     "last_run": "2026-09-20"
   }

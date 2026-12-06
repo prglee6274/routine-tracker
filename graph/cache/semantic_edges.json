@@ -4562,5 +4562,45 @@
   "2612.05505->2611.23112": {
     "type": "background",
     "evidence": "cited for neuron groups passing necessity/sufficiency tests"
+  },
+  "2611.41870->2611.19499": {
+    "type": "compares",
+    "evidence": "native-vs-transfer trade-off said to align with concurrent probing/steering direction work"
+  },
+  "2612.01151->2605.03378": {
+    "type": "background",
+    "evidence": "cited among precedents for verifying proposed calls against the task"
+  },
+  "2612.01151->2606.14517": {
+    "type": "background",
+    "evidence": "reference-list/header-only context; guardrail attack related work"
+  },
+  "2612.01151->2606.26479": {
+    "type": "compares",
+    "evidence": "contrasts its finding on widened policies/adaptive injections with this study's feedback-loop input"
+  },
+  "2612.02055->2605.18253": {
+    "type": "compares",
+    "evidence": "MDU cited as prior dLLM unlearning; 'Unlike these methods, SATU unlearns along the generation trajectory'"
+  },
+  "2612.04837->2605.01735": {
+    "type": "background",
+    "evidence": "related LLM unlearning method; thin context"
+  },
+  "2612.04837->2606.06320": {
+    "type": "background",
+    "evidence": "reference-list only (token-level importance unlearning)"
+  },
+  "2612.04837->2608.04519": {
+    "type": "background",
+    "evidence": "cited for forget-quality/robustness/utility trade-off framing"
+  },
+  "2612.06023->2603.12277": {
+    "type": "background",
+    "evidence": "cited for prompt-injection threat framing in intro"
+  },
+  "2612.06023->2608.24777": {
+    "type": "background",
+    "evidence": "StepGuard listed among the 25 coded runtime guardrail releases"
   }
 }
