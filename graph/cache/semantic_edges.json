@@ -4602,5 +4602,57 @@
   "2612.06023->2608.24777": {
     "type": "background",
     "evidence": "StepGuard listed among the 25 coded runtime guardrail releases"
+  },
+  "2612.06371->2609.28900": {
+    "type": "background",
+    "evidence": "Cites practical covert multi-agent collusion protocols as motivation for undetectable steganography risk."
+  },
+  "2612.06638->2605.08513": {
+    "type": "background",
+    "evidence": "Related work on internal-state interventions that bypass safety, motivating inference-time computation as attack surface."
+  },
+  "2612.06945->2605.27766": {
+    "type": "background",
+    "evidence": "Cited among prior multi-agent privacy evaluations; AgentMixerBench extends to open-ended opportunity discovery."
+  },
+  "2612.06945->2610.14071": {
+    "type": "compares",
+    "evidence": "Contrasts prior agentic privacy work evaluating disclosure in tasks known in advance with open-ended discovery setting."
+  },
+  "2612.07271->2607.15550": {
+    "type": "background",
+    "evidence": "Prior mobile GUI agent safety framework cited in related work on mobile-agent safety."
+  },
+  "2612.07271->2609.13873": {
+    "type": "compares",
+    "evidence": "Prior mobile-agent benchmarks cover only subsets of risks such as privacy; MobileWorld-Safety claims broader coverage."
+  },
+  "2612.07614->2610.07510": {
+    "type": "extends",
+    "evidence": "Builds on prior findings that harmful backdoors are removed by post-training, proposing data designs that improve persistence."
+  },
+  "2612.07614->2610.37741": {
+    "type": "extends",
+    "evidence": "Cites work showing some harmful backdoors persist through clean training; studies which design qualities drive persistence."
+  },
+  "2612.07857->2605.14454": {
+    "type": "background",
+    "evidence": "Cited among papers reporting self-evolution can degrade safety."
+  },
+  "2612.07857->2606.21710": {
+    "type": "background",
+    "evidence": "Contextual privacy alignment for agents cited as related privacy protection work."
+  },
+  "2612.07857->2606.24322": {
+    "type": "compares",
+    "evidence": "Origin-bound authority for agent memory against poisoning; this work addresses non-adversarial cross-context drift with policy-key labels."
+  },
+  "2612.07857->2609.14003": {
+    "type": "background",
+    "evidence": "Information-flow-control approach to agent privacy leakage cited as related access-control work."
+  },
+  "2612.07857->2610.39122": {
+    "type": "background",
+    "evidence": "Cited as evidence feedback-driven self-evolution blurs authorized adaptation and unauthorized execution."
   }
 }

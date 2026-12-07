@@ -37897,6 +37897,194 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2612.07271": {
+      "version": "v1",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "mobile-use agents",
+        "agent safety benchmark",
+        "app-rule compliance",
+        "autonomy",
+        "action guardrail"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.06851": {
+      "version": "v1",
+      "title": "Asynchronous Agentic Poisoning",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "asynchronous agentic poisoning",
+        "memory evolution",
+        "self-evolving agents",
+        "backdoor trigger",
+        "provider-side threat"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "agent_safety"
+      ]
+    },
+    "2612.07331": {
+      "version": "v1",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "refusal",
+        "over-refusal",
+        "jailbreak carry-over",
+        "attention heads",
+        "neural circuit",
+        "user suspicion"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "alignment_robustness"
+      ]
+    },
+    "2612.05699": {
+      "version": "v1",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "VLM-VLA",
+        "activation patching",
+        "capability transfer",
+        "robot manipulation",
+        "channel localization"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "representation"
+      ]
+    },
+    "2611.38708": {
+      "version": "v1",
+      "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "projective steering",
+        "activation patching",
+        "attention heads",
+        "directional relations",
+        "VLM"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "circuits"
+      ]
+    },
+    "2612.06945": {
+      "version": "v1",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "agentic privacy",
+        "multi-agent",
+        "privacy-utility tradeoff",
+        "contextual disclosure",
+        "benchmark"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy"
+      ]
+    },
+    "2612.07857": {
+      "version": "v1",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "self-evolving agents",
+        "ambient authority",
+        "cross-context disclosure",
+        "memory notes",
+        "policy-scoped learning"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "pii_leakage"
+      ]
+    },
+    "2612.06371": {
+      "version": "v1",
+      "title": "Cryptography for Secure Cooperation among AI Agents",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "multi-agent security",
+        "steganographic collusion",
+        "ZK-SNARG",
+        "fully homomorphic encryption",
+        "secure multiparty computation"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism"
+      ]
+    },
+    "2612.07614": {
+      "version": "v1",
+      "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "backdoor persistence",
+        "data poisoning",
+        "CoT justification",
+        "distributional inoculation",
+        "OLMo-3"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor"
+      ]
+    },
+    "2612.06638": {
+      "version": "v1",
+      "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+      "first_seen": "2026-12-08",
+      "last_updated": "2026-12-08",
+      "folder": "2026-12-08",
+      "keywords": [
+        "machine unlearning",
+        "layer skipping",
+        "VLM",
+        "inference-time attack",
+        "ALaSkA"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -37939,7 +38127,7 @@
       ]
     }
   },
-  "last_run": "2026-12-07",
+  "last_run": "2026-12-08",
   "_meta": {
     "last_run": "2026-09-20"
   }
