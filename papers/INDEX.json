@@ -38085,6 +38085,198 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2612.08340": {
+      "version": "v1",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "agent safety benchmark",
+        "vulnerability exploitation",
+        "specification gaming",
+        "TLA+ verifier",
+        "disclosure honesty"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.09775": {
+      "version": "v1",
+      "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "knowledge circuits",
+        "knowledge editing",
+        "multi-hop reasoning",
+        "CaKE+",
+        "continual editing"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits"
+      ]
+    },
+    "2611.02509": {
+      "version": "v2",
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "subliminal learning",
+        "trait transfer",
+        "distillation",
+        "attention heads",
+        "circuit patching",
+        "balloon effect"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "feature_attribution"
+      ]
+    },
+    "2612.10031": {
+      "version": "v1",
+      "title": "Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "interpretability rigor",
+        "false positives",
+        "methodological controls",
+        "meta-science",
+        "LLM auditing pipeline"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method"
+      ]
+    },
+    "2612.10049": {
+      "version": "v1",
+      "title": "Self-Activating LLM Backdoors",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "self-activating backdoor",
+        "watermark trigger",
+        "coding agents",
+        "sleeper behavior",
+        "threat model"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "agent_safety"
+      ]
+    },
+    "2612.11588": {
+      "version": "v1",
+      "title": "Obfuscation as the Next Stage of Prompt Injections",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "promptware",
+        "obfuscation",
+        "adversarial image",
+        "Dolos",
+        "reverse engineering",
+        "data exfiltration"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "multimodal_attack"
+      ]
+    },
+    "2612.09954": {
+      "version": "v1",
+      "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "agent harness",
+        "safety evaluation validity",
+        "vendor CLI",
+        "fraud concealment",
+        "deployment gap"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.08973": {
+      "version": "v1",
+      "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "tool channel",
+        "privacy exfiltration",
+        "downgrade attack",
+        "TLDR",
+        "tool-using agents"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "prompt_injection"
+      ]
+    },
+    "2612.10721": {
+      "version": "v1",
+      "title": "The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "mixture-of-experts",
+        "routing side channel",
+        "decoy experts",
+        "lower bounds",
+        "inference privacy"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "data_extraction"
+      ]
+    },
+    "2612.10811": {
+      "version": "v1",
+      "title": "Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "folder": "2026-12-09",
+      "keywords": [
+        "unlearning audit",
+        "membership inference",
+        "reference model",
+        "rank comparison",
+        "SoftRBC",
+        "TOFU",
+        "MUSE"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "membership_inference"
+      ]
     }
   },
   "_taxonomy": {
@@ -38127,7 +38319,7 @@
       ]
     }
   },
-  "last_run": "2026-12-08",
+  "last_run": "2026-12-09",
   "_meta": {
     "last_run": "2026-09-20"
   }

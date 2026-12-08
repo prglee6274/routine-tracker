@@ -4654,5 +4654,37 @@
   "2612.07857->2610.39122": {
     "type": "background",
     "evidence": "Cited as evidence feedback-driven self-evolution blurs authorized adaptation and unauthorized execution."
+  },
+  "2611.02509->2606.00995": {
+    "type": "background",
+    "evidence": "Prior account of subliminal learning as steering-vector distillation; cited only in header/related context."
+  },
+  "2612.08973->2603.12277": {
+    "type": "background",
+    "evidence": "Cited among evidence that tool-using agents carry security/privacy risks (prompt injection framing)."
+  },
+  "2612.10031->2611.08438": {
+    "type": "background",
+    "evidence": "Listed as an interpretability survey that organizes methods but does not characterize misinterpretation risks."
+  },
+  "2612.10049->2605.15172": {
+    "type": "background",
+    "evidence": "Reference-list entry for a prior LLM backdoor attack surface (positional-encoding backdoor)."
+  },
+  "2612.10049->2605.28201": {
+    "type": "background",
+    "evidence": "Reference-list entry for prior sleeper attacks on LLM agents, related threat model."
+  },
+  "2612.10811->2511.14045": {
+    "type": "background",
+    "evidence": "Related membership-auditing work cited in the intro/related work."
+  },
+  "2612.10811->2601.20885": {
+    "type": "compares",
+    "evidence": "HT-MIA described as a reference-relative MIA contrasted with SoftRBC's rank comparison."
+  },
+  "2612.11588->2607.15495": {
+    "type": "baseline",
+    "evidence": "Jacobian lens used as a decoding tool a defender applies to Dolos visual tokens."
   }
 }
