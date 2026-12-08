@@ -232,14 +232,15 @@
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "2026-05-10",
-      "last_seen": "2026-12-08",
-      "days_on_list": 3,
-      "last_stars": 61697,
+      "last_seen": "2026-12-09",
+      "days_on_list": 4,
+      "last_stars": 62149,
       "category": "tools",
       "language": "TypeScript",
-      "graduated": false,
-      "last_pushed_at": "2026-12-07",
-      "revived_on": "2026-09-26"
+      "graduated": true,
+      "last_pushed_at": "2026-12-08",
+      "revived_on": "2026-09-26",
+      "graduated_on": "2026-12-09"
     },
     "CloakHQ/CloakBrowser": {
       "first_seen": "2026-05-11",
@@ -3928,13 +3929,13 @@
     },
     "hashicorp/vault": {
       "first_seen": "2026-08-27",
-      "last_seen": "2026-08-27",
+      "last_seen": "2026-12-09",
       "days_on_list": 1,
-      "last_stars": 36179,
+      "last_stars": 36618,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-08-27"
+      "last_pushed_at": "2026-12-08"
     },
     "haydenschmitty/floorplan": {
       "first_seen": "2026-11-02",
@@ -4605,13 +4606,13 @@
     },
     "magnitudedev/magnitude": {
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-08",
-      "days_on_list": 1,
-      "last_stars": 11534,
+      "last_seen": "2026-12-09",
+      "days_on_list": 2,
+      "last_stars": 12859,
       "category": "llm",
-      "language": "TypeScript",
+      "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-12-07"
+      "last_pushed_at": "2026-12-08"
     },
     "majd/ipatool": {
       "first_seen": "2026-08-26",
@@ -6633,13 +6634,14 @@
     },
     "thesysdev/openui": {
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-08",
-      "days_on_list": 3,
-      "last_stars": 20381,
+      "last_seen": "2026-12-09",
+      "days_on_list": 4,
+      "last_stars": 21387,
       "category": "llm",
       "language": "TypeScript",
-      "graduated": false,
-      "last_pushed_at": "2026-12-07"
+      "graduated": true,
+      "last_pushed_at": "2026-12-08",
+      "graduated_on": "2026-12-09"
     },
     "tickernelz/opencode-mem": {
       "first_seen": "2026-08-27",
@@ -7398,37 +7400,67 @@
     },
     "BitterSecurity/Decepticon": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
-      "days_on_list": 2,
-      "last_stars": 8415,
+      "last_seen": "2026-12-09",
+      "days_on_list": 3,
+      "last_stars": 9092,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-12-07",
+      "last_pushed_at": "2026-12-08",
       "graduated": false
     },
     "jesdga95/basalt": {
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "days_on_list": 1,
-      "last_stars": 3937,
+      "last_seen": "2026-12-09",
+      "days_on_list": 2,
+      "last_stars": 4517,
       "category": "llm",
       "language": "C++",
-      "last_pushed_at": "2026-12-07",
+      "last_pushed_at": "2026-12-08",
       "graduated": false
     },
     "jackwener/OpenCLI": {
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "days_on_list": 1,
-      "last_stars": 32098,
+      "last_seen": "2026-12-09",
+      "days_on_list": 2,
+      "last_stars": 32679,
       "category": "tools",
       "language": "JavaScript",
-      "last_pushed_at": "2026-12-07",
+      "last_pushed_at": "2026-12-08",
+      "graduated": false
+    },
+    "langbot-app/LangBot": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "days_on_list": 1,
+      "last_stars": 20058,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-08",
+      "graduated": false
+    },
+    "helm/helm": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "days_on_list": 1,
+      "last_stars": 30692,
+      "category": "tools",
+      "language": "Go",
+      "last_pushed_at": "2026-12-08",
+      "graduated": false
+    },
+    "DefectDojo/django-DefectDojo": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "days_on_list": 1,
+      "last_stars": 5370,
+      "category": "security",
+      "language": "Python",
+      "last_pushed_at": "2026-12-08",
       "graduated": false
     }
   },
-  "last_updated": "2026-12-08",
-  "updated": "2026-12-08",
-  "last_run": "2026-12-08",
-  "count": 745
+  "last_updated": "2026-12-09",
+  "updated": "2026-12-09",
+  "last_run": "2026-12-09",
+  "count": 748
 }
