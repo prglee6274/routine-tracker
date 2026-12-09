@@ -4606,13 +4606,13 @@
     },
     "magnitudedev/magnitude": {
       "first_seen": "2026-09-04",
-      "last_seen": "2026-12-09",
-      "days_on_list": 2,
-      "last_stars": 12859,
+      "last_seen": "2026-12-10",
+      "days_on_list": 3,
+      "last_stars": 14517,
       "category": "llm",
       "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-12-08"
+      "last_pushed_at": "2026-12-09"
     },
     "majd/ipatool": {
       "first_seen": "2026-08-26",
@@ -5482,10 +5482,10 @@
     },
     "openai/codex-security": {
       "first_seen": "2026-08-24",
-      "last_seen": "2026-11-19",
-      "days_on_list": 2,
-      "last_stars": 14077,
-      "last_pushed_at": "2026-11-18",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 14644,
+      "last_pushed_at": "2026-12-09",
       "category": "security",
       "language": "TypeScript",
       "graduated": false
@@ -6387,10 +6387,10 @@
     },
     "stablyai/orca": {
       "first_seen": "2026-06-29",
-      "last_seen": "2026-12-07",
-      "days_on_list": 3,
-      "last_stars": 159902,
-      "last_pushed_at": "2026-12-06",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 169099,
+      "last_pushed_at": "2026-12-09",
       "category": "llm",
       "language": "TypeScript",
       "graduated": false
@@ -7400,13 +7400,14 @@
     },
     "BitterSecurity/Decepticon": {
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-09",
-      "days_on_list": 3,
-      "last_stars": 9092,
+      "last_seen": "2026-12-10",
+      "days_on_list": 4,
+      "last_stars": 9749,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-12-08",
-      "graduated": false
+      "last_pushed_at": "2026-12-09",
+      "graduated": true,
+      "graduated_on": "2026-12-10"
     },
     "jesdga95/basalt": {
       "first_seen": "2026-12-08",
@@ -7457,10 +7458,70 @@
       "language": "Python",
       "last_pushed_at": "2026-12-08",
       "graduated": false
+    },
+    "hindsightai/hindsight": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 68220,
+      "category": "llm",
+      "language": "Python",
+      "graduated": false,
+      "last_pushed_at": "2026-12-09"
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 6127,
+      "category": "llm",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-12-09"
+    },
+    "goharbor/harbor": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 30148,
+      "category": "tools",
+      "language": "Go",
+      "graduated": false,
+      "last_pushed_at": "2026-12-09"
+    },
+    "grafana/loki": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 29635,
+      "category": "tools",
+      "language": "Go",
+      "graduated": false,
+      "last_pushed_at": "2026-12-09"
+    },
+    "rancher/rancher": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 26344,
+      "category": "tools",
+      "language": "Go",
+      "graduated": false,
+      "last_pushed_at": "2026-12-09"
+    },
+    "sai2fast/zword": {
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "days_on_list": 1,
+      "last_stars": 1755,
+      "category": "security",
+      "language": "Rust",
+      "graduated": false,
+      "last_pushed_at": "2026-12-09"
     }
   },
-  "last_updated": "2026-12-09",
-  "updated": "2026-12-09",
-  "last_run": "2026-12-09",
-  "count": 748
+  "last_updated": "2026-12-10",
+  "updated": "2026-12-10",
+  "last_run": "2026-12-10",
+  "count": 754
 }
