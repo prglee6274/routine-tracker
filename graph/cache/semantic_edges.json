@@ -4686,5 +4686,89 @@
   "2612.11588->2607.15495": {
     "type": "baseline",
     "evidence": "Jacobian lens used as a decoding tool a defender applies to Dolos visual tokens."
+  },
+  "2612.10316->2605.04700": {
+    "type": "background",
+    "evidence": "cites TAGO as a white-box attack achieving high jailbreak success on undefended LALMs"
+  },
+  "2612.10316->2605.30031": {
+    "type": "background",
+    "evidence": "cited as recent work evaluating audio jailbreaks alongside mitigations"
+  },
+  "2612.10316->2609.29287": {
+    "type": "background",
+    "evidence": "listed among representation-level defenses motivating defense-transfer evaluation"
+  },
+  "2612.12039->2606.20470": {
+    "type": "compares",
+    "evidence": "notes prior deception work on LLM attackers, examines an earlier stage instead"
+  },
+  "2612.12108->2604.16548": {
+    "type": "background",
+    "evidence": "in-text citation not found in context; general agent-memory security context"
+  },
+  "2612.12108->2610.04195": {
+    "type": "compares",
+    "evidence": "contrasts MemLeak's read-side cross-user leakage with its own write-path leak"
+  },
+  "2612.13071->2605.15138": {
+    "type": "background",
+    "evidence": "cited as prior work showing honest quantization can partially undo unlearning"
+  },
+  "2612.13071->2606.20254": {
+    "type": "background",
+    "evidence": "context is paper header only; in-text citation not found"
+  },
+  "2612.13071->2609.10439": {
+    "type": "compares",
+    "evidence": "lists remedy that restricts the update; contrasts its honest-quantization assumption"
+  },
+  "2612.13071->2609.14060": {
+    "type": "background",
+    "evidence": "context is paper header only; in-text citation not found"
+  },
+  "2612.13071->2609.27355": {
+    "type": "baseline",
+    "evidence": "examines quantization-robust unlearning objective as a defense using its released code"
+  },
+  "2612.13381->2605.29960": {
+    "type": "background",
+    "evidence": "cited among stealthy memory-poisoning attack variants motivating the defense"
+  },
+  "2612.13381->2606.04329": {
+    "type": "background",
+    "evidence": "cited within overview of existing interception-style memory defenses"
+  },
+  "2612.13381->2606.04425": {
+    "type": "background",
+    "evidence": "cited in motivation on limits of interception and repair defenses"
+  },
+  "2612.13381->2606.12703": {
+    "type": "background",
+    "evidence": "context is results summary; in-text citation not found"
+  },
+  "2612.13381->2606.18198": {
+    "type": "background",
+    "evidence": "context is paper header only; in-text citation not found"
+  },
+  "2612.13381->2606.24322": {
+    "type": "background",
+    "evidence": "context is abstract only; in-text citation not found"
+  },
+  "2612.13381->2607.06595": {
+    "type": "background",
+    "evidence": "cited among recent memory-poisoning attacks lowering required access"
+  },
+  "2612.13381->2607.14651": {
+    "type": "background",
+    "evidence": "context is abstract only; in-text citation not found"
+  },
+  "2612.13381->2607.27080": {
+    "type": "background",
+    "evidence": "context is paper header only; in-text citation not found"
+  },
+  "2612.13381->2608.09577": {
+    "type": "background",
+    "evidence": "context is paper header only; in-text citation not found"
   }
 }

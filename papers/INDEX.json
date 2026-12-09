@@ -38277,6 +38277,207 @@
         "unlearning",
         "membership_inference"
       ]
+    },
+    "2612.10316": {
+      "version": "v1",
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "acoustic jailbreak",
+        "audio-language model",
+        "test-time defense",
+        "behavioral loss",
+        "log-Mel perturbation",
+        "compliance region"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "multimodal_attack"
+      ]
+    },
+    "2612.12039": {
+      "version": "v1",
+      "title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "LLM attack agents",
+        "vulnerability selection",
+        "cyber deception",
+        "CVSS bias",
+        "scanner evidence",
+        "offensive security"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "red_teaming",
+        "defense_mechanism"
+      ]
+    },
+    "2612.13381": {
+      "version": "v1",
+      "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "memory poisoning",
+        "LLM agent memory",
+        "memory repair",
+        "MemSurgeon",
+        "poison tracing",
+        "long-term memory"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "defense_mechanism",
+        "backdoor"
+      ]
+    },
+    "2612.13092": {
+      "version": "v1",
+      "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "model stealing",
+        "parameter extraction",
+        "black-box attack",
+        "finite precision",
+        "Pythia-14M",
+        "cryptanalytic extraction"
+      ],
+      "category": "security",
+      "subtopics": [
+        "adversarial"
+      ]
+    },
+    "2612.13196": {
+      "version": "v1",
+      "title": "Discovering Circuits by Factorizing Weight-Activation Products",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "circuit discovery",
+        "Backward Factor Tracing",
+        "NMF",
+        "weight-activation product",
+        "arbor matrix",
+        "connectivity patterns"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "interp_method"
+      ]
+    },
+    "2612.12690": {
+      "version": "v1",
+      "title": "The PFAD Not Taken: Characterizing Polysemanticity via Feature Affine Decomposition",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "polysemanticity",
+        "feature affine decomposition",
+        "PFAD",
+        "Effective Decomposition Rank",
+        "vision models",
+        "neuron analysis"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "representation",
+        "feature_attribution"
+      ]
+    },
+    "2612.12575": {
+      "version": "v1",
+      "title": "LiTe: A Linear Probe Is Enough to Stop Latent Reasoning",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "linear probe",
+        "latent chain-of-thought",
+        "early exit",
+        "latent reasoning",
+        "adaptive computation",
+        "LiTe"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "representation"
+      ]
+    },
+    "2612.12108": {
+      "version": "v1",
+      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "agent memory",
+        "Mem0",
+        "cross-tenant leakage",
+        "write path",
+        "access control",
+        "memory extractor"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "data_extraction",
+        "pii_leakage"
+      ]
+    },
+    "2612.13071": {
+      "version": "v1",
+      "title": "Importance-Matrix Control and the Recovery of Unlearned Behavior in llama.cpp",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "unlearning robustness",
+        "quantization attack",
+        "importance matrix",
+        "llama.cpp",
+        "GGUF",
+        "TOFU"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
+    },
+    "2612.13291": {
+      "version": "v1",
+      "title": "What the Final Model Hides: Identifying the Stability Gap in Machine Unlearning",
+      "first_seen": "2026-12-10",
+      "last_updated": "2026-12-10",
+      "folder": "2026-12-10",
+      "keywords": [
+        "machine unlearning",
+        "stability gap",
+        "retention",
+        "GRIP",
+        "unlearning evaluation",
+        "continual learning"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -38319,7 +38520,7 @@
       ]
     }
   },
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "_meta": {
     "last_run": "2026-09-20"
   }
