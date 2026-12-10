@@ -4770,5 +4770,81 @@
   "2612.13381->2608.09577": {
     "type": "background",
     "evidence": "context is paper header only; in-text citation not found"
+  },
+  "2612.04135->2606.16519": {
+    "type": "background",
+    "evidence": "cites BadWorld as prior world-model attack (motion collapse/semantic drift); SPiCA instead does targeted hijacking"
+  },
+  "2612.08720->2605.03095": {
+    "type": "background",
+    "evidence": "cites adaptive attacks on representation-level jailbreak defenses as an untested threat"
+  },
+  "2612.08720->2605.30076": {
+    "type": "compares",
+    "evidence": "contrasts its frozen NLA write-back with UniSteer's trained text-conditioned steering"
+  },
+  "2612.14029->2609.11952": {
+    "type": "compares",
+    "evidence": "lists ChemMat-AgentSafetyBench in benchmark comparison table vs DT-Lab"
+  },
+  "2612.14046->2607.07066": {
+    "type": "extends",
+    "evidence": "builds on stratified Fourier / zero-divisor analysis of modular multiplication circuits"
+  },
+  "2612.14433->2605.24614": {
+    "type": "background",
+    "evidence": "cited among unlearning evaluations probing inside the model"
+  },
+  "2612.14433->2606.06320": {
+    "type": "background",
+    "evidence": "cited as an unlearning method evaluated on TOFU"
+  },
+  "2612.14433->2606.16110": {
+    "type": "background",
+    "evidence": "cited among works auditing whether models truly forget"
+  },
+  "2612.14433->2606.17168": {
+    "type": "background",
+    "evidence": "cited as an unlearning method evaluated on TOFU"
+  },
+  "2612.14433->2606.27379": {
+    "type": "background",
+    "evidence": "cited as questioning whether the term unlearning fits what benchmarks measure"
+  },
+  "2612.14433->2607.02513": {
+    "type": "background",
+    "evidence": "cited as prior unlearning evaluation testbed whose points the audit quantifies"
+  },
+  "2612.14433->2607.19442": {
+    "type": "extends",
+    "evidence": "shares the counterfactual/oracle-free certification framing and pushes burden-of-proof evaluation"
+  },
+  "2612.15112->2609.13873": {
+    "type": "rebuts",
+    "evidence": "prior GUI-agent privacy work locates risk in screenshots; this paper shows training memorizes typed text, not screen content"
+  },
+  "2612.15113->2607.26228": {
+    "type": "background",
+    "evidence": "cites V-Steer cached-Value modification as related inference-time control"
+  },
+  "2612.15113->2608.19857": {
+    "type": "background",
+    "evidence": "cited among studies revealing sensitive-information leakage in context"
+  },
+  "2612.15113->2609.14003": {
+    "type": "compares",
+    "evidence": "contrasts information-flow-control defenses with its model-level Value gating"
+  },
+  "2612.15113->2610.34640": {
+    "type": "background",
+    "evidence": "cited among studies of inferential privacy leakage in assistants"
+  },
+  "2612.15274->2608.25697": {
+    "type": "compares",
+    "evidence": "related LLM security framework; Escrow moves the boundary into the serving engine"
+  },
+  "2612.15274->2609.14987": {
+    "type": "baseline",
+    "evidence": "pre-execution action auditing defense compared as an indirect prompt injection baseline"
   }
 }

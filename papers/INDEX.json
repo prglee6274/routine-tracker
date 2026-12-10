@@ -38478,6 +38478,211 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2612.04135": {
+      "version": "v1",
+      "title": "Behavioral Hijacking of World Models",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "world model",
+        "behavioral hijacking",
+        "initial-observation perturbation",
+        "SPiCA",
+        "BHBench",
+        "video generation"
+      ],
+      "category": "security",
+      "subtopics": [
+        "adversarial",
+        "multimodal_attack"
+      ]
+    },
+    "2612.08720": {
+      "version": "v1",
+      "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "natural language autoencoder",
+        "refusal direction",
+        "causal write-back",
+        "faithfulness",
+        "Qwen2.5-7B",
+        "pre-registered protocol"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "activation_steering",
+        "representation"
+      ]
+    },
+    "2612.14029": {
+      "version": "v1",
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "red-teaming platform",
+        "scientific agents",
+        "CBRN risk",
+        "MCP tools",
+        "adaptive red-teaming agent",
+        "research integrity"
+      ],
+      "category": "security",
+      "subtopics": [
+        "red_teaming",
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.15274": {
+      "version": "v1",
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "indirect prompt injection",
+        "reference monitor",
+        "clean model state",
+        "tool-call authorization",
+        "serving layer",
+        "Escrow"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "defense_mechanism",
+        "agent_safety"
+      ]
+    },
+    "2612.14330": {
+      "version": "v1",
+      "title": "Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "text-to-image jailbreak",
+        "multilingual syllable mixing",
+        "safety filter evasion",
+        "image-guided search",
+        "commercial T2I",
+        "layered defense"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "multimodal_attack"
+      ]
+    },
+    "2612.14954": {
+      "version": "v1",
+      "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "persona vector",
+        "in-context steering",
+        "subliminal behavior transfer",
+        "sycophancy",
+        "hallucination",
+        "non-additive interaction"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "representation"
+      ]
+    },
+    "2612.14046": {
+      "version": "v1",
+      "title": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "mechanistic interpretability",
+        "grokking",
+        "Chinese Remainder Theorem",
+        "Fourier features",
+        "modular exponentiation",
+        "circuit formation"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "representation"
+      ]
+    },
+    "2612.15112": {
+      "version": "v1",
+      "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "federated learning",
+        "GUI agents",
+        "memorization",
+        "typed secrets",
+        "gradient inversion",
+        "DP-SGD"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "federated_privacy",
+        "data_extraction",
+        "agent_privacy"
+      ]
+    },
+    "2612.14433": {
+      "version": "v1",
+      "title": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "machine unlearning evaluation",
+        "TOFU",
+        "equivalence testing",
+        "burden of proof",
+        "MUSE",
+        "FIUBench"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "membership_inference"
+      ]
+    },
+    "2612.15113": {
+      "version": "v1",
+      "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+      "first_seen": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "folder": "2026-12-11",
+      "keywords": [
+        "multi-user agents",
+        "access control",
+        "refusal-leak paradox",
+        "KV-cache value gating",
+        "provenance",
+        "L-Muse"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "pii_leakage",
+        "defense_mechanism"
+      ]
     }
   },
   "_taxonomy": {
@@ -38520,7 +38725,7 @@
       ]
     }
   },
-  "last_run": "2026-12-10",
+  "last_run": "2026-12-11",
   "_meta": {
     "last_run": "2026-09-20"
   }
