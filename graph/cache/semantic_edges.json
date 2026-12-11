@@ -4846,5 +4846,117 @@
   "2612.15274->2609.14987": {
     "type": "baseline",
     "evidence": "pre-execution action auditing defense compared as an indirect prompt injection baseline"
+  },
+  "2612.15466->2606.08960": {
+    "type": "background",
+    "evidence": "related work on hardening agent benchmarks against hacker exploits"
+  },
+  "2612.15466->2609.28614": {
+    "type": "background",
+    "evidence": "prior evidence that reward hacking challenges oversight of research agents"
+  },
+  "2612.15466->2611.09828": {
+    "type": "compares",
+    "evidence": "monitor-based reward-hacking detection contrasted with D² transfer-based auditing"
+  },
+  "2612.15715->2607.08147": {
+    "type": "compares",
+    "evidence": "alternative defense confining cross-site prompt injection in web agents"
+  },
+  "2612.15812->2606.03291": {
+    "type": "background",
+    "evidence": "cited LLM unlearning work in related work"
+  },
+  "2612.15812->2607.06649": {
+    "type": "background",
+    "evidence": "prior MLLM unlearning recovery attack discussed as related threat"
+  },
+  "2612.15873->2606.15165": {
+    "type": "compares",
+    "evidence": "earlier VLA privacy attack infers membership only; contrasted with exact gradient inversion"
+  },
+  "2612.16080->2607.16207": {
+    "type": "compares",
+    "evidence": "fine-tuning-data DLM MIA contrasted with pretraining-data DL-MIA"
+  },
+  "2612.17119->2605.01555": {
+    "type": "extends",
+    "evidence": "iterative agentic feature explainer that CAFE makes cost-efficient"
+  },
+  "2612.17119->2605.03160": {
+    "type": "background",
+    "evidence": "output-side TokenChange/VocabProj descriptions motivating CAFE evidence"
+  },
+  "2612.17119->2605.29358": {
+    "type": "background",
+    "evidence": "SAE feature decomposition foundation"
+  },
+  "2612.17119->2608.12036": {
+    "type": "baseline",
+    "evidence": "agentic interpretability system compared as iterative explainer baseline"
+  },
+  "2612.17119->2608.13538": {
+    "type": "baseline",
+    "evidence": "SAE feature explanation method compared against"
+  },
+  "2612.17119->2609.35367": {
+    "type": "baseline",
+    "evidence": "dual-end agentic SAE interpretation compared as baseline"
+  },
+  "2612.17119->2610.37676": {
+    "type": "background",
+    "evidence": "automated-interpretability scoring caveats cited in related work"
+  },
+  "2612.17128->2605.29358": {
+    "type": "extends",
+    "evidence": "applies standard SAE feature extraction to VLM residual streams"
+  },
+  "2612.17128->2606.24716": {
+    "type": "background",
+    "evidence": "annotation-based SAE interpretability evaluation in related work"
+  },
+  "2612.17128->2606.25657": {
+    "type": "compares",
+    "evidence": "joint multimodal SAEs contrasted with standard reconstruction-only SAEs"
+  },
+  "2612.17128->2607.08605": {
+    "type": "compares",
+    "evidence": "structured SAE for cross-modal consistency contrasted with vanilla SAE finding"
+  },
+  "2612.17128->2608.09928": {
+    "type": "background",
+    "evidence": "multimodal model diffing for feature discovery cited as related work"
+  },
+  "2612.17246->2605.01844": {
+    "type": "background",
+    "evidence": "steering geometry hypothesis surveyed"
+  },
+  "2612.17246->2605.05115": {
+    "type": "background",
+    "evidence": "manifold-constrained interventions surveyed"
+  },
+  "2612.17246->2605.29358": {
+    "type": "background",
+    "evidence": "SAE dictionary method surveyed among intervention tools"
+  },
+  "2612.17246->2607.15495": {
+    "type": "background",
+    "evidence": "verbalizable representations work surveyed for latent knowledge expression"
+  },
+  "2612.17246->2608.01414": {
+    "type": "background",
+    "evidence": "distributed safety representations surveyed"
+  },
+  "2612.17246->2608.04904": {
+    "type": "background",
+    "evidence": "SAE-based activation amplification steering surveyed"
+  },
+  "2612.17246->2608.05732": {
+    "type": "background",
+    "evidence": "cross-layer SAE steering listed in taxonomy"
+  },
+  "2612.17246->2608.09095": {
+    "type": "background",
+    "evidence": "cross-lingual safety pathway work surveyed"
   }
 }

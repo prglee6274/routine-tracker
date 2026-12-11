@@ -38683,6 +38683,209 @@
         "pii_leakage",
         "defense_mechanism"
       ]
+    },
+    "2612.17246": {
+      "version": "v1",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "latent knowledge",
+        "probing",
+        "causal intervention",
+        "knowledge elicitation",
+        "survey",
+        "foundation models"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "probing",
+        "representation"
+      ]
+    },
+    "2612.15466": {
+      "version": "v1",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "reward hacking",
+        "verifier exploit",
+        "D² test",
+        "Lean",
+        "superhuman auditing",
+        "agent swarm"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "safety_eval",
+        "agent_safety"
+      ]
+    },
+    "2612.17119": {
+      "version": "v1",
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "sparse autoencoder",
+        "auto-interpretability",
+        "agentic explainer",
+        "early stopping",
+        "TokenChange",
+        "token cost"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "interp_method"
+      ]
+    },
+    "2612.15812": {
+      "version": "v1",
+      "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "machine unlearning",
+        "MLLM",
+        "adversarial unlearning request",
+        "identity erasure",
+        "Qwen3-VL",
+        "Gemma-3"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "pii_leakage"
+      ]
+    },
+    "2612.15908": {
+      "version": "v1",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "weight-space programming",
+        "misalignment",
+        "weight editing",
+        "knowing misalignment",
+        "embedding edit",
+        "Qwen2.5"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "agent_safety"
+      ]
+    },
+    "2612.17128": {
+      "version": "v1",
+      "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "sparse autoencoder",
+        "cross-modal features",
+        "VLM",
+        "residual stream",
+        "steering",
+        "multimodal interpretability"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "representation",
+        "activation_steering"
+      ]
+    },
+    "2612.15715": {
+      "version": "v1",
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "browser agent",
+        "provenance",
+        "DOM",
+        "In-Page State Forgery",
+        "WebArena",
+        "ProvDOM"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety",
+        "defense_mechanism"
+      ]
+    },
+    "2612.16080": {
+      "version": "v1",
+      "title": "Towards Membership Inference on the Pretraining Data of Diffusion Language Models",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "membership inference",
+        "diffusion language model",
+        "pretraining data",
+        "memorization",
+        "DL-MIA",
+        "AAAI 2027"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference",
+        "data_extraction"
+      ]
+    },
+    "2612.16247": {
+      "version": "v1",
+      "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "backdoor",
+        "VL-RAG",
+        "visual trigger",
+        "retrieval poisoning",
+        "multi-target",
+        "VLM"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "multimodal_attack"
+      ]
+    },
+    "2612.15873": {
+      "version": "v1",
+      "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+      "first_seen": "2026-12-12",
+      "last_updated": "2026-12-12",
+      "folder": "2026-12-12",
+      "keywords": [
+        "gradient inversion",
+        "vision-language-action",
+        "federated fine-tuning",
+        "robot demonstrations",
+        "action-pathway attack"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "federated_privacy",
+        "data_extraction"
+      ]
     }
   },
   "_taxonomy": {
@@ -38725,7 +38928,7 @@
       ]
     }
   },
-  "last_run": "2026-12-11",
+  "last_run": "2026-12-12",
   "_meta": {
     "last_run": "2026-09-20"
   }
