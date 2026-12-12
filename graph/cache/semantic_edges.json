@@ -4958,5 +4958,41 @@
   "2612.17246->2608.09095": {
     "type": "background",
     "evidence": "cross-lingual safety pathway work surveyed"
+  },
+  "2612.14333->2608.16577": {
+    "type": "background",
+    "evidence": "cited as prior evidence that steering directions transfer across languages"
+  },
+  "2612.15310->2605.05115": {
+    "type": "background",
+    "evidence": "listed among steering variants (manifold steering); analysis targets additive steering"
+  },
+  "2612.15310->2605.29358": {
+    "type": "background",
+    "evidence": "SAE feature clamping cited as alternative steering method"
+  },
+  "2612.15592->2607.10490": {
+    "type": "compares",
+    "evidence": "contrasts NetInjectBench's authorization gate with ScopeBench's target-correctness measurement"
+  },
+  "2612.15603->2606.10481": {
+    "type": "background",
+    "evidence": "prior empirical privacy auditing work; context only in header"
+  },
+  "2612.16903->2605.27958": {
+    "type": "background",
+    "evidence": "cited for probe robustness under deceptive instructions"
+  },
+  "2612.16903->2606.02907": {
+    "type": "background",
+    "evidence": "cited as controlled audit showing probes track task format"
+  },
+  "2612.16903->2607.19386": {
+    "type": "extends",
+    "evidence": "generalizes pipeline-choice sensitivity from autointerp scores to linear probe conclusions"
+  },
+  "2612.16903->2609.15994": {
+    "type": "background",
+    "evidence": "cited for probe fragility under typos/token-position changes"
   }
 }
