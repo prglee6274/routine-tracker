@@ -4994,5 +4994,57 @@
   "2612.16903->2609.15994": {
     "type": "background",
     "evidence": "cited for probe fragility under typos/token-position changes"
+  },
+  "2612.06374->2605.10794": {
+    "type": "rebuts",
+    "evidence": "Revisits Fairoze et al.'s finding that emphatic confidentiality instructions increase decodable leakage; shows the effect is model-dependent (reduces in 4, increases in 3 of 7 models)."
+  },
+  "2612.06374->2608.19857": {
+    "type": "extends",
+    "evidence": "Adopts Fairoze et al.'s default confidentiality instruction and secret-in-benign-output setting, extending it with prompt replay and white-box measures."
+  },
+  "2612.06374->2610.30418": {
+    "type": "background",
+    "evidence": "Header-only match; related work on confidentiality leaks in agentic systems."
+  },
+  "2612.06374->2610.34640": {
+    "type": "background",
+    "evidence": "Appears only in reference list."
+  },
+  "2612.08233->2605.31593": {
+    "type": "background",
+    "evidence": "Cited in reference list as related monitoring defense for distributed agent attacks."
+  },
+  "2612.08233->2606.13994": {
+    "type": "background",
+    "evidence": "Cited in reference list as prior decomposition-attack benchmark for agents."
+  },
+  "2612.09097->2605.27958": {
+    "type": "background",
+    "evidence": "Cited among prior evidence that deception probes fail to generalize, motivating the falsity-vs-affirmation question."
+  },
+  "2612.09835->2605.29358": {
+    "type": "background",
+    "evidence": "Cited among canonical SAE works in the train-then-label paradigm that CLB aims to replace."
+  },
+  "2612.09835->2612.00242": {
+    "type": "compares",
+    "evidence": "Contrasts CLB with Natural Language Dictionaries' optimized soft-prompt descriptions as another named-direction approach."
+  },
+  "2612.10050->2605.08513": {
+    "type": "background",
+    "evidence": "Reference-list citation of single-neuron safety bypass as related neuron-level attack."
+  },
+  "2612.10050->2609.00051": {
+    "type": "compares",
+    "evidence": "Contrasts SP with circuit-guided column scaling: both target MLP down-projection columns, SP subtracts the refusal-direction component instead."
+  },
+  "2612.10050->2610.16470": {
+    "type": "background",
+    "evidence": "Reference-list citation of sparse safety-circuit pruning."
+  },
+  "2612.10050->2611.20148": {
+    "type": "baseline",
+    "evidence": "Centered Ablation is among the methods SP is evaluated against on Llama-3.1-8B-Instruct."
   }
 }

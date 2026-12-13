@@ -39082,6 +39082,191 @@
         "differential_privacy",
         "membership_inference"
       ]
+    },
+    "2612.10050": {
+      "version": "v1",
+      "title": "Sparbliteration: Compute-Efficient Refusal Removal Through Sparse Column Editing",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "refusal removal",
+        "weight editing",
+        "abliteration",
+        "open-weight models",
+        "HarmBench"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "jailbreak"
+      ]
+    },
+    "2612.08233": {
+      "version": "v1",
+      "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "robot jailbreak",
+        "code-as-policies",
+        "decomposition attack",
+        "embodied agents",
+        "guardrails"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "agent_safety"
+      ]
+    },
+    "2612.08429": {
+      "version": "v1",
+      "title": "Activation Steering Is a Data Problem",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "activation steering",
+        "steering vectors",
+        "contrastive data",
+        "demonstration vs instruction"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering"
+      ]
+    },
+    "2612.09163": {
+      "version": "v1",
+      "title": "Auditing Privacy Leakage in Tabular Foundation Model Embeddings",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "tabular foundation models",
+        "embedding inversion",
+        "attribute inference",
+        "Cascade Probing",
+        "privacy cliff"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "data_extraction"
+      ]
+    },
+    "2612.09097": {
+      "version": "v2",
+      "title": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "linear probes",
+        "deception detection",
+        "probe validity",
+        "falsity vs affirmation"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing"
+      ]
+    },
+    "2612.08417": {
+      "version": "v1",
+      "title": "Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "sandbagging",
+        "large reasoning models",
+        "evaluation evasion",
+        "reasoning traces",
+        "safety evaluation"
+      ],
+      "category": "security",
+      "subtopics": [
+        "safety_eval",
+        "alignment_robustness"
+      ]
+    },
+    "2612.06374": {
+      "version": "v1",
+      "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "secret leakage",
+        "system prompt",
+        "confidentiality instructions",
+        "prompt replay",
+        "in-context privacy"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "data_extraction"
+      ]
+    },
+    "2612.11046": {
+      "version": "v1",
+      "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "cyber red-teaming",
+        "autonomous agents",
+        "CVE ranges",
+        "RL environments",
+        "long-horizon"
+      ],
+      "category": "security",
+      "subtopics": [
+        "red_teaming",
+        "agent_safety"
+      ]
+    },
+    "2612.07555": {
+      "version": "v2",
+      "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "multi-turn privacy",
+        "sequential obfuscation",
+        "Bayesian adversary",
+        "prompt privacy"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "differential_privacy"
+      ]
+    },
+    "2612.09835": {
+      "version": "v1",
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "first_seen": "2026-12-14",
+      "last_updated": "2026-12-14",
+      "folder": "2026-12-14",
+      "keywords": [
+        "sparse autoencoders",
+        "counterfactual lexical basis",
+        "word substitution",
+        "causal steering",
+        "Gemma Scope"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "representation"
+      ]
     }
   },
   "_taxonomy": {
@@ -39124,7 +39309,7 @@
       ]
     }
   },
-  "last_run": "2026-12-13",
+  "last_run": "2026-12-14",
   "_meta": {
     "last_run": "2026-09-20"
   }
