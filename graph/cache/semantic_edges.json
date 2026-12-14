@@ -5046,5 +5046,41 @@
   "2612.10050->2611.20148": {
     "type": "baseline",
     "evidence": "Centered Ablation is among the methods SP is evaluated against on Llama-3.1-8B-Instruct."
+  },
+  "2612.17485->2608.18274": {
+    "type": "background",
+    "evidence": "OPF model card is the subject of the audit; its data-minimization framing motivates the study."
+  },
+  "2612.17696->2606.09401": {
+    "type": "background",
+    "evidence": "Prior empirical privacy benchmark for LLM adaptations cited as related work for the multistage multimodal setting."
+  },
+  "2612.17753->2606.05725": {
+    "type": "background",
+    "evidence": "Cited as a nearest cousin: query monitors for distributed model extraction that look for bulk distillation."
+  },
+  "2612.17753->2607.02514": {
+    "type": "background",
+    "evidence": "Cited among works where agents spread attack pieces across sessions/agents."
+  },
+  "2612.17753->2608.11392": {
+    "type": "background",
+    "evidence": "Cited in related work on split-up/distributed attacks against guardrails."
+  },
+  "2612.17753->2608.17445": {
+    "type": "extends",
+    "evidence": "Builds on Sun et al.'s result that stateful blocking fails once identities are unlinkable, motivating after-the-fact coordination detection."
+  },
+  "2612.17753->2610.24052": {
+    "type": "background",
+    "evidence": "Cited among multi-agent works that distribute harmful pieces across agents."
+  },
+  "2612.18611->2606.22873": {
+    "type": "background",
+    "evidence": "Multimodal guardrail cited in related work on what MLLM guardrails can see."
+  },
+  "2612.18672->2610.15218": {
+    "type": "extends",
+    "evidence": "Prior work studied refusal loss when loops are reduced below training depth; this paper extends the analysis to depth extrapolation T>Ttrain."
   }
 }
