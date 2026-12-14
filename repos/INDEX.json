@@ -101,6 +101,16 @@
       "last_pushed_at": "2026-10-25",
       "graduated": false
     },
+    "AgnesAI-Labs/agnes-harness": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "days_on_list": 1,
+      "last_stars": 4295,
+      "category": "llm",
+      "language": "TypeScript",
+      "graduated": false,
+      "last_pushed_at": "2026-12-13"
+    },
     "AgriciDaniel/claude-obsidian": {
       "first_seen": "2026-08-26",
       "last_seen": "2026-08-28",
@@ -113,11 +123,11 @@
     },
     "AlexsJones/llmfit": {
       "first_seen": "2026-07-21",
-      "last_seen": "2026-08-18",
-      "last_stars": 32157,
-      "last_pushed_at": "2026-08-17",
-      "days_on_list": 2,
-      "category": "tools",
+      "last_seen": "2026-12-15",
+      "last_stars": 40667,
+      "last_pushed_at": "2026-12-14T14:54:04Z",
+      "days_on_list": 1,
+      "category": "llm",
       "language": "Rust",
       "graduated": false
     },
@@ -192,13 +202,13 @@
     },
     "BaaRai/ARTEX": {
       "first_seen": "2026-11-29",
-      "days_on_list": 3,
-      "last_seen": "2026-12-14",
-      "last_stars": 40048,
+      "days_on_list": 4,
+      "last_seen": "2026-12-15",
+      "last_stars": 41359,
       "category": "security",
       "language": "Go",
-      "last_pushed_at": "2026-12-14",
-      "graduated": false
+      "last_pushed_at": "2026-12-14T18:52:22Z",
+      "graduated": true
     },
     "Balanov/uncut": {
       "first_seen": "2026-11-06",
@@ -477,6 +487,16 @@
       "language": "TypeScript",
       "graduated": false,
       "last_pushed_at": null
+    },
+    "Exploit-Garbage/Plumb": {
+      "first_seen": "2026-12-15",
+      "days_on_list": 1,
+      "last_seen": "2026-12-15",
+      "last_stars": 547,
+      "category": "security",
+      "language": "Python",
+      "last_pushed_at": "2026-12-14T06:19:26Z",
+      "graduated": false
     },
     "FailproofAI/failproofai": {
       "first_seen": "2026-10-10",
@@ -869,13 +889,13 @@
     },
     "KeygraphHQ/shannon": {
       "first_seen": "2026-05-17",
-      "last_seen": "2026-12-14",
-      "days_on_list": 1,
-      "last_stars": 53282,
+      "last_seen": "2026-12-15",
+      "days_on_list": 2,
+      "last_stars": 53959,
       "category": "security",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-12-02"
+      "last_pushed_at": "2026-12-02T09:11:25Z"
     },
     "Kiln-AI/Kiln": {
       "first_seen": "2026-10-09",
@@ -1207,22 +1227,22 @@
     },
     "Niko1221/Strata": {
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-14",
-      "days_on_list": 2,
-      "last_stars": 62384,
+      "last_seen": "2026-12-15",
+      "days_on_list": 3,
+      "last_stars": 63363,
       "category": "llm",
       "language": "C++",
-      "last_pushed_at": "2026-12-13",
+      "last_pushed_at": "2026-12-14T10:37:42Z",
       "graduated": false
     },
     "NousResearch/hermes-agent": {
       "first_seen": "2026-05-11",
-      "last_seen": "2026-12-14",
-      "days_on_list": 1,
-      "last_stars": 271541,
+      "last_seen": "2026-12-15",
+      "days_on_list": 2,
+      "last_stars": 272180,
       "category": "llm",
       "language": "Python",
-      "last_pushed_at": "2026-12-14",
+      "last_pushed_at": "2026-12-14T19:03:42Z",
       "graduated": false
     },
     "Nutlope/hallmark": {
@@ -1402,12 +1422,12 @@
     },
     "Ray-lea/Argus": {
       "first_seen": "2026-12-13",
-      "days_on_list": 2,
-      "last_seen": "2026-12-14",
-      "last_stars": 17826,
+      "days_on_list": 3,
+      "last_seen": "2026-12-15",
+      "last_stars": 19648,
       "category": "tools",
       "language": "Rust",
-      "last_pushed_at": "2026-12-12",
+      "last_pushed_at": "2026-12-14T15:55:51Z",
       "graduated": false
     },
     "RizRiyz/luvus": {
@@ -3268,6 +3288,16 @@
       "graduated": false,
       "last_pushed_at": "2026-11-02"
     },
+    "egoist/mygo": {
+      "first_seen": "2026-12-15",
+      "days_on_list": 1,
+      "last_seen": "2026-12-15",
+      "last_stars": 8404,
+      "category": "tools",
+      "language": "Go",
+      "last_pushed_at": "2026-12-14T18:57:15Z",
+      "graduated": false
+    },
     "elder-plinius/G0DM0D3": {
       "first_seen": "2026-07-19",
       "last_seen": "2026-07-20",
@@ -4101,9 +4131,9 @@
     },
     "heygen-com/hyperframes": {
       "first_seen": "2026-09-08",
-      "last_seen": "2026-11-12",
-      "last_stars": 82776,
-      "last_pushed_at": "2026-11-11T19:10:09Z",
+      "last_seen": "2026-12-15",
+      "last_stars": 103723,
+      "last_pushed_at": "2026-12-14T18:59:19Z",
       "days_on_list": 1,
       "category": "tools",
       "language": "TypeScript",
@@ -5130,11 +5160,11 @@
     },
     "mksglu/context-mode": {
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-14",
-      "days_on_list": 2,
-      "last_stars": 38786,
-      "last_pushed_at": "2026-12-14",
-      "category": "tools",
+      "last_seen": "2026-12-15",
+      "days_on_list": 3,
+      "last_stars": 40147,
+      "last_pushed_at": "2026-12-14T16:25:05Z",
+      "category": "llm",
       "language": "JavaScript",
       "graduated": false
     },
@@ -7578,20 +7608,10 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
-    },
-    "AgnesAI-Labs/agnes-harness": {
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "days_on_list": 1,
-      "last_stars": 4295,
-      "category": "llm",
-      "language": "TypeScript",
-      "graduated": false,
-      "last_pushed_at": "2026-12-13"
     }
   },
-  "last_updated": "2026-12-14",
-  "updated": "2026-12-14",
-  "last_run": "2026-12-14",
-  "count": 761
+  "last_updated": "2026-12-15",
+  "updated": "2026-12-15",
+  "last_run": "2026-12-15",
+  "count": 763
 }
