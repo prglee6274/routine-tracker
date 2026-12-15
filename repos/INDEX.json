@@ -889,9 +889,9 @@
     },
     "KeygraphHQ/shannon": {
       "first_seen": "2026-05-17",
-      "last_seen": "2026-12-15",
-      "days_on_list": 2,
-      "last_stars": 53959,
+      "last_seen": "2026-12-16",
+      "days_on_list": 3,
+      "last_stars": 54404,
       "category": "security",
       "language": "TypeScript",
       "graduated": false,
@@ -1836,13 +1836,13 @@
     },
     "agent-substrate/substrate": {
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20",
+      "last_seen": "2026-12-16",
       "days_on_list": 1,
-      "last_stars": 7779,
+      "last_stars": 9066,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-11-20"
+      "last_pushed_at": "2026-12-15T19:01:12Z"
     },
     "agentgateway/agentgateway": {
       "first_seen": "2026-07-15",
@@ -2205,13 +2205,13 @@
     },
     "aquasecurity/trivy": {
       "first_seen": "2026-07-25",
-      "last_seen": "2026-10-22",
+      "last_seen": "2026-12-16",
       "days_on_list": 1,
-      "last_stars": 38576,
+      "last_stars": 40264,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-10-21"
+      "last_pushed_at": "2026-12-15T08:06:34Z"
     },
     "arcboxlabs/arcbox": {
       "first_seen": "2026-09-03",
@@ -4131,10 +4131,10 @@
     },
     "heygen-com/hyperframes": {
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-15",
-      "last_stars": 103723,
-      "last_pushed_at": "2026-12-14T18:59:19Z",
-      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 106378,
+      "last_pushed_at": "2026-12-15T19:04:55Z",
+      "days_on_list": 2,
       "category": "tools",
       "language": "TypeScript",
       "graduated": false
@@ -4908,13 +4908,13 @@
     },
     "mattpocock/skills": {
       "first_seen": "2026-05-08",
-      "last_seen": "2026-12-06",
-      "days_on_list": 2,
-      "last_stars": 340307,
+      "last_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_stars": 348066,
       "category": "llm",
       "language": "Shell",
       "graduated": false,
-      "last_pushed_at": "2026-12-05",
+      "last_pushed_at": "2026-12-15T13:20:28Z",
       "revived_on": "2026-12-05"
     },
     "max-sixty/worktrunk": {
@@ -5160,13 +5160,14 @@
     },
     "mksglu/context-mode": {
       "first_seen": "2026-09-06",
-      "last_seen": "2026-12-15",
-      "days_on_list": 3,
-      "last_stars": 40147,
-      "last_pushed_at": "2026-12-14T16:25:05Z",
+      "last_seen": "2026-12-16",
+      "days_on_list": 4,
+      "last_stars": 41039,
+      "last_pushed_at": "2026-12-15T18:54:05Z",
       "category": "llm",
       "language": "JavaScript",
-      "graduated": false
+      "graduated": true,
+      "graduated_on": "2026-12-16"
     },
     "mlflow/mlflow": {
       "first_seen": "2026-10-17",
@@ -7608,6 +7609,46 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
+    },
+    "longbridge/gpui-kit": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 22955,
+      "category": "tools",
+      "language": "Rust",
+      "last_pushed_at": "2026-12-15T18:48:20Z",
+      "graduated": false
+    },
+    "d2lang/d2": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 26195,
+      "category": "tools",
+      "language": "Go",
+      "last_pushed_at": "2026-12-15T17:14:25Z",
+      "graduated": false
+    },
+    "oraios/serena": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 32271,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-14T21:40:42Z",
+      "graduated": false
+    },
+    "vshulcz/deja-vu": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 1909,
+      "category": "llm",
+      "language": "Go",
+      "last_pushed_at": "2026-12-15T18:22:19Z",
+      "graduated": false
     }
   },
   "last_updated": "2026-12-15",
