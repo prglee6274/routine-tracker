@@ -5082,5 +5082,45 @@
   "2612.18672->2610.15218": {
     "type": "extends",
     "evidence": "Prior work studied refusal loss when loops are reduced below training depth; this paper extends the analysis to depth extrapolation T>Ttrain."
+  },
+  "2612.19345->2605.00994": {
+    "type": "background",
+    "evidence": "Cited as related model-organism work; context is the general model-organism auditing setup."
+  },
+  "2612.19345->2607.15495": {
+    "type": "background",
+    "evidence": "J-lens named as a newer white-box method omitted from the blue-team toolkit."
+  },
+  "2612.19624->2606.21710": {
+    "type": "background",
+    "evidence": "PrivacyAlign cited as a contextual-privacy alignment method; this paper measures rather than proposes alignment."
+  },
+  "2612.19624->2606.28061": {
+    "type": "background",
+    "evidence": "Tool-use privacy benchmark cited as related work on agent privacy evaluation."
+  },
+  "2612.19734->2609.28614": {
+    "type": "background",
+    "evidence": "Cited among work documenting reward hacking by autonomous research agents."
+  },
+  "2612.20402->2606.27510": {
+    "type": "background",
+    "evidence": "Related work on interaction effects in activation patching; extracted context does not show a direct comparison."
+  },
+  "2612.20402->2607.08349": {
+    "type": "compares",
+    "evidence": "CIF is compared in Table 1: it adds a statistical guarantee for estimation but does not address identification on unseen traffic."
+  },
+  "2612.20402->2609.26112": {
+    "type": "compares",
+    "evidence": "Certified circuits are compared in Table 1 as the closest prior approach, limited to small dataset edits."
+  },
+  "2612.21282->2605.29358": {
+    "type": "background",
+    "evidence": "Reference-list only; foundational SAE work."
+  },
+  "2612.21343->2605.29202": {
+    "type": "background",
+    "evidence": "Reference-list only; related training-data auditing via membership inference."
   }
 }

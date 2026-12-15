@@ -6815,10 +6815,10 @@
       ]
     },
     "2606.16527": {
-      "version": "v1",
+      "version": "v2",
       "title": "DoubtProbe: Black-Box Jailbreak Defense via Structural Verification and Semantic Auditing",
       "first_seen": "2026-06-18",
-      "last_updated": "2026-06-18",
+      "last_updated": "2026-12-16",
       "folder": "2026-06-18",
       "category": "AI security",
       "subtopics": [
@@ -9641,10 +9641,10 @@
       ]
     },
     "2607.01859": {
-      "version": "v1",
-      "title": "Safety Targeted Embedding Exploit via Refinement",
+      "version": "v2",
+      "title": "Using Mechanistic Interpretability to Attack the Multilingual Gap in Safety Alignment",
       "first_seen": "2026-07-04",
-      "last_updated": "2026-07-04",
+      "last_updated": "2026-12-16",
       "folder": "2026-07-04",
       "keywords": [
         "jailbreak",
@@ -15630,10 +15630,10 @@
       ]
     },
     "2608.03700": {
-      "version": "v1",
+      "version": "v2",
       "title": "When Agents Learn to Be You: Benchmarking Privacy Leakage, Impersonation Risk, and Defenses in Persona Skills",
       "first_seen": "2026-08-06",
-      "last_updated": "2026-08-06",
+      "last_updated": "2026-12-16",
       "folder": "2026-08-06",
       "keywords": [
         "agent privacy",
@@ -18454,10 +18454,10 @@
       ]
     },
     "2608.16700": {
-      "version": "v1",
+      "version": "v3",
       "title": "Learning to Unlearn: Machine Unlearning via Learning the Unlearning Behaviors",
       "first_seen": "2026-08-20",
-      "last_updated": "2026-08-20",
+      "last_updated": "2026-12-16",
       "folder": "2026-08-20",
       "keywords": [
         "unlearning",
@@ -19247,10 +19247,10 @@
       ]
     },
     "2608.20569": {
-      "version": "v1",
+      "version": "v3",
       "title": "Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation",
       "first_seen": "2026-08-25",
-      "last_updated": "2026-08-25",
+      "last_updated": "2026-12-16",
       "folder": "2026-08-25",
       "keywords": [
         "mechanistic interpretability",
@@ -30281,10 +30281,10 @@
       ]
     },
     "2610.32531": {
-      "version": "v1",
-      "title": "On Task, Off Track: Benchmarking LLM and Agent Robustness to Near-Target Prompt Injection",
+      "version": "v2",
+      "title": "On Task, Off Track: Benchmarking LLM and Agent Robustness to Contrastive-Target Prompt Injection",
       "first_seen": "2026-10-27",
-      "last_updated": "2026-10-27",
+      "last_updated": "2026-12-16",
       "folder": "2026-10-27",
       "keywords": [
         "prompt injection",
@@ -36995,10 +36995,10 @@
       ]
     },
     "2612.00974": {
-      "version": "v1",
+      "version": "v2",
       "title": "NNbench: Benchmarking White-Box Interpretability Systems",
       "first_seen": "2026-12-03",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-16",
       "folder": "2026-12-03",
       "keywords": [
         "white-box interpretability",
@@ -38869,10 +38869,10 @@
       ]
     },
     "2612.15873": {
-      "version": "v1",
+      "version": "v2",
       "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
       "first_seen": "2026-12-12",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-16",
       "folder": "2026-12-12",
       "keywords": [
         "gradient inversion",
@@ -39213,10 +39213,10 @@
       ]
     },
     "2612.11046": {
-      "version": "v1",
+      "version": "v2",
       "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
       "first_seen": "2026-12-14",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-16",
       "folder": "2026-12-14",
       "keywords": [
         "cyber red-teaming",
@@ -39305,10 +39305,10 @@
       ]
     },
     "2612.18672": {
-      "version": "v1",
+      "version": "v2",
       "title": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
       "first_seen": "2026-12-15",
-      "last_updated": "2026-12-15",
+      "last_updated": "2026-12-16",
       "folder": "2026-12-15",
       "keywords": [
         "looped language models",
@@ -39448,6 +39448,195 @@
         "alignment_robustness",
         "safety_eval"
       ]
+    },
+    "2612.16507": {
+      "version": "v1",
+      "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "adversarial attack",
+        "typed decision models",
+        "transfer attack",
+        "model lineage",
+        "red teaming"
+      ],
+      "category": "security",
+      "subtopics": [
+        "adversarial"
+      ]
+    },
+    "2612.19734": {
+      "version": "v1",
+      "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "post-training agents",
+        "safety gates",
+        "safety tax",
+        "refusal robustness",
+        "DualContract-Bench"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.21343": {
+      "version": "v1",
+      "title": "Hypothesis Misalignment in ML Data-Use Auditing: When Statistical Guarantees Fail to Control False Accusations",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "data-use auditing",
+        "membership inference",
+        "false-claim attack",
+        "hypothesis testing",
+        "copyright"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference"
+      ]
+    },
+    "2612.21282": {
+      "version": "v1",
+      "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "transcoder",
+        "sparse autoencoder",
+        "Matryoshka",
+        "feature absorption",
+        "mechanistic interpretability"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "circuits"
+      ]
+    },
+    "2612.19745": {
+      "version": "v1",
+      "title": "Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "RAG poisoning",
+        "corpus poisoning",
+        "defense evasion",
+        "reinforcement learning",
+        "dispersion"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "adversarial"
+      ]
+    },
+    "2612.21907": {
+      "version": "v1",
+      "title": "Language models use both proactive and retroactive mechanisms to make compositional inferences",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "causal intervention",
+        "compositional inference",
+        "activation patching",
+        "causal abstraction",
+        "Llama 3.1 405B"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "mechanistic_position"
+      ]
+    },
+    "2612.19624": {
+      "version": "v1",
+      "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "contextual integrity",
+        "agent privacy",
+        "tool calling",
+        "DPO",
+        "privacy leakage"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy"
+      ]
+    },
+    "2612.19345": {
+      "version": "v1",
+      "title": "Automating Auditing Games of Sandbagging",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "sandbagging",
+        "auditing games",
+        "model organisms",
+        "automated alignment research",
+        "white-box audit"
+      ],
+      "category": "security",
+      "subtopics": [
+        "red_teaming",
+        "safety_eval",
+        "agent_safety"
+      ]
+    },
+    "2612.20402": {
+      "version": "v1",
+      "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "circuit analysis",
+        "activation patching",
+        "attribution patching",
+        "certification",
+        "distribution shift"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "interp_method"
+      ]
+    },
+    "2612.20490": {
+      "version": "v1",
+      "title": "S-SURE: Recovering Multiple Forgotten Samples from Noisy Machine Unlearning",
+      "first_seen": "2026-12-16",
+      "last_updated": "2026-12-16",
+      "folder": "2026-12-16",
+      "keywords": [
+        "machine unlearning",
+        "unlearning inversion",
+        "data reconstruction",
+        "blind source separation",
+        "ICA"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "data_extraction"
+      ]
     }
   },
   "_taxonomy": {
@@ -39490,7 +39679,7 @@
       ]
     }
   },
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-16",
   "_meta": {
     "last_run": "2026-09-20"
   }
