@@ -1057,6 +1057,16 @@
       "graduated": false,
       "last_pushed_at": "2026-10-30"
     },
+    "MiniMax-AI/minimax-code": {
+      "first_seen": "2026-12-17",
+      "days_on_list": 1,
+      "last_seen": "2026-12-17",
+      "last_stars": 3670,
+      "category": "llm",
+      "language": "TypeScript",
+      "last_pushed_at": "2026-12-12T13:53:22Z",
+      "graduated": false
+    },
     "Mintplex-Labs/anything-llm": {
       "first_seen": "2026-10-17",
       "last_seen": "2026-10-17",
@@ -1722,6 +1732,16 @@
       "graduated": true,
       "last_pushed_at": "2026-06-05"
     },
+    "Zaneris/passenger": {
+      "first_seen": "2026-12-17",
+      "days_on_list": 1,
+      "last_seen": "2026-12-17",
+      "last_stars": 1810,
+      "category": "tools",
+      "language": "C#",
+      "last_pushed_at": "2026-12-16T16:30:52Z",
+      "graduated": false
+    },
     "Zfinix/eleven": {
       "first_seen": "2026-10-17",
       "last_seen": "2026-10-19",
@@ -2205,13 +2225,13 @@
     },
     "aquasecurity/trivy": {
       "first_seen": "2026-07-25",
-      "last_seen": "2026-12-16",
-      "days_on_list": 1,
-      "last_stars": 40264,
+      "last_seen": "2026-12-17",
+      "days_on_list": 2,
+      "last_stars": 40406,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-12-15T08:06:34Z"
+      "last_pushed_at": "2026-12-16T13:01:48Z"
     },
     "arcboxlabs/arcbox": {
       "first_seen": "2026-09-03",
@@ -2366,13 +2386,13 @@
     },
     "beenuar/AiSOC": {
       "first_seen": "2026-10-29",
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-17",
       "days_on_list": 1,
-      "last_stars": 4818,
+      "last_stars": 9037,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-10-28"
+      "last_pushed_at": "2026-12-16T18:33:05Z"
     },
     "benbjohnson/litestream": {
       "first_seen": "2026-08-05",
@@ -2928,6 +2948,16 @@
       "language": "TypeScript",
       "graduated": false,
       "last_pushed_at": "2026-05-14T10:02:26Z"
+    },
+    "d2lang/d2": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 26195,
+      "category": "tools",
+      "language": "Go",
+      "last_pushed_at": "2026-12-15T17:14:25Z",
+      "graduated": false
     },
     "dabingfy-dot/solo-to-team-skills": {
       "first_seen": "2026-11-11",
@@ -3769,13 +3799,13 @@
     },
     "gitleaks/gitleaks": {
       "first_seen": "2026-08-12",
-      "last_seen": "2026-10-19",
+      "last_seen": "2026-12-17",
       "days_on_list": 1,
-      "last_stars": 30095,
+      "last_stars": 31865,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-09-30"
+      "last_pushed_at": "2026-12-09T04:11:55Z"
     },
     "gleam-lang/gleam": {
       "first_seen": "2026-08-26",
@@ -4131,10 +4161,10 @@
     },
     "heygen-com/hyperframes": {
       "first_seen": "2026-09-08",
-      "last_seen": "2026-12-16",
-      "last_stars": 106378,
-      "last_pushed_at": "2026-12-15T19:04:55Z",
-      "days_on_list": 2,
+      "last_seen": "2026-12-17",
+      "last_stars": 108298,
+      "last_pushed_at": "2026-12-16T18:58:06Z",
+      "days_on_list": 3,
       "category": "tools",
       "language": "TypeScript",
       "graduated": false
@@ -4746,6 +4776,16 @@
       "graduated": false,
       "last_pushed_at": "2026-06-30"
     },
+    "longbridge/gpui-kit": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 22955,
+      "category": "tools",
+      "language": "Rust",
+      "last_pushed_at": "2026-12-15T18:48:20Z",
+      "graduated": false
+    },
     "lsdefine/GenericAgent": {
       "first_seen": "2026-06-04",
       "last_seen": "2026-06-05",
@@ -4908,13 +4948,13 @@
     },
     "mattpocock/skills": {
       "first_seen": "2026-05-08",
-      "last_seen": "2026-12-16",
-      "days_on_list": 1,
-      "last_stars": 348066,
+      "last_seen": "2026-12-17",
+      "days_on_list": 2,
+      "last_stars": 349397,
       "category": "llm",
       "language": "Shell",
       "graduated": false,
-      "last_pushed_at": "2026-12-15T13:20:28Z",
+      "last_pushed_at": "2026-12-16T08:07:36Z",
       "revived_on": "2026-12-05"
     },
     "max-sixty/worktrunk": {
@@ -5715,13 +5755,13 @@
     },
     "openai/plugins": {
       "first_seen": "2026-07-12",
-      "last_seen": "2026-07-12",
+      "last_seen": "2026-12-17",
       "days_on_list": 1,
-      "last_stars": 4362,
+      "last_stars": 9881,
       "category": "llm",
       "language": "JavaScript",
       "graduated": false,
-      "last_pushed_at": ""
+      "last_pushed_at": "2026-12-14T22:05:03Z"
     },
     "openai/tunnel-client": {
       "first_seen": "2026-09-21",
@@ -5822,6 +5862,16 @@
       "language": "C++",
       "graduated": false,
       "last_pushed_at": "2026-11-20"
+    },
+    "oraios/serena": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 32271,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-14T21:40:42Z",
+      "graduated": false
     },
     "oven-sh/bun": {
       "first_seen": "2026-05-20",
@@ -6768,13 +6818,13 @@
     },
     "t8y2/dbx": {
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-17",
       "days_on_list": 1,
-      "last_stars": 31224,
+      "last_stars": 33561,
       "category": "tools",
       "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-11-23"
+      "last_pushed_at": "2026-12-16T18:18:39Z"
     },
     "tailscale/tailcat": {
       "first_seen": "2026-08-29",
@@ -7352,6 +7402,16 @@
       "last_pushed_at": "2026-11-10T04:15:54Z",
       "graduated": false
     },
+    "vshulcz/deja-vu": {
+      "first_seen": "2026-12-16",
+      "days_on_list": 1,
+      "last_seen": "2026-12-16",
+      "last_stars": 1909,
+      "category": "llm",
+      "language": "Go",
+      "last_pushed_at": "2026-12-15T18:22:19Z",
+      "graduated": false
+    },
     "vxcontrol/pentagi": {
       "first_seen": "2026-07-09",
       "last_seen": "2026-11-25",
@@ -7502,6 +7562,16 @@
       "graduated": false,
       "last_pushed_at": "2026-07-03"
     },
+    "yetone/magpie": {
+      "first_seen": "2026-12-17",
+      "days_on_list": 1,
+      "last_seen": "2026-12-17",
+      "last_stars": 49487,
+      "category": "llm",
+      "language": "Go",
+      "last_pushed_at": "2026-12-16T18:56:08Z",
+      "graduated": false
+    },
     "yorukot/superfile": {
       "first_seen": "2026-07-27",
       "last_seen": "2026-08-04",
@@ -7609,50 +7679,10 @@
       "language": "Rust",
       "graduated": false,
       "last_pushed_at": "2026-08-18"
-    },
-    "longbridge/gpui-kit": {
-      "first_seen": "2026-12-16",
-      "days_on_list": 1,
-      "last_seen": "2026-12-16",
-      "last_stars": 22955,
-      "category": "tools",
-      "language": "Rust",
-      "last_pushed_at": "2026-12-15T18:48:20Z",
-      "graduated": false
-    },
-    "d2lang/d2": {
-      "first_seen": "2026-12-16",
-      "days_on_list": 1,
-      "last_seen": "2026-12-16",
-      "last_stars": 26195,
-      "category": "tools",
-      "language": "Go",
-      "last_pushed_at": "2026-12-15T17:14:25Z",
-      "graduated": false
-    },
-    "oraios/serena": {
-      "first_seen": "2026-12-16",
-      "days_on_list": 1,
-      "last_seen": "2026-12-16",
-      "last_stars": 32271,
-      "category": "llm",
-      "language": "Python",
-      "last_pushed_at": "2026-12-14T21:40:42Z",
-      "graduated": false
-    },
-    "vshulcz/deja-vu": {
-      "first_seen": "2026-12-16",
-      "days_on_list": 1,
-      "last_seen": "2026-12-16",
-      "last_stars": 1909,
-      "category": "llm",
-      "language": "Go",
-      "last_pushed_at": "2026-12-15T18:22:19Z",
-      "graduated": false
     }
   },
-  "last_updated": "2026-12-15",
-  "updated": "2026-12-15",
-  "last_run": "2026-12-15",
-  "count": 763
+  "last_updated": "2026-12-17",
+  "updated": "2026-12-17",
+  "last_run": "2026-12-17",
+  "count": 770
 }
