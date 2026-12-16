@@ -5122,5 +5122,37 @@
   "2612.21343->2605.29202": {
     "type": "background",
     "evidence": "Reference-list only; related training-data auditing via membership inference."
+  },
+  "2612.23265->2606.26479": {
+    "type": "background",
+    "evidence": "Related-work section on architectural prompt-injection defenses and prior evaluations."
+  },
+  "2612.23265->2608.27496": {
+    "type": "baseline",
+    "evidence": "ROPE is one of the four architectural defenses ported to ControlArena and evaluated against untrusted models."
+  },
+  "2612.23293->2611.10110": {
+    "type": "background",
+    "evidence": "Cited as evidence that diluting poisoned data can strengthen backdoors, motivating defenses beyond filtering."
+  },
+  "2612.23605->2611.09828": {
+    "type": "compares",
+    "evidence": "Concurrent study on probe-as-penalty in RL; contrasted with out-of-domain deception-probe findings."
+  },
+  "2612.23707->2606.09701": {
+    "type": "background",
+    "evidence": "Prior online single-turn adversarial red-teaming frameworks that PARRY extends to multi-turn."
+  },
+  "2612.23707->2607.26115": {
+    "type": "background",
+    "evidence": "GPT-Red self-play cited as multi-turn co-training focused on prompt injection/tool-use; gap PARRY fills."
+  },
+  "2612.23842->2608.09225": {
+    "type": "background",
+    "evidence": "Reference-list citation of KV-cache timing side-channel mitigation work."
+  },
+  "2612.24307->2607.15495": {
+    "type": "extends",
+    "evidence": "SIEVE case study builds on the Jacobian lens/J-space of Gurnee et al. to test Petri auditor elicitation."
   }
 }

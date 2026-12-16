@@ -23,10 +23,10 @@
       ]
     },
     "2605.06295": {
-      "version": "v1",
-      "title": "Attributions All the Way Down? The Metagame of Interpretability",
+      "version": "v3",
+      "title": "The Metagame of Interpretability and Meta-Attributions",
       "first_seen": "2026-05-08",
-      "last_updated": "2026-05-08",
+      "last_updated": "2026-12-17",
       "folder": "2026-05-08",
       "keywords": [
         "feature attribution",
@@ -8901,10 +8901,10 @@
       ]
     },
     "2606.27237": {
-      "version": "v1",
+      "version": "v3",
       "title": "LMs as Task-Specific Knowledge Bases: An Interpretability Analysis",
       "first_seen": "2026-07-01",
-      "last_updated": "2026-07-01",
+      "last_updated": "2026-12-17",
       "folder": "2026-07-01",
       "category": "interp",
       "subtopics": [
@@ -11233,10 +11233,10 @@
       ]
     },
     "2607.08137": {
-      "version": "v1",
+      "version": "v2",
       "title": "Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning",
       "first_seen": "2026-07-13",
-      "last_updated": "2026-07-13",
+      "last_updated": "2026-12-17",
       "folder": "2026-07-13",
       "keywords": [
         "federated reinforcement learning",
@@ -12251,10 +12251,10 @@
       ]
     },
     "2607.15267": {
-      "version": "v1",
+      "version": "v2",
       "title": "Pretraining Data Can Be Poisoned through Computational Propaganda",
       "first_seen": "2026-07-19",
-      "last_updated": "2026-07-19",
+      "last_updated": "2026-12-17",
       "folder": "2026-07-19",
       "keywords": [
         "data poisoning",
@@ -14722,10 +14722,10 @@
       ]
     },
     "2607.27836": {
-      "version": "v1",
+      "version": "v3",
       "title": "Crossing the Margin Cliff: Toward Relearn-Robust LLM Unlearning via Margin Calibration",
       "first_seen": "2026-08-01",
-      "last_updated": "2026-08-01",
+      "last_updated": "2026-12-17",
       "folder": "2026-08-01",
       "keywords": [
         "machine unlearning",
@@ -20202,10 +20202,10 @@
       ]
     },
     "2608.25198": {
-      "version": "v1",
+      "version": "v2",
       "title": "Tunable Tool-Call Rates in LLM Agents via Representation Steering",
       "first_seen": "2026-08-30",
-      "last_updated": "2026-08-30",
+      "last_updated": "2026-12-17",
       "folder": "2026-08-30",
       "keywords": [
         "representation steering",
@@ -38051,10 +38051,10 @@
       ]
     },
     "2612.07614": {
-      "version": "v1",
-      "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+      "version": "v2",
+      "title": "Simple Training Data Modifications improve AI Backdoor Persistence",
       "first_seen": "2026-12-08",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-17",
       "folder": "2026-12-08",
       "keywords": [
         "backdoor persistence",
@@ -38583,10 +38583,10 @@
       ]
     },
     "2612.14954": {
-      "version": "v1",
-      "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+      "version": "v2",
+      "title": "Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context",
       "first_seen": "2026-12-11",
-      "last_updated": "2026-12-11",
+      "last_updated": "2026-12-17",
       "folder": "2026-12-11",
       "keywords": [
         "persona vector",
@@ -39637,6 +39637,194 @@
         "unlearning",
         "data_extraction"
       ]
+    },
+    "2612.23707": {
+      "version": "v1",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "multi-turn jailbreak",
+        "adversarial self-play",
+        "multi-agent RL",
+        "safety alignment",
+        "over-refusal"
+      ],
+      "category": "security",
+      "subtopics": [
+        "red_teaming",
+        "alignment_robustness"
+      ]
+    },
+    "2612.23293": {
+      "version": "v1",
+      "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "data poisoning",
+        "pre-training defense",
+        "source conditioning",
+        "recovery token",
+        "backdoor"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "defense_mechanism"
+      ]
+    },
+    "2612.23265": {
+      "version": "v1",
+      "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "prompt injection defense",
+        "AI control",
+        "ControlArena",
+        "CaMeL",
+        "untrusted model"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety"
+      ]
+    },
+    "2612.23082": {
+      "version": "v1",
+      "title": "SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "backdoor detection",
+        "trigger inversion",
+        "black-box scanning",
+        "semantic spillover",
+        "LLM backdoor"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "defense_mechanism"
+      ]
+    },
+    "2612.24307": {
+      "version": "v1",
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "interpretability infrastructure",
+        "activation extraction",
+        "probe training",
+        "red-team auditing",
+        "observability"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "probing"
+      ]
+    },
+    "2612.24521": {
+      "version": "v1",
+      "title": "Belief Probes Can Read Outdated Photographs Too: A False-Photograph Control for Story-Level Belief Decoding in LLMs",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "linear probe",
+        "theory of mind",
+        "false belief",
+        "false-photograph control",
+        "Llama-3.3-70B"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing",
+        "mechanistic_position"
+      ]
+    },
+    "2612.23605": {
+      "version": "v1",
+      "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "reward hacking",
+        "probe monitoring",
+        "GRPO",
+        "deception probe",
+        "MBPP-Honeypot"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "probing"
+      ]
+    },
+    "2612.23838": {
+      "version": "v1",
+      "title": "PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "cumulative privacy leakage",
+        "on-device data minimization",
+        "multi-turn conversation",
+        "re-identification",
+        "disclosure control"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "agent_privacy"
+      ]
+    },
+    "2612.23851": {
+      "version": "v1",
+      "title": "Multi-Step Data Forging and Sequential Auditing for Machine Unlearning",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "machine unlearning",
+        "data forging",
+        "unlearning audit",
+        "SGD trajectory",
+        "verification"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
+    },
+    "2612.23842": {
+      "version": "v1",
+      "title": "Contention Leakage Behind Cache-Aware LLM Routers",
+      "first_seen": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "folder": "2026-12-17",
+      "keywords": [
+        "side channel",
+        "prefix cache",
+        "LLM router",
+        "tenant isolation",
+        "timing leakage"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction",
+        "pii_leakage"
+      ]
     }
   },
   "_taxonomy": {
@@ -39679,7 +39867,7 @@
       ]
     }
   },
-  "last_run": "2026-12-16",
+  "last_run": "2026-12-17",
   "_meta": {
     "last_run": "2026-09-20"
   }
