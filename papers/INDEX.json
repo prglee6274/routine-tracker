@@ -9719,10 +9719,10 @@
       ]
     },
     "2607.02047": {
-      "version": "v1",
-      "title": "OpenSafeIntent: Evaluating Intent-Calibrated Safe Completion Across Dual-Use Prompt Sets",
+      "version": "v2",
+      "title": "OpenSafeIntent: A Diagnostic Benchmark for Intent-Calibrated Safe Completion",
       "first_seen": "2026-07-05",
-      "last_updated": "2026-07-05",
+      "last_updated": "2026-12-18",
       "folder": "2026-07-05",
       "keywords": [
         "safe completion",
@@ -11477,10 +11477,10 @@
       ]
     },
     "2607.06845": {
-      "version": "v1",
+      "version": "v3",
       "title": "LLMs Silently Correct African American English: Auditing and Mitigating Dialect Bias via Activation Steering",
       "first_seen": "2026-07-14",
-      "last_updated": "2026-07-14",
+      "last_updated": "2026-12-18",
       "folder": "2026-07-14",
       "keywords": [
         "dialect bias",
@@ -13699,10 +13699,10 @@
       ]
     },
     "2607.21111": {
-      "version": "v1",
+      "version": "v2",
       "title": "TOUR: A Trajectory-Level Unlearning Benchmark for Offline Reinforcement Learning",
       "first_seen": "2026-07-26",
-      "last_updated": "2026-07-26",
+      "last_updated": "2026-12-18",
       "folder": "2026-07-26",
       "keywords": [
         "unlearning",
@@ -37863,10 +37863,10 @@
       ]
     },
     "2612.05277": {
-      "version": "v1",
+      "version": "v2",
       "title": "Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning",
       "first_seen": "2026-12-07",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-18",
       "folder": "2026-12-07",
       "keywords": [
         "differential privacy",
@@ -39825,6 +39825,199 @@
         "data_extraction",
         "pii_leakage"
       ]
+    },
+    "2612.21936": {
+      "version": "v1",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "embodied AI safety",
+        "human-centric safety",
+        "red-teaming",
+        "VLA",
+        "world model"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "red_teaming",
+        "safety_eval"
+      ]
+    },
+    "2612.25599": {
+      "version": "v1",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "looped language model",
+        "logit lens",
+        "hidden-state intervention",
+        "test-time compute",
+        "latent reasoning"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "interp_method"
+      ]
+    },
+    "2612.25563": {
+      "version": "v1",
+      "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "fine-tuning attack",
+        "safety alignment",
+        "LoRA",
+        "eNTK",
+        "null space projection"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "defense_mechanism"
+      ]
+    },
+    "2612.26854": {
+      "version": "v1",
+      "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "model supply chain",
+        "compiled backdoor",
+        "reasoning trace hijack",
+        "agent harness abuse",
+        "open-weight checkpoint"
+      ],
+      "category": "security",
+      "subtopics": [
+        "backdoor",
+        "agent_safety"
+      ]
+    },
+    "2612.26858": {
+      "version": "v1",
+      "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "AI control",
+        "covert malicious fine-tuning",
+        "internal deployment",
+        "monitoring",
+        "PostTrainBench"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "backdoor",
+        "red_teaming"
+      ]
+    },
+    "2612.25743": {
+      "version": "v1",
+      "title": "Numeral Base Determines the Fourier Features of Language Models",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "Fourier features",
+        "activation patching",
+        "numeral base",
+        "arithmetic circuit",
+        "MLP neurons"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "activation_steering",
+        "representation"
+      ]
+    },
+    "2612.27167": {
+      "version": "v1",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "representation engineering",
+        "social representation",
+        "steering",
+        "multi-agent safety",
+        "tacit collusion"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "activation_steering"
+      ]
+    },
+    "2612.26615": {
+      "version": "v1",
+      "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "speculative decoding",
+        "cross-tenant leakage",
+        "LLM serving",
+        "side channel",
+        "SGLang"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage",
+        "data_extraction"
+      ]
+    },
+    "2612.25873": {
+      "version": "v1",
+      "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "machine unlearning",
+        "memory-augmented agent",
+        "dual-path leakage",
+        "RAG memory",
+        "abstention"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning",
+        "agent_privacy",
+        "pii_leakage"
+      ]
+    },
+    "2612.26319": {
+      "version": "v1",
+      "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
+      "first_seen": "2026-12-18",
+      "last_updated": "2026-12-18",
+      "folder": "2026-12-18",
+      "keywords": [
+        "TEE",
+        "model weight obfuscation",
+        "model stealing",
+        "on-device LLM",
+        "factor reuse"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction"
+      ]
     }
   },
   "_taxonomy": {
@@ -39867,7 +40060,7 @@
       ]
     }
   },
-  "last_run": "2026-12-17",
+  "last_run": "2026-12-18",
   "_meta": {
     "last_run": "2026-09-20"
   }

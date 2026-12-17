@@ -5154,5 +5154,33 @@
   "2612.24307->2607.15495": {
     "type": "extends",
     "evidence": "SIEVE case study builds on the Jacobian lens/J-space of Gurnee et al. to test Petri auditor elicitation."
+  },
+  "2612.25743->2605.05115": {
+    "type": "background",
+    "evidence": "Cited in reference list only (shared-author manifold steering work); no in-text usage recovered."
+  },
+  "2612.25873->2605.27825": {
+    "type": "background",
+    "evidence": "Related work on membership inference against chat-agent memory; context is header-only."
+  },
+  "2612.25873->2607.28829": {
+    "type": "background",
+    "evidence": "Related work on unlearning failures in agent networks; context is header-only."
+  },
+  "2612.26615->2608.09225": {
+    "type": "extends",
+    "evidence": "Builds on KV-cache tenant isolation (timing side-channel defense) and shows leakage persists beyond it via speculative corpora."
+  },
+  "2612.26615->2609.11799": {
+    "type": "background",
+    "evidence": "Cited as related speculative-decoding work; context does not show direct use."
+  },
+  "2612.27167->2605.29358": {
+    "type": "background",
+    "evidence": "Cited as interpretability feature-extraction background; context is abstract/figure text."
+  },
+  "2612.27167->2607.15495": {
+    "type": "background",
+    "evidence": "Cited as related representation work; context is header-only."
   }
 }
