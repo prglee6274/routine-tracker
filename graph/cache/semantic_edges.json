@@ -5182,5 +5182,69 @@
   "2612.27167->2607.15495": {
     "type": "background",
     "evidence": "Cited as related representation work; context is header-only."
+  },
+  "2612.21511->2610.07967": {
+    "type": "background",
+    "evidence": "Cited in related work on agents omitting important information (deception/omission evaluation)."
+  },
+  "2612.27282->2602.10437": {
+    "type": "background",
+    "evidence": "Cited as related learned SAE-feature steering work; context is method description."
+  },
+  "2612.27282->2605.03907": {
+    "type": "compares",
+    "evidence": "Contrasted as a prior method that learns activation-dependent steering strength by imitating prompted runs; this work learns per-token strength jointly with direction."
+  },
+  "2612.27785->2609.38830": {
+    "type": "background",
+    "evidence": "Related GPU side-channel prompt leakage work; context is header-only."
+  },
+  "2612.28030->2605.24497": {
+    "type": "background",
+    "evidence": "Related CoT-based jailbreak work; context is header-only."
+  },
+  "2612.29300->2607.15267": {
+    "type": "background",
+    "evidence": "Cited among poisoning studies that report fractions rather than counts."
+  },
+  "2612.29300->2610.37741": {
+    "type": "background",
+    "evidence": "Cited among poisoning studies that report fractions rather than counts."
+  },
+  "2612.29300->2611.10110": {
+    "type": "compares",
+    "evidence": "Positioned as the complementary setting: clean task-matched data without trigger strengthens poisons vs. this work's clean data containing the trigger."
+  },
+  "2612.29300->2612.07614": {
+    "type": "compares",
+    "evidence": "Concurrent work on poison persistence after clean SFT, compared with this work's suppression/revival findings."
+  },
+  "2612.29325->2605.27766": {
+    "type": "background",
+    "evidence": "Reference-list citation on privacy in multi-agent systems."
+  },
+  "2612.29325->2606.09701": {
+    "type": "background",
+    "evidence": "Reference-list citation on GRPO-based adaptive red teaming."
+  },
+  "2612.29325->2606.21710": {
+    "type": "background",
+    "evidence": "Reference-list citation on contextual privacy alignment for agents."
+  },
+  "2612.29325->2608.05108": {
+    "type": "background",
+    "evidence": "Reference-list citation on agentic prompt-injection red teaming."
+  },
+  "2612.29341->2607.01033": {
+    "type": "background",
+    "evidence": "Cited as motivation: model-organism interpretability depends strongly on training methodology."
+  },
+  "2612.29341->2607.15495": {
+    "type": "baseline",
+    "evidence": "Cited alongside the white-box auditing tools (Oracle Lens etc.) applied to the RL-trained models."
+  },
+  "2612.29416->2605.29358": {
+    "type": "background",
+    "evidence": "Cited as foundational SAE work (Templeton et al., 2024)."
   }
 }
