@@ -2226,13 +2226,14 @@
     },
     "aquasecurity/trivy": {
       "first_seen": "2026-07-25",
-      "last_seen": "2026-12-18",
-      "days_on_list": 3,
-      "last_stars": 40754,
+      "last_seen": "2026-12-19",
+      "days_on_list": 4,
+      "last_stars": 41047,
       "category": "security",
       "language": "Go",
-      "graduated": false,
-      "last_pushed_at": "2026-12-17"
+      "graduated": true,
+      "last_pushed_at": "2026-12-18",
+      "graduated_on": "2026-12-19"
     },
     "arcboxlabs/arcbox": {
       "first_seen": "2026-09-03",
@@ -4950,14 +4951,15 @@
     },
     "mattpocock/skills": {
       "first_seen": "2026-05-08",
-      "last_seen": "2026-12-18",
-      "days_on_list": 3,
-      "last_stars": 350660,
+      "last_seen": "2026-12-19",
+      "days_on_list": 4,
+      "last_stars": 351882,
       "category": "llm",
       "language": "Shell",
-      "graduated": false,
-      "last_pushed_at": "2026-12-17",
-      "revived_on": "2026-12-05"
+      "graduated": true,
+      "last_pushed_at": "2026-12-18",
+      "revived_on": "2026-12-05",
+      "graduated_on": "2026-12-19"
     },
     "max-sixty/worktrunk": {
       "first_seen": "2026-08-27",
@@ -5757,13 +5759,13 @@
     },
     "openai/plugins": {
       "first_seen": "2026-07-12",
-      "last_seen": "2026-12-18",
-      "days_on_list": 2,
-      "last_stars": 11056,
+      "last_seen": "2026-12-19",
+      "days_on_list": 3,
+      "last_stars": 11918,
       "category": "llm",
       "language": "JavaScript",
       "graduated": false,
-      "last_pushed_at": "2026-12-14"
+      "last_pushed_at": "2026-12-18"
     },
     "openai/tunnel-client": {
       "first_seen": "2026-09-21",
@@ -5947,14 +5949,14 @@
     },
     "pbakaus/impeccable": {
       "first_seen": "2026-07-28",
-      "last_seen": "2026-10-20",
+      "last_seen": "2026-12-19",
       "days_on_list": 1,
-      "last_stars": 83110,
+      "last_stars": 128093,
       "category": "tools",
       "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-10-19",
-      "revived_on": "2026-10-03"
+      "last_pushed_at": "2026-12-18",
+      "revived_on": "2026-12-19"
     },
     "permissionlesstech/bitchat": {
       "first_seen": "2026-07-27",
@@ -7050,13 +7052,14 @@
     },
     "trufflesecurity/trufflehog": {
       "first_seen": "2026-05-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-19",
       "days_on_list": 1,
-      "last_stars": 29996,
+      "last_stars": 30185,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-12-10"
+      "last_pushed_at": "2026-12-18",
+      "revived_on": "2026-12-19"
     },
     "trycua/cua": {
       "first_seen": "2026-09-20",
@@ -7170,13 +7173,14 @@
     },
     "usestrix/strix": {
       "first_seen": "2026-06-29",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-19",
       "days_on_list": 1,
-      "last_stars": 79089,
+      "last_stars": 80999,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-12-04"
+      "last_pushed_at": "2026-12-18",
+      "revived_on": "2026-12-19"
     },
     "utkusen/promptmap": {
       "first_seen": "2026-06-19",
@@ -7684,9 +7688,9 @@
     },
     "Leonxlnx/cinetic": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_on_list": 1,
-      "last_stars": 2881,
+      "last_seen": "2026-12-19",
+      "days_on_list": 2,
+      "last_stars": 3749,
       "category": "tools",
       "language": "TypeScript",
       "last_pushed_at": "2026-12-16",
@@ -7704,17 +7708,37 @@
     },
     "google-gemini/gemini-skills": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "days_on_list": 1,
-      "last_stars": 5849,
+      "last_seen": "2026-12-19",
+      "days_on_list": 2,
+      "last_stars": 6497,
       "category": "llm",
       "language": "Python",
+      "last_pushed_at": "2026-12-18",
+      "graduated": false
+    },
+    "unitycatalog/unitycatalog": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "days_on_list": 1,
+      "last_stars": 3894,
+      "category": "tools",
+      "language": "Java",
+      "last_pushed_at": "2026-12-18",
+      "graduated": false
+    },
+    "davidondrej/cloudroom": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "days_on_list": 1,
+      "last_stars": 2743,
+      "category": "tools",
+      "language": "TypeScript",
       "last_pushed_at": "2026-12-17",
       "graduated": false
     }
   },
-  "last_updated": "2026-12-18",
-  "updated": "2026-12-18",
-  "last_run": "2026-12-17",
-  "count": 770
+  "last_updated": "2026-12-19",
+  "updated": "2026-12-19",
+  "last_run": "2026-12-19",
+  "count": 775
 }
