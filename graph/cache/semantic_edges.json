@@ -5246,5 +5246,37 @@
   "2612.29416->2605.29358": {
     "type": "background",
     "evidence": "Cited as foundational SAE work (Templeton et al., 2024)."
+  },
+  "2612.22997->2608.04735": {
+    "type": "background",
+    "evidence": "reference-list entry on CoT monitoring unreliability"
+  },
+  "2612.26127->2606.10525": {
+    "type": "background",
+    "evidence": "related work: optimized attacks (GCG/TAP) assessed on AgentDojo"
+  },
+  "2612.26127->2607.05120": {
+    "type": "background",
+    "evidence": "related work: environment-resembling data injection succeeds more often"
+  },
+  "2612.26127->2607.10490": {
+    "type": "compares",
+    "evidence": "contrasts system-side gates (NetInjectBench) that do not vary delegation"
+  },
+  "2612.27328->2610.32516": {
+    "type": "background",
+    "evidence": "related work: nonlinear erasers motivated by linear erasure limits"
+  },
+  "2612.27328->2611.25640": {
+    "type": "background",
+    "evidence": "header-only context; related concept erasure leakage work"
+  },
+  "2612.28787->2612.13092": {
+    "type": "compares",
+    "evidence": "contrasts with Shen et al. fp16 module-level results (0/24 heads) to motivate FP16 end-to-end recovery"
+  },
+  "2612.29203->2606.12360": {
+    "type": "background",
+    "evidence": "reference-list entry on interpretability for post-training data"
   }
 }

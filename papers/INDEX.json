@@ -40202,6 +40202,192 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2612.27258": {
+      "version": "v1",
+      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "copyright protection",
+        "IP protection",
+        "text-to-image",
+        "concept erasure",
+        "FLUX"
+      ],
+      "category": "security",
+      "subtopics": [
+        "defense_mechanism",
+        "multimodal_attack"
+      ]
+    },
+    "2612.28787": {
+      "version": "v1",
+      "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "model extraction",
+        "model stealing",
+        "cryptanalytic extraction",
+        "FP16",
+        "Pythia"
+      ],
+      "category": "security",
+      "subtopics": [
+        "adversarial"
+      ]
+    },
+    "2612.29203": {
+      "version": "v1",
+      "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "data attribution",
+        "metagradient",
+        "data steering",
+        "refusal",
+        "sycophancy"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "representation",
+        "activation_steering"
+      ]
+    },
+    "2612.25731": {
+      "version": "v1",
+      "title": "O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "confidential computing",
+        "oblivious inference",
+        "MoE",
+        "ORAM",
+        "side channel"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction",
+        "pii_leakage"
+      ]
+    },
+    "2612.26127": {
+      "version": "v1",
+      "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "indirect prompt injection",
+        "coding agents",
+        "delegation",
+        "forgery",
+        "out-of-band confirmation"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety"
+      ]
+    },
+    "2612.26080": {
+      "version": "v1",
+      "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "scalable oversight",
+        "confidence gating",
+        "permission systems",
+        "data poisoning",
+        "selective risk"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "alignment_robustness"
+      ]
+    },
+    "2612.27328": {
+      "version": "v1",
+      "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "concept erasure",
+        "LEACE",
+        "sparse autoencoder",
+        "linear guardedness",
+        "leakage probe"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "probing"
+      ]
+    },
+    "2612.29242": {
+      "version": "v1",
+      "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "hyperparameter inference",
+        "behavioral fingerprint",
+        "diffusion models",
+        "LoRA",
+        "black-box"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction"
+      ]
+    },
+    "2612.27189": {
+      "version": "v1",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "conformal prediction",
+        "calibration leakage",
+        "training data exposure",
+        "uncertainty quantification",
+        "data provenance"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference"
+      ]
+    },
+    "2612.22997": {
+      "version": "v2",
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "first_seen": "2026-12-20",
+      "last_updated": "2026-12-20",
+      "folder": "2026-12-20",
+      "keywords": [
+        "chain-of-thought monitorability",
+        "CoT faithfulness",
+        "monitor evasion",
+        "task difficulty",
+        "oversight"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "mechanistic_position"
+      ]
     }
   },
   "_taxonomy": {
@@ -40244,7 +40430,7 @@
       ]
     }
   },
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-20",
   "_meta": {
     "last_run": "2026-09-20"
   }
