@@ -173,13 +173,14 @@
     },
     "Armur-Ai/Pentest-Swarm-AI": {
       "first_seen": "2026-08-26",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-20",
       "days_on_list": 1,
-      "last_stars": 3436,
+      "last_stars": 3739,
       "category": "security",
       "language": "Go",
       "graduated": false,
-      "last_pushed_at": "2026-12-04"
+      "last_pushed_at": "2026-12-16",
+      "revived_on": "2026-12-20"
     },
     "AstrBotDevs/AstrBot": {
       "first_seen": "2026-07-22",
@@ -2068,13 +2069,14 @@
     },
     "anomalyco/opencode": {
       "first_seen": "2026-05-17",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-20",
       "days_on_list": 1,
-      "last_stars": 230851,
+      "last_stars": 234477,
       "category": "llm",
       "language": "TypeScript",
       "graduated": false,
-      "last_pushed_at": "2026-12-03"
+      "last_pushed_at": "2026-12-19",
+      "revived_on": "2026-12-20"
     },
     "anomalyco/opentui": {
       "first_seen": "2026-07-04",
@@ -4284,13 +4286,14 @@
     },
     "ifixai-ai/iFixAi": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-20",
       "days_on_list": 1,
-      "last_stars": 46037,
+      "last_stars": 47470,
       "category": "security",
       "language": "Python",
       "graduated": false,
-      "last_pushed_at": "2026-11-13"
+      "last_pushed_at": "2026-12-18",
+      "revived_on": "2026-12-20"
     },
     "infiniflow/ragflow": {
       "first_seen": "2026-06-11",
@@ -5759,13 +5762,14 @@
     },
     "openai/plugins": {
       "first_seen": "2026-07-12",
-      "last_seen": "2026-12-19",
-      "days_on_list": 3,
-      "last_stars": 11918,
+      "last_seen": "2026-12-20",
+      "days_on_list": 4,
+      "last_stars": 12248,
       "category": "llm",
       "language": "JavaScript",
-      "graduated": false,
-      "last_pushed_at": "2026-12-18"
+      "graduated": true,
+      "last_pushed_at": "2026-12-18",
+      "graduated_on": "2026-12-20"
     },
     "openai/tunnel-client": {
       "first_seen": "2026-09-21",
@@ -7688,9 +7692,9 @@
     },
     "Leonxlnx/cinetic": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
-      "days_on_list": 2,
-      "last_stars": 3749,
+      "last_seen": "2026-12-20",
+      "days_on_list": 3,
+      "last_stars": 5041,
       "category": "tools",
       "language": "TypeScript",
       "last_pushed_at": "2026-12-16",
@@ -7708,9 +7712,9 @@
     },
     "google-gemini/gemini-skills": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
-      "days_on_list": 2,
-      "last_stars": 6497,
+      "last_seen": "2026-12-20",
+      "days_on_list": 3,
+      "last_stars": 6986,
       "category": "llm",
       "language": "Python",
       "last_pushed_at": "2026-12-18",
@@ -7735,10 +7739,50 @@
       "language": "TypeScript",
       "last_pushed_at": "2026-12-17",
       "graduated": false
+    },
+    "fastrepl/anarlog": {
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "days_on_list": 1,
+      "last_stars": 10986,
+      "category": "tools",
+      "language": "Rust",
+      "last_pushed_at": "2026-12-19",
+      "graduated": false
+    },
+    "westpoint-io/mimik": {
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "days_on_list": 1,
+      "last_stars": 2695,
+      "category": "tools",
+      "language": "TypeScript",
+      "last_pushed_at": "2026-12-18",
+      "graduated": false
+    },
+    "ahujasid/mcp-for-blender": {
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "days_on_list": 1,
+      "last_stars": 40073,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-16",
+      "graduated": false
+    },
+    "betterleaks/betterleaks": {
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "days_on_list": 1,
+      "last_stars": 3577,
+      "category": "security",
+      "language": "Go",
+      "last_pushed_at": "2026-12-19",
+      "graduated": false
     }
   },
-  "last_updated": "2026-12-19",
-  "updated": "2026-12-19",
+  "last_updated": "2026-12-20",
+  "updated": "2026-12-20",
   "last_run": "2026-12-19",
   "count": 775
 }
