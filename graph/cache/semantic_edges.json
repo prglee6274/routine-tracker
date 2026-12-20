@@ -5278,5 +5278,53 @@
   "2612.29203->2606.12360": {
     "type": "background",
     "evidence": "reference-list entry on interpretability for post-training data"
+  },
+  "2612.18595->2605.24614": {
+    "type": "compares",
+    "evidence": "Lee et al. (2026)의 activation patching 기반 언러닝 깊이 측정과 PK-Audit을 대비해 설명"
+  },
+  "2612.18837->2606.21710": {
+    "type": "extends",
+    "evidence": "PrivacyAlign이 지적한 leakage-only 지표의 과도한 숨김 보상 문제를 확장해 허용 형태 공유를 별도 결과로 다룸"
+  },
+  "2612.18837->2609.14003": {
+    "type": "background",
+    "evidence": "에이전트 프라이버시 유출 관련 선행연구로 인용 (컨텍스트가 abstract 부분뿐)"
+  },
+  "2612.20458->2609.15029": {
+    "type": "background",
+    "evidence": "포이즌 세트 선택 공격 관련 배경 인용 (컨텍스트가 헤더 부분뿐)"
+  },
+  "2612.23651->2608.09225": {
+    "type": "compares",
+    "evidence": "KV 캐시 타이밍 사이드채널 방어를 다루는 기존 연구로, DP-Prefix가 격리/휴리스틱 방어 대비 형식적 보장을 제시"
+  },
+  "2612.25451->2610.17457": {
+    "type": "background",
+    "evidence": "참고문헌 목록 내 프롬프트 인젝션 탐지 벤치마크 인용"
+  },
+  "2612.25747->2608.17202": {
+    "type": "background",
+    "evidence": "harmful fine-tuning 방어 관련 배경 인용 (기여 요약 부분 컨텍스트)"
+  },
+  "2612.25747->2610.09004": {
+    "type": "background",
+    "evidence": "정렬 단계 방어 계열(Vaccine, RepNoise, TAR 등) 관련 문헌으로 인용"
+  },
+  "2612.26922->2606.07335": {
+    "type": "background",
+    "evidence": "안전 뉴런 기능/인과 역할 선행연구 맥락에서 인용"
+  },
+  "2612.26922->2610.15218": {
+    "type": "extends",
+    "evidence": "루프 수에 따른 거절 변화(Azizi et al.)를 뉴런 수준 메커니즘으로 확장 분석"
+  },
+  "2612.26922->2610.16470": {
+    "type": "extends",
+    "evidence": "거절을 바꾸는 안전 뉴런/회로 식별 연구를 looped 모델로 확장"
+  },
+  "2612.27877->2605.07630": {
+    "type": "background",
+    "evidence": "에이전트 안전 평가 관련 배경 인용 (컨텍스트가 abstract 부분뿐)"
   }
 }

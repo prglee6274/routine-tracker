@@ -40388,6 +40388,197 @@
       "subtopics": [
         "mechanistic_position"
       ]
+    },
+    "2612.25747": {
+      "version": "v1",
+      "title": "Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "harmful fine-tuning",
+        "safety alignment",
+        "gradient alignment",
+        "fine-tuning-as-a-service"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "defense_mechanism"
+      ]
+    },
+    "2612.25451": {
+      "version": "v1",
+      "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "indirect prompt injection",
+        "LLM agents",
+        "attribution",
+        "taint tracking",
+        "AgentDojo",
+        "provable bounds"
+      ],
+      "category": "security",
+      "subtopics": [
+        "prompt_injection",
+        "agent_safety",
+        "defense_mechanism"
+      ]
+    },
+    "2612.20458": {
+      "version": "v1",
+      "title": "Who Selects? Covert Policy Steering through Rollout Selection in Decentralized GRPO",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "decentralized RL",
+        "GRPO",
+        "rollout selection",
+        "training-time attack",
+        "policy steering"
+      ],
+      "category": "security",
+      "subtopics": [
+        "alignment_robustness",
+        "backdoor"
+      ]
+    },
+    "2612.23651": {
+      "version": "v1",
+      "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "prefix caching",
+        "KV cache",
+        "timing side channel",
+        "differential privacy",
+        "LLM serving"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "data_extraction",
+        "differential_privacy"
+      ]
+    },
+    "2612.27517": {
+      "version": "v1",
+      "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "mechanistic interpretability",
+        "vision-language models",
+        "spatial reasoning",
+        "attention heads",
+        "KV cache compression"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "mechanistic_position",
+        "feature_attribution"
+      ]
+    },
+    "2612.26922": {
+      "version": "v1",
+      "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "looped language models",
+        "safety neurons",
+        "refusal",
+        "neuron-level attack",
+        "latent reasoning"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "representation"
+      ]
+    },
+    "2612.27877": {
+      "version": "v1",
+      "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "LLM agents",
+        "vulnerability exploitation",
+        "shortcut behavior",
+        "benchmark",
+        "path compliance"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.20485": {
+      "version": "v1",
+      "title": "One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "activation steering",
+        "steering vectors",
+        "contrastive prompts",
+        "sparse autoencoder",
+        "Winograd"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "activation_steering",
+        "sae"
+      ]
+    },
+    "2612.18837": {
+      "version": "v1",
+      "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "agent privacy",
+        "contextual integrity",
+        "redaction",
+        "LLM judge",
+        "ConVerse"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "agent_privacy",
+        "pii_leakage"
+      ]
+    },
+    "2612.18595": {
+      "version": "v1",
+      "title": "Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning",
+      "first_seen": "2026-12-21",
+      "last_updated": "2026-12-21",
+      "folder": "2026-12-21",
+      "keywords": [
+        "machine unlearning",
+        "unlearning audit",
+        "representation alignment",
+        "TOFU",
+        "WMDP"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
     }
   },
   "_taxonomy": {
@@ -40430,7 +40621,7 @@
       ]
     }
   },
-  "last_run": "2026-12-20",
+  "last_run": "2026-12-21",
   "_meta": {
     "last_run": "2026-09-20"
   }
