@@ -34,13 +34,13 @@
     },
     "1jehuang/jcode": {
       "first_seen": "2026-07-22",
-      "last_seen": "2026-12-21",
-      "days_on_list": 1,
-      "last_stars": 22969,
+      "last_seen": "2026-12-22",
+      "days_on_list": 2,
+      "last_stars": 23376,
       "category": "llm",
       "language": "Rust",
       "graduated": false,
-      "last_pushed_at": "2026-12-20",
+      "last_pushed_at": "2026-12-21",
       "revived_on": "2026-12-21"
     },
     "666ghj/MiroFish": {
@@ -1180,12 +1180,13 @@
     },
     "NVIDIA/garak": {
       "first_seen": "2026-05-26",
-      "last_seen": "2026-09-12",
+      "last_seen": "2026-12-22",
       "days_on_list": 1,
-      "last_stars": 9205,
+      "last_stars": 11689,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-09-09"
+      "last_pushed_at": "2026-12-17",
+      "revived_on": "2026-12-22"
     },
     "NanmiCoder/MediaCrawler": {
       "first_seen": "2026-07-29",
@@ -5098,13 +5099,14 @@
     },
     "microsoft/agent-governance-toolkit": {
       "first_seen": "2026-06-18",
-      "last_seen": "2026-08-09",
+      "last_seen": "2026-12-22",
       "days_on_list": 1,
-      "last_stars": 5795,
+      "last_stars": 6816,
       "graduated": false,
       "category": "security",
       "language": "Python",
-      "last_pushed_at": "2026-08-07"
+      "last_pushed_at": "2026-12-21",
+      "revived_on": "2026-12-22"
     },
     "microsoft/flint-chart": {
       "first_seen": "2026-07-29",
@@ -5915,13 +5917,14 @@
     },
     "p-e-w/heretic": {
       "first_seen": "2026-09-01",
-      "last_seen": "2026-12-04",
-      "days_on_list": 3,
-      "last_stars": 45253,
+      "last_seen": "2026-12-22",
+      "days_on_list": 1,
+      "last_stars": 49420,
       "last_pushed_at": "2026-11-28",
       "category": "llm",
       "language": "Python",
-      "graduated": false
+      "graduated": false,
+      "revived_on": "2026-12-22"
     },
     "p1neappleXpress/OpenFlux": {
       "first_seen": "2026-09-13",
@@ -7746,12 +7749,12 @@
     },
     "fastrepl/anarlog": {
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
-      "days_on_list": 2,
-      "last_stars": 11562,
+      "last_seen": "2026-12-22",
+      "days_on_list": 3,
+      "last_stars": 12395,
       "category": "tools",
       "language": "Rust",
-      "last_pushed_at": "2026-12-20",
+      "last_pushed_at": "2026-12-21",
       "graduated": false
     },
     "westpoint-io/mimik": {
@@ -7786,32 +7789,32 @@
     },
     "HiveForensics-AI/knolo-core": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days_on_list": 1,
-      "last_stars": 708,
+      "last_seen": "2026-12-22",
+      "days_on_list": 2,
+      "last_stars": 1134,
       "category": "llm",
       "language": "JavaScript",
-      "last_pushed_at": "2026-12-20",
+      "last_pushed_at": "2026-12-21",
       "graduated": false
     },
     "openhackai/OpenHack": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days_on_list": 1,
-      "last_stars": 2715,
+      "last_seen": "2026-12-22",
+      "days_on_list": 2,
+      "last_stars": 3870,
       "category": "security",
       "language": "TypeScript",
-      "last_pushed_at": "2026-12-20",
+      "last_pushed_at": "2026-12-21",
       "graduated": false
     },
     "kalil0321/reverse-api-engineer": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days_on_list": 1,
-      "last_stars": 6363,
+      "last_seen": "2026-12-22",
+      "days_on_list": 2,
+      "last_stars": 6665,
       "category": "tools",
       "language": "Python",
-      "last_pushed_at": "2026-12-20",
+      "last_pushed_at": "2026-12-21",
       "graduated": false
     },
     "flowsint/flowsint": {
@@ -7823,10 +7826,30 @@
       "language": "TypeScript",
       "last_pushed_at": "2026-12-12",
       "graduated": false
+    },
+    "NVIDIA/NOCA": {
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "days_on_list": 1,
+      "last_stars": 5754,
+      "category": "llm",
+      "language": "Python",
+      "last_pushed_at": "2026-12-21",
+      "graduated": false
+    },
+    "google-gemini/gemini-api-cli": {
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "days_on_list": 1,
+      "last_stars": 5581,
+      "category": "tools",
+      "language": "Go",
+      "last_pushed_at": "2026-12-18",
+      "graduated": false
     }
   },
-  "last_updated": "2026-12-21",
-  "updated": "2026-12-21",
-  "last_run": "2026-12-21",
-  "count": 783
+  "last_updated": "2026-12-22",
+  "updated": "2026-12-22",
+  "last_run": "2026-12-22",
+  "count": 785
 }
