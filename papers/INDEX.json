@@ -38013,10 +38013,10 @@
       ]
     },
     "2612.07857": {
-      "version": "v1",
+      "version": "v2",
       "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
       "first_seen": "2026-12-08",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-22",
       "folder": "2026-12-08",
       "keywords": [
         "self-evolving agents",
@@ -38087,10 +38087,10 @@
       ]
     },
     "2612.08340": {
-      "version": "v1",
+      "version": "v2",
       "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
       "first_seen": "2026-12-09",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-22",
       "folder": "2026-12-09",
       "keywords": [
         "agent safety benchmark",
@@ -39790,10 +39790,10 @@
       ]
     },
     "2612.23851": {
-      "version": "v1",
+      "version": "v2",
       "title": "Multi-Step Data Forging and Sequential Auditing for Machine Unlearning",
       "first_seen": "2026-12-17",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-22",
       "folder": "2026-12-17",
       "keywords": [
         "machine unlearning",
@@ -40057,10 +40057,10 @@
       ]
     },
     "2612.28819": {
-      "version": "v1",
+      "version": "v2",
       "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
       "first_seen": "2026-12-19",
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-22",
       "folder": "2026-12-19",
       "keywords": [
         "latent chain-of-thought",
@@ -40579,6 +40579,189 @@
       "subtopics": [
         "unlearning"
       ]
+    },
+    "2612.30946": {
+      "version": "v1",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "activation oracle",
+        "CoT monitoring",
+        "chain-of-thought",
+        "linear probe",
+        "readout gap"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "interp_method",
+        "probing"
+      ]
+    },
+    "2612.30191": {
+      "version": "v1",
+      "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "scheming",
+        "honeypot",
+        "model organisms",
+        "evaluation awareness",
+        "sabotage"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety",
+        "safety_eval"
+      ]
+    },
+    "2612.08468": {
+      "version": "v1",
+      "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "privacy-preserving inference",
+        "video embedding",
+        "re-identification",
+        "linkability",
+        "VLM"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "pii_leakage"
+      ]
+    },
+    "2612.31309": {
+      "version": "v1",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "multi-agent misalignment",
+        "learning theory",
+        "scalable oversight",
+        "agent teams"
+      ],
+      "category": "security",
+      "subtopics": [
+        "agent_safety"
+      ]
+    },
+    "2612.29963": {
+      "version": "v1",
+      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "embodied agents",
+        "LVLM",
+        "environment injection",
+        "jailbreak",
+        "SafeEnvBench"
+      ],
+      "category": "security",
+      "subtopics": [
+        "jailbreak",
+        "multimodal_attack",
+        "agent_safety"
+      ]
+    },
+    "2612.30256": {
+      "version": "v1",
+      "title": "Privacy leakage or distribution shift? Post-hoc Privacy Auditing of foundation models",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "membership inference",
+        "privacy auditing",
+        "distribution shift",
+        "foundation models",
+        "paraphrase"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "membership_inference"
+      ]
+    },
+    "2612.29802": {
+      "version": "v1",
+      "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "refusal",
+        "attention heads",
+        "safety fragility",
+        "causal analysis",
+        "direct feature attribution"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "circuits",
+        "feature_attribution"
+      ]
+    },
+    "2612.30059": {
+      "version": "v1",
+      "title": "Unlearning Mimicry Attack: On the Limits of Black-Box Unlearning Verification",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "machine unlearning",
+        "unlearning verification",
+        "black-box audit",
+        "mimicry attack"
+      ],
+      "category": "privacy",
+      "subtopics": [
+        "unlearning"
+      ]
+    },
+    "2612.31139": {
+      "version": "v1",
+      "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "model extraction",
+        "model stealing",
+        "query budget",
+        "multi-domain"
+      ],
+      "category": "security",
+      "subtopics": [
+        "adversarial"
+      ]
+    },
+    "2612.31107": {
+      "version": "v1",
+      "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+      "first_seen": "2026-12-22",
+      "last_updated": "2026-12-22",
+      "folder": "2026-12-22",
+      "keywords": [
+        "sparse autoencoder",
+        "knowledge editing",
+        "LoRA",
+        "gradient routing",
+        "locality"
+      ],
+      "category": "interp",
+      "subtopics": [
+        "sae",
+        "feature_attribution"
+      ]
     }
   },
   "_taxonomy": {
@@ -40621,7 +40804,7 @@
       ]
     }
   },
-  "last_run": "2026-12-21",
+  "last_run": "2026-12-22",
   "_meta": {
     "last_run": "2026-09-20"
   }
